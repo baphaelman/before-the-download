@@ -74,6 +74,8 @@ export class QuickDraw {
   }
   this.touch(bm)
  }
+ // Drawing by the system itself (window frames, desktop), never recorded.
+ paintWith(shape,pat,mode,port){const r=this.recording;this.recording=null;try{this.paint(shape,pat,mode,port)}finally{this.recording=r}}
  portInfo(port=this.port){
   const v=this.mac.view,r=this.mac.ram;
   return {
@@ -147,7 +149,7 @@ export class QuickDraw {
   this.paint(new Rgn(t,l,b,r,mask).normal(),q.pnPat,q.pnMode)
  }
  // Text, drawn at the pen location and advancing it.
- text(str){
+ text(str,extra=null){
   const port=this.port,q=this.portInfo(port),font=this.mac.font;
   const size=q.txSize||12;
   const glyphs=font.render(str,q.txFont,size,q.txFace);
@@ -156,7 +158,8 @@ export class QuickDraw {
   if(this.recording||!glyphs.w)return;
   const bm=this.bitmap(port+P.portBits);
   const t=v-glyphs.ascent,l=h+glyphs.left;
-  const area=Rgn.combine(Rgn.rect(t,l,t+glyphs.h,l+glyphs.w),this.clip(port,bm),'and');
+  let area=Rgn.combine(Rgn.rect(t,l,t+glyphs.h,l+glyphs.w),this.clip(port,bm),'and');
+  if(extra)area=Rgn.combine(area,extra,'and');
   const ram=this.mac.ram,mode=q.txMode&7,spans=[];
   for(let y=area.t;y<area.b;y++){
    area.spans(y,spans);

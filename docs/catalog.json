@@ -2358,6 +2358,45 @@
     "trial": "Two copies exchanged shots through a simulated modem. Both agreed on the winner and exchanged rematch messages. No phone call or network connection is made."
   },
   {
+    "id": "mad-menus",
+    "title": "Mad Menus",
+    "platform": "Macintosh",
+    "category": "Art",
+    "source": "MacUser · October & December 1986",
+    "url": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+    "author": "Howard Katz",
+    "status": "archive",
+    "permission": "redistributable",
+    "notice": "MadMenus by Howard Katz, 1985. Its own text invites readers to personalize it and “Pass it on.” MacUser printed it “with his permission.”",
+    "evidence": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+    "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
+    "trial": "The printed strip matches the same program on three CD-ROMs from the 1990s, apart from bytes the Finder writes. Its original 68000 code drew every title and menu and quit on its own in our tests.",
+    "programHashes": [
+      "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f"
+    ],
+    "printings": [
+      {
+        "publication": "MacUser",
+        "printed": "October 1986",
+        "page": "p. 163",
+        "url": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up"
+      },
+      {
+        "publication": "MacUser",
+        "printed": "December 1986",
+        "page": "p. 198",
+        "url": "https://archive.org/details/MacUser8612December1986/page/n205/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Author credit"
+    },
+    "dateNote": "The program’s own credit line ends “1_April_85”.",
+    "engine": "mac68k",
+    "hint": "The menus open by themselves. Choose Run with the button held to skip the pauses, or put your own message in the menus."
+  },
+  {
     "id": "mailing-list",
     "title": "Mailing List",
     "platform": "Apple II",
@@ -3722,6 +3761,45 @@
     "engine": "apple2",
     "hint": "B draws constellations. Press Return to step through them or Esc for the menu. Use C for the quiz or D to follow Halley’s Comet.",
     "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path."
+  },
+  {
+    "id": "stuntcopter",
+    "title": "StuntCopter",
+    "platform": "Macintosh",
+    "category": "Game",
+    "source": "MacUser · February & March 1987",
+    "url": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up",
+    "author": "Duane Blehm",
+    "status": "archive",
+    "permission": "public-domain",
+    "notice": "StuntCopter 1.2 by Duane Blehm, HomeTown Software, 1986. MacUser printed it as “an exciting public domain game.”",
+    "evidence": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up",
+    "description": "Fly a helicopter over a moving hay wagon and drop a stuntman into it. Duane Blehm’s game was too long for one issue, so MacUser printed it across two months.",
+    "trial": "The printed strips name StuntCopter 1.2 and its exact length. Their readable parts match a preserved copy of version 1.2 and not the earlier or later versions. That copy’s original 68000 code ran the title screen, flights, jumps, scoring and sounds in our tests.",
+    "programHashes": [
+      "77819d6b56d1b6e5ffb01ac9575e73c381864baf73c289ad7da41ebb6bf1e91c"
+    ],
+    "printings": [
+      {
+        "publication": "MacUser",
+        "printed": "February 1987",
+        "page": "p. 170",
+        "url": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up"
+      },
+      {
+        "publication": "MacUser",
+        "printed": "March 1987",
+        "page": "p. 178",
+        "url": "https://archive.org/details/MacUser8703March1987/page/n183/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1986,
+      "label": "Author credit"
+    },
+    "dateNote": "The program’s signature resource reads “StuntCopter 1.2.. by Duane Blehm, 10/1/86”.",
+    "engine": "mac68k",
+    "hint": "Choose BEGIN. Move the pointer to fly over the wagon, then click or press Space to make the stuntman jump."
   },
   {
     "id": "sunrise",

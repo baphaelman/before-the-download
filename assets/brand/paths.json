@@ -957,6 +957,14 @@
     "head": "metadata/mad-menus.html",
     "headline": "Mad Menus",
     "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
-    "card": "share/mad-menus-000000000000.png"
+    "card": "share/mad-menus-e26332d36bbc.png"
+  },
+  {
+    "path": "/programs/stuntcopter/",
+    "route": "item/stuntcopter",
+    "head": "metadata/stuntcopter.html",
+    "headline": "StuntCopter",
+    "description": "Fly a helicopter over a moving hay wagon and drop a stuntman into it. Duane Blehm’s game was too long for one issue, so MacUser printed it across two months.",
+    "card": "share/stuntcopter-a99c505f3b3f.png"
   }
 ]

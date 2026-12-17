@@ -463,5 +463,15 @@
     "width": 480,
     "height": 463,
     "image": "91545513f48dde765d7fa14cb30a81510675c55711dfb1f3ea021443653bbfa3"
+  },
+  "mac8702-180": {
+    "width": 457,
+    "height": 640,
+    "image": "6fb37651fafeb0627e0a1e585ff378a5ef6f5989e88e00f0fe381b69023c9ad6"
+  },
+  "mac8703-184": {
+    "width": 455,
+    "height": 640,
+    "image": "cf823fdfdf4c03b95eca943d0b52fcddfc63c4598e16319b6949e6b15cede13b"
   }
 }

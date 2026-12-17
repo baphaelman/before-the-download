@@ -54,6 +54,8 @@ export class Macintosh {
   this.windows=[];
   this.menus=[];this.menuBar=[];this.menuChanged=true;
   this.dialog=null;
+  this.windowProc=new Map();this.savedVis=new Map();this.activations=[];
+  this.soundTick=0;this.audio=null;this.cursorLevel=0;
   this.boot()
  }
  // ---- Memory -------------------------------------------------------
@@ -134,7 +136,9 @@ export class Macintosh {
   this.w32(0x156,this.seed);
   this.w32(0x20c,(Date.UTC(1986,9,1)-Date.UTC(1904,0,1))/1000);
   this.setString(0x910,'Application');
-  this.cpu.a[7]=stack;this.cpu.a[5]=this.a5;
+  // Returning from the main program ends in ExitToShell, as on the Mac.
+  this.w16(0x5ff0,0xa9f4);
+  this.cpu.a[7]=stack-4;this.w32(stack-4,0x5ff0);this.cpu.a[5]=this.a5;
   this.cpu.pc=this.a5+jtOffset+2;
   for(let i=0;i<SCREEN.row*SCREEN.height;i++)this.ram[SCREEN.base+i]=0
  }
@@ -161,6 +165,10 @@ export class Macintosh {
   if(this.finished)return;
   this.yielded=false;
   this.w32(0x16a,this.ticks);
+  if(this.soundTicks){
+   const n=Math.min(30,this.ticks-this.soundTick);this.soundTick=this.ticks;
+   const samples=this.soundTicks(n);if(samples&&this.audio)this.audio(samples)
+  }
   try{
    for(let i=0;i<budget&&!this.yielded&&!this.finished;i++)this.cpu.step()
   }catch(e){
@@ -223,8 +231,8 @@ export class Macintosh {
   }
   this.missing(name)
  }
- device(name){
-  if(this.sound)return this.sound.call(this,name);
+ device(name,op){
+  if(this.soundCall)return this.soundCall(name,op);
   this.cpu.d[0]=0
  }
  toolbox(name){
@@ -413,7 +421,8 @@ define({
  },
  0xa86c(){const v=this.pop32()|0;this.result(Math.round(v/65536)&0xffff)},// FixRound
  // Cursor
- 0xa850(){},0xa851(){this.pop32()},0xa852(){},0xa853(){},0xa856(){},// InitCursor, SetCursor, Hide, Show, Obscure
+ // The cursor level decides whether the host shows a pointer.
+ 0xa850(){this.cursorLevel=0},0xa851(){this.pop32()},0xa852(){this.cursorLevel--},0xa853(){if(this.cursorLevel<0)this.cursorLevel++},0xa856(){},// InitCursor, SetCursor, Hide, Show, Obscure
  0xa855(){this.pop32();this.pop32()},// ShieldCursor
  // Fonts
  0xa8fe(){},// InitFonts
@@ -488,6 +497,7 @@ Object.assign(Macintosh.prototype,{
   if(i>=0){e=this.events[i];if(remove)this.events.splice(i,1)}
   else e=this.pendingUpdate?.(mask,remove)||null;
   const what=e?e.what:0;
+  if(remove&&e?.menu)this.lastMenu=e.menu;
   this.w16(p,what);this.w32(p+2,e?.message||0);this.w32(p+6,this.ticks);
   const where=e?.where||this.mouse;this.w16(p+10,where[1]);this.w16(p+12,where[0]);
   this.w16(p+14,(e?.modifiers||0)|(this.button?0:0x80));

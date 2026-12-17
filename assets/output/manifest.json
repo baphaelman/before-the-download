@@ -1005,5 +1005,25 @@
     "width": 620,
     "height": 465,
     "pixels": "4249637fc59f5180600f924d5fe93c2a20ab77cbf36ff59e244e40e9bcc86865"
+  },
+  "mad-menus": {
+    "kind": "window",
+    "edition": "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f",
+    "image": "8eb36d70870efe78af5faabe0adc38c8537436b8f11fa24cd9cdcc00ee4682d0",
+    "capture": "8eb36d70870efe78af5faabe0adc38c8537436b8f11fa24cd9cdcc00ee4682d0",
+    "method": "The printed message, 13 seconds after opening",
+    "width": 512,
+    "height": 342,
+    "pixels": "3dd8c52301f9c8a2e87a12ce96e4d3e205e229c9852077926d0df511d7984780"
+  },
+  "stuntcopter": {
+    "kind": "window",
+    "edition": "77819d6b56d1b6e5ffb01ac9575e73c381864baf73c289ad7da41ebb6bf1e91c",
+    "image": "12846f8fd242847143b10858b4d0fec27d25d659c94093a1b052efca3d625971",
+    "capture": "12846f8fd242847143b10858b4d0fec27d25d659c94093a1b052efca3d625971",
+    "method": "BEGIN, then the pointer moved up for three seconds",
+    "width": 512,
+    "height": 322,
+    "pixels": "36d4eefc8fa5f33c2b9673dca99cab06cf2257aeb5910c0e4324d09af9ff7ec4"
   }
 }

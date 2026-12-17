@@ -1,0 +1,39 @@
+{
+  "id": "stuntcopter",
+  "title": "StuntCopter",
+  "platform": "Macintosh",
+  "category": "Game",
+  "source": "MacUser · February & March 1987",
+  "url": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up",
+  "author": "Duane Blehm",
+  "status": "archive",
+  "permission": "public-domain",
+  "notice": "StuntCopter 1.2 by Duane Blehm, HomeTown Software, 1986. MacUser printed it as “an exciting public domain game.”",
+  "evidence": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up",
+  "description": "Fly a helicopter over a moving hay wagon and drop a stuntman into it. Duane Blehm’s game was too long for one issue, so MacUser printed it across two months.",
+  "trial": "The printed strips name StuntCopter 1.2 and its exact length. Their readable parts match a preserved copy of version 1.2 and not the earlier or later versions. That copy’s original 68000 code ran the title screen, flights, jumps, scoring and sounds in our tests.",
+  "programHashes": [
+    "77819d6b56d1b6e5ffb01ac9575e73c381864baf73c289ad7da41ebb6bf1e91c"
+  ],
+  "printings": [
+    {
+      "publication": "MacUser",
+      "printed": "February 1987",
+      "page": "p. 170",
+      "url": "https://archive.org/details/MacUser8702February1987/page/n179/mode/1up"
+    },
+    {
+      "publication": "MacUser",
+      "printed": "March 1987",
+      "page": "p. 178",
+      "url": "https://archive.org/details/MacUser8703March1987/page/n183/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1986,
+    "label": "Author credit"
+  },
+  "dateNote": "The program’s signature resource reads “StuntCopter 1.2.. by Duane Blehm, 10/1/86”.",
+  "engine": "mac68k",
+  "hint": "Choose BEGIN. Move the pointer to fly over the wagon, then click or press Space to make the stuntman jump."
+}

@@ -1648,6 +1648,41 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
  .macGuess .mgrScore p{margin-bottom:4px}
  .macGuess .mgrScore button{min-height:clamp(17px,6.75cqw,27px);padding:0}
 }
+/* Newer Macintosh players: the whole 512 by 342 screen comes from the
+   guest's own drawing into its screen memory. */
+.macRun{width:100%;min-width:0}
+.macRun .macFrame{background:#141820;padding:clamp(6px,2.2%,16px);border-radius:10px}
+.macRun .macScreen{display:block;width:100%;height:auto;aspect-ratio:512/342;image-rendering:pixelated;background:#fff}
+.macRun .macScreen:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.macRun .macStatus{min-height:3em;margin:10px 0 8px;font-weight:550;line-height:1.45}
+.macRun .macButtons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.macRun .macButtons button{min-height:41px;padding:6px 14px;font-size:15px}
+.macRun .macButtons .macPause{min-width:6.5em}
+.macRun details{margin-top:12px}
+.macRun summary{font-size:14px;font-weight:600}
+.macRun textarea{display:block;width:100%;margin:6px 0 8px;font:500 14px/1.4 var(--mono)}
+.macRun pre{font:500 13px/1.45 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:16em;overflow:auto}
+.macRun .macInfo{margin-top:12px;font-size:14px}
+.macOwnFile{padding:14px 0}
+.macGame .macBar{position:relative;display:flex;align-items:stretch;min-height:clamp(26px,4.6cqw,34px);background:#fff;border-bottom:1px solid #000;border-radius:6px 6px 0 0;z-index:3;container-type:normal}
+.macGame{container-type:inline-size}
+.macGame .macBar>button{display:block;font:700 clamp(12px,2.4cqw,16px)/1 Arial,sans-serif;color:#000;background:#fff;padding:5px 1.8cqw;border:0;border-radius:0}
+.macGame .macBar>button:is(:hover,:focus-visible,[aria-expanded=true]):not(:disabled){background:#000;color:#fff}
+.macGame .macBar>button:focus-visible{outline-offset:-2px}
+.macGame .macMenu{position:absolute;top:100%;min-width:12em;width:max-content;max-width:100%;border:1.5px solid #111;box-shadow:2px 2px #111;background:#fff;padding:2px 0}
+.macGame .macMenu button{position:relative;display:flex;justify-content:space-between;gap:2em;width:100%;min-height:31px;padding:5px 14px 5px 27px;border:0;border-radius:0;background:#fff;color:#000;font:600 14px/1.2 Arial,sans-serif;text-align:left}
+.macGame .macMenu button:is(:hover,:focus-visible):not(:disabled){background:#000;color:#fff}
+.macGame .macMenu button:disabled{color:#888}
+.macGame .macMenu button.checked:before{content:"✓";position:absolute;left:9px}
+.macGame .macMenu kbd{font:inherit}
+.macGame .macMenu hr{border:0;border-top:1px dotted #555;margin:3px 0}
+.macGame .macView{position:relative}
+.macGame .macScreen{aspect-ratio:512/322;cursor:none;touch-action:none;border-radius:0 0 4px 4px}
+.macGame .macPointer{position:absolute;width:2.2%;aspect-ratio:11/16;pointer-events:none;background:#000;clip-path:polygon(0 0,0 85%,24% 66%,42% 100%,58% 93%,41% 60%,74% 60%);filter:drop-shadow(1px 0 #fff) drop-shadow(-1px 0 #fff) drop-shadow(0 1px #fff) drop-shadow(0 -1px #fff)}
+.macGame .macTargets{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.macGame .macOnScreen{min-height:41px;margin-bottom:8px}
+.macGame .macLabel{font-size:14px;font-weight:600;margin-right:4px}
+.macGame .macNone{font-size:14px;color:var(--muted,#666)}
 
 .drs{--drs-rule:var(--line,#aaa08b);--drs-ink:var(--ink,#27231e);--drs-primary:var(--rust,#922d1f);--drs-label:var(--mono,monospace);min-width:0;color:var(--drs-ink);container-type:inline-size}
 .drs button,.drs select{font:600 14px/1.1 var(--sans,system-ui);cursor:pointer;background:transparent;border:1px solid var(--drs-rule);border-radius:3px;padding:9px 12px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;color:inherit}
