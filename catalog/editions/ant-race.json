@@ -1,0 +1,38 @@
+{
+  "id": "ant-race",
+  "title": "Ant Race",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 45",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+  "sources": [
+    "Magazine Strips p. 45"
+  ],
+  "programHashes": [
+    "f5e3982e6a86bda2f3ca70d98ffc76080cfbeda3f1258e43a33a4b4f4b9fd271"
+  ],
+  "edition": "a594728732c9e6b551f3134e85e0b81ee0e5d614dbd763f2a3847f83f83df453",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Check the odds in the Antville Times, pick an ant and watch the race across the screen.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 45",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+    }
+  ],
+  "author": "Bill Lazenby",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000001f0c6f414e542e524181000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Press Return. Enter the number of players, an ant from 1 to 8 and your wager, each with Return. Space races again. Q finishes.",
+  "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card."
+}

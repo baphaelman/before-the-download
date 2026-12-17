@@ -1,0 +1,37 @@
+{
+  "id": "sunrise",
+  "title": "Sunrise",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 28",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28",
+  "sources": [
+    "Apple Sampler Library p. 28"
+  ],
+  "programHashes": [
+    "470361bbec80f906169800c2e15703fa9108abadcace956df5fb7e04cf78f0cf"
+  ],
+  "edition": "7732740bf601bfc2083ccb219c83fea13af804c75720fc63f0d25c6b03ff06de",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Choose a location and starting date to make a table of sunrise and sunset times.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "56",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28"
+    }
+  ],
+  "author": "Wayne Overbeck and James A. Steffen",
+  "dated": {
+    "year": 1984,
+    "label": "Source book"
+  },
+  "dateNote": "Computer Programs for Amateur Radio is the source credited in the sampler.",
+  "stripHeader": "00000030104f53554e52495301000000",
+  "hint": "Press Y for a paper copy or N for the screen. Give coordinates as degrees,minutes. Use minus signs for south and east.",
+  "player": "printer",
+  "trial": "We compared the five-day table on screen with the printer output. The program labels its own times. Treat the results as a historical demonstration."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "spinner-demo1",
+  "title": "Spinner Demo1",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 50",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50",
+  "sources": [
+    "Magazine Strips p. 50"
+  ],
+  "programHashes": [
+    "031371f62ac777a1ef08050e311097b228478e2dfe8c7cf716c957b02e3e77fd"
+  ],
+  "edition": "5529bc4ee435d0f76965f8fecd34c008683759531c3a6700b10f90c28566a5ad",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Send a message spinning around the edges of the screen like a theater marquee.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "March 1986",
+      "page": "Clipping 50",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50"
+    }
+  ],
+  "author": "Steven Kearns",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program carries a 1985 copyright. The page cites an earlier Screen Spinner article from November 1984.",
+  "stripHeader": "0000005d0b635350494e4e4501000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Press Space to advance each border animation. The floating title takes a few moments.",
+  "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title."
+}

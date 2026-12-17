@@ -1,0 +1,56 @@
+{
+  "id": "sheep-station",
+  "title": "Sheep Station",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 9",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9",
+  "sources": [
+    "Apple Sampler Library p. 9"
+  ],
+  "programHashes": [
+    "93ad7c03cb9b57f8f9d45bb4be2f0bff384baa1281133dbb85fccc6c8d0c3861"
+  ],
+  "edition": "c21b70a2bf52919707ae2bda29db7ea9f0a2e9686d6bebc93b9947c9ca55d729",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Philip Coates",
+  "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+  "creditNote": "Apple Sampler Library, printed p. 19 and the program’s opening credit.",
+  "description": "Manage a farm’s land, sheep, grain and cash.",
+  "hint": "Use whole numbers and Return. At the first land prompt, 666 shows help and 999 quits.",
+  "trial": "Declining to buy land brought up the option to sell.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9",
+      "page": 9,
+      "area": [
+        [
+          0.864529,
+          0.27199,
+          0.081363,
+          0.655509
+        ]
+      ],
+      "caption": "One printed strip contains Sheep Station."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "19",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Tim Hartnell’s Second Giant Book of Computer Games is the source credited in the sampler.",
+  "stripHeader": "00000033102753484545502e01000000"
+}

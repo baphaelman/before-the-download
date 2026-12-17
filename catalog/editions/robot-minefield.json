@@ -1,0 +1,56 @@
+{
+  "id": "robot-minefield",
+  "title": "Robot Minefield",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 28",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+  "sources": [
+    "Magazine Strips p. 28"
+  ],
+  "programHashes": [
+    "e6c1032873efaf8a58dfb46a485ff308bbb0f773512a921147e32e23fd7d396e"
+  ],
+  "edition": "7e50eb16b943c401da2ebd2e95ceea1f1a62d44ad1acfe1acc30fdb5e13bcca5",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": null,
+  "credit": "Tim Hartnell’s Giant Book of Computer Games · Ballantine Books",
+  "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+  "description": "Move through a minefield while evading robots.",
+  "hint": "Move with N, S, E or W. The robots move first. If they catch you, press a key to continue.",
+  "trial": "We checked movement, capture and another round. Sometimes the robots caught us before the first move.",
+  "pageRefs": [
+    {
+      "publication": "inCider · May 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+      "page": 28,
+      "area": [
+        [
+          0.737921,
+          0.114964,
+          0.083909,
+          0.808242
+        ]
+      ],
+      "caption": "The first strip holds Robot Minefield and the start of Grand Prix."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 28",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+    }
+  ],
+  "dated": {
+    "year": 1983,
+    "label": "Source book"
+  },
+  "dateNote": "Tim Hartnell’s first Giant Book of Computer Games appeared in Britain in 1983. The insert cites 1983 and 1984.",
+  "stripHeader": "0000009c0c26524f424f542e81000000"
+}

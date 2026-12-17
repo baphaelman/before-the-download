@@ -1,0 +1,37 @@
+{
+  "id": "triangle",
+  "title": "Triangle",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 6",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=6",
+  "sources": [
+    "Apple Sampler Library p. 6"
+  ],
+  "programHashes": [
+    "a3b302ab5ffb816753446f47942124725ba806bfa0267b1d62955a680c6f5c5a"
+  ],
+  "edition": "ea30192e0bfde926a5f80001cab334ca5720dad0b9c82f983a285f38fd63abb2",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Choose a color and decide how tightly each new triangle spirals inside the last.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "13",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=6"
+    }
+  ],
+  "author": "Gary Cornell and William Abikoff",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+  "stripHeader": "000000ac0378545249414e4701000000",
+  "hint": "Choose spacing (try 0.15), a color code (2 is violet, 6 is blue) and a size above 10. Press Return after each.",
+  "player": "graphics",
+  "trial": "We tried .15, 2 and 25. All 7,680 bytes of the finished picture matched an Apple II run."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "organ-apple",
+  "title": "Organ Apple",
+  "platform": "Apple II",
+  "category": "Sound",
+  "source": "Magazine Strips p. 43",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43",
+  "sources": [
+    "Magazine Strips p. 43"
+  ],
+  "programHashes": [
+    "7a4edab2800fed4a6b3b744e260b067471b1c1629272b19f0d09119f6a240659"
+  ],
+  "edition": "e3ffc6b42c5a0a860b1892950e95013fa627c6bc38c4c7471054df7eb5bc7147",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Turn the Apple II into an organ with two rows of keys and a space bar for rests.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 43",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43"
+    }
+  ],
+  "author": "Joseph Youngblood",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000009606934f5247414e2e81000000",
+  "player": "music",
+  "engine": "apple2",
+  "hint": "Press a key to start. Try Z, X and C or Q, W and E. Space silences the organ. Esc then Y quits.",
+  "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt."
+}

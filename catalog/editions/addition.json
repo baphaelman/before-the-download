@@ -1,0 +1,38 @@
+{
+  "id": "addition",
+  "title": "Addition",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Apple Sampler Library p. 39",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=39",
+  "sources": [
+    "Apple Sampler Library p. 39"
+  ],
+  "programHashes": [
+    "bf5603afe0eb07d9a1353174a16386196b401c0629d5a14dba9e9e8c9ed45e9e",
+    "d1ec6bd2db0ef825a5a4d3a488aaef824ffa3fc7689e1b376e5e8dced436546e"
+  ],
+  "edition": "10e3acfebadd14b8da9f70d7a39b3b5bf2e353383935a69bc5124a78b259cfd7",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Practice adding columns of digits, including the tricky business of carrying a one.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "78–79",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=39"
+    }
+  ],
+  "author": "CBS Software",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The lesson credits CBS Software and displays a 1984 copyright notice.",
+  "stripHeader": "000000e80f074144442e494e81000000",
+  "hint": "Enter a name and press Return. Y shows instructions. N goes to practice. The sampler always uses a 3 by 3 sum.",
+  "player": "text",
+  "trial": "The example accepted digits and a carry. In practice, the lesson responded to a wrong answer and showed the error report on request."
+}

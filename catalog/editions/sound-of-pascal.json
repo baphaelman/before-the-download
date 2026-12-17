@@ -1,0 +1,102 @@
+{
+  "id": "sound-of-pascal",
+  "title": "The Sound of Pascal",
+  "platform": "Macintosh",
+  "category": "Sound",
+  "source": "MacUser · October & December 1986",
+  "url": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171",
+  "author": "Steven Martin",
+  "status": "music",
+  "permission": "catalog",
+  "description": "Four printed strips hold two pieces of music for the Macintosh. In Bach’s Crab Canon, the program plays the notes backward halfway through.",
+  "trial": "We checked 184 musical values against the printed tables. A reader calibrated with our two-issue recovery reproduces the same file from October’s full-size image. We have no independent disk copy.",
+  "programHashes": [
+    "8c6fb67180b25e994871deaff74d9ac7cefa7b55b6ed261e3ee531f2b4bc5b40"
+  ],
+  "pageRefs": [
+    {
+      "publication": "MacUser · October 1986",
+      "link": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171",
+      "page": 171,
+      "area": [
+        [
+          0.549697,
+          0.10549,
+          0.084702,
+          0.809994
+        ],
+        [
+          0.648228,
+          0.10549,
+          0.084702,
+          0.809377
+        ],
+        [
+          0.746759,
+          0.104874,
+          0.085566,
+          0.80876
+        ],
+        [
+          0.846154,
+          0.104257,
+          0.084702,
+          0.772363
+        ]
+      ],
+      "caption": "The four rightmost strips hold the music program. The short strip at left is a different program."
+    },
+    {
+      "publication": "MacUser · December 1986",
+      "link": "https://vintageapple.org/macuser/pdf/MacUser_8612_December_1986.pdf#page=206",
+      "page": 206,
+      "area": [
+        [
+          0.369547,
+          0.102203,
+          0.082121,
+          0.808446
+        ],
+        [
+          0.272027,
+          0.102815,
+          0.082977,
+          0.807834
+        ],
+        [
+          0.174508,
+          0.104039,
+          0.082977,
+          0.807222
+        ],
+        [
+          0.077844,
+          0.140759,
+          0.082977,
+          0.771114
+        ]
+      ],
+      "caption": "MacUser reprinted the damaged page with the strips upside down. The left four belong to the music program."
+    }
+  ],
+  "printings": [
+    {
+      "publication": "MacUser",
+      "printed": "October 1986",
+      "page": "163",
+      "url": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171"
+    },
+    {
+      "publication": "MacUser",
+      "printed": "December 1986",
+      "page": "198",
+      "url": "https://vintageapple.org/macuser/pdf/MacUser_8612_December_1986.pdf#page=206"
+    }
+  ],
+  "dated": {
+    "year": 1986,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program displays a 1986 copyright and credits Steven Martin. The score is older.",
+  "stripHeader": "000000910bf7534f554e442e81000000"
+}

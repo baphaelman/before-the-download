@@ -1,0 +1,37 @@
+{
+  "id": "circle",
+  "title": "Circle",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 27",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27",
+  "sources": [
+    "Apple Sampler Library p. 27"
+  ],
+  "programHashes": [
+    "dee1e3fdcc7d442eed50c90908aded243364d08082d76df012ec9d424f038346"
+  ],
+  "edition": "d14b884625431ec6cd2ea282f566ee3168f1378c16890a330f37f3d8a855c683",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Watch straight lines connecting points around a circle build a string-art pattern.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "55",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27"
+    }
+  ],
+  "author": "Jeanette Sullivan and Dave Sullivan",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Applesoft BASIC Subroutines & Secrets is the source credited in the sampler.",
+  "stripHeader": "0000004e02ae434952434c4501000000",
+  "hint": "Let the lines build up. A key clears the finished picture.",
+  "player": "graphics",
+  "trial": "At the final prompt, the drawing matched all 7,680 bytes of the Apple II picture."
+}

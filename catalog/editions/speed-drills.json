@@ -1,0 +1,37 @@
+{
+  "id": "speed-drills",
+  "title": "Speed Drills",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Apple Sampler Library p. 35",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=35",
+  "sources": [
+    "Apple Sampler Library p. 35"
+  ],
+  "programHashes": [
+    "13090070ddc516e3d5063ef22e101c77f2c1c70a8bce22cdbce93efcc7c41689"
+  ],
+  "edition": "4a6e1f8fa2233b4d3451a2a3c1f0d03c3c7039ce89af0395758530fa5d379759",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Set a time limit for each math problem and decide how close an estimate must be.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "71",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=35"
+    }
+  ],
+  "author": "George Stewart",
+  "dated": {
+    "year": 1984,
+    "label": "Source book"
+  },
+  "dateNote": "The Apple Program Factory by George Stewart is the source credited in the sampler.",
+  "stripHeader": "000000560d2753504545442e01000000",
+  "player": "text",
+  "hint": "Enter a starting number and press Return. Type 0 to begin or 4 to change the time limit.",
+  "trial": "With an approximate three-second limit a blank response to a nonzero sum was marked incorrect. The original accepted an estimate within 15% and an exact answer."
+}

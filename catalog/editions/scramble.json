@@ -1,0 +1,45 @@
+{
+  "id": "scramble",
+  "title": "Scramble",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 38",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=38",
+  "sources": [
+    "Magazine Strips p. 38",
+    "Magazine Strips p. 44"
+  ],
+  "programHashes": [
+    "233ce44d992fa679e912392947b27bf5608b5641b6ee3688bfbdb36527a6c436"
+  ],
+  "edition": "0f84d8470cd8a642de5f0dce9eea910a5cc47131f6481ba0965517fea7bc318e",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Slide fifteen numbered tiles back into order and see how many moves it takes.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "June 1986",
+      "page": "Clipping 38",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=38"
+    },
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 44",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=44"
+    }
+  ],
+  "author": "Donald W. Miller Jr.",
+  "dated": {
+    "year": 1982,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000ca0667534352414d4281000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Tap Y or N, then 1–3. Type a tile number beside the gap and press Return. Or move the gap with BU, BD, BL or BR and Return.",
+  "trial": "Loaded the tile shapes and moved the blank. A valid move raised the counter and a blocked move left it unchanged."
+}

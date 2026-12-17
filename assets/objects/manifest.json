@@ -1,0 +1,467 @@
+{
+  "magazine-12": {
+    "width": 445,
+    "height": 640,
+    "image": "9a41c31bbe0bf7ebdef914356f87a90ae3e8a9b6be5350c9033c9790e7e80782"
+  },
+  "sampler-39": {
+    "width": 480,
+    "height": 636,
+    "image": "123497c81e9eab05a1335c1c7570357f0d70a71589282473c6918556c31fe55d"
+  },
+  "sampler-31": {
+    "width": 480,
+    "height": 639,
+    "image": "c471b8a35975c3e32b66d1822b17e0ac47e143fd496ce1b61c6d292f15230153"
+  },
+  "sampler-40": {
+    "width": 480,
+    "height": 629,
+    "image": "9aaf3ccb509764b8ed5fe795d75f4570c5fdffe70f9e83e388109359addbe264"
+  },
+  "sampler-24": {
+    "width": 475,
+    "height": 640,
+    "image": "109d6635d368a5789602e7fe797abb93609370fd89bc5cde61a30adf12348700"
+  },
+  "magazine-45": {
+    "width": 440,
+    "height": 640,
+    "image": "d097fbd45e0ff78d0d616b41bfff79eb53919ff65ed53cce856ab76cdbf914be"
+  },
+  "basic-5": {
+    "width": 466,
+    "height": 640,
+    "image": "f0caca6077a6a47871e5407350aaab60403f01244b72a8d40519e6cfbc0c1d26"
+  },
+  "magazine-43": {
+    "width": 480,
+    "height": 631,
+    "image": "0385da0ce1a7438c91f9ff3bd7e2e70986c570edd31fedda3ffe1519f6ff583a"
+  },
+  "sampler-7": {
+    "width": 479,
+    "height": 640,
+    "image": "f407ed2b88a87d3e14c2253aaf7a48ba76d164ab5853b67e670518a700a07afe"
+  },
+  "sampler-16": {
+    "width": 473,
+    "height": 640,
+    "image": "c9b4d4454c5b3d510d17188f748255c9978859f74d6aad3a21a618d9defcc70f"
+  },
+  "magazine-26": {
+    "width": 447,
+    "height": 640,
+    "image": "26f8c8a0176a65cf26904a5a2ee05abb0f606a9e98e8cb0406fd423148fc1d9d"
+  },
+  "magazine-7": {
+    "width": 453,
+    "height": 640,
+    "image": "f84f3164672a4f59d83977eac0499e0a5cf3e64b10b032e5cc75deb71d968a76"
+  },
+  "magazine-24": {
+    "width": 480,
+    "height": 626,
+    "image": "6d67e7e0cec95bc34e11c2eff86d05c45a90b8a91e2362ad49efe5938f8de842"
+  },
+  "sampler-33": {
+    "width": 480,
+    "height": 639,
+    "image": "c0d4c3ac8e6c61e215741854c26915e361bf5f7f33c1b86b2ac66840f78f21b3"
+  },
+  "magazine-9": {
+    "width": 450,
+    "height": 640,
+    "image": "8b855b467afba4c14de37ed08ee87de52a4bb932818f71fe1a54b2179ddd3062"
+  },
+  "magazine-10": {
+    "width": 454,
+    "height": 640,
+    "image": "722da4b1a86b787efb59c23abb11b9cc8cd766fced31e2eae9cb519e5ade0e10"
+  },
+  "magazine-36": {
+    "width": 458,
+    "height": 640,
+    "image": "95ad4a6ce2e23d284ad25a193661ba302e8a9cc12618f1c867b347d70796b72e"
+  },
+  "magazine-32": {
+    "width": 471,
+    "height": 640,
+    "image": "c8b7046c4dec6a1f7ed851c0ae28765ab399ae4127082862809b6b5b5921ba40"
+  },
+  "magazine-18": {
+    "width": 480,
+    "height": 625,
+    "image": "116741293a7b0e81c9bae9da4007bb4445c1c72273559018b7bae0ee0b4428fe"
+  },
+  "sampler-27": {
+    "width": 476,
+    "height": 640,
+    "image": "008878fed8c43ad02fa473f52bdf1bd29a498ea3716ae8efc01df7faeb93be32"
+  },
+  "sampler-19": {
+    "width": 473,
+    "height": 640,
+    "image": "a9687ffa6627ad0d3889a887a0989ce197e4b99cdcebfadb6ab61c67a200a6c2"
+  },
+  "magazine-20": {
+    "width": 453,
+    "height": 640,
+    "image": "62347d999817e362d5faeb0ca767e9b33c150cd5ebf32ddeddea5d0c564deef2"
+  },
+  "magazine-19": {
+    "width": 456,
+    "height": 640,
+    "image": "d3cd823d7a8627094e4b5d5c68800df649058b366141ff548b39f2eb725e3dd7"
+  },
+  "sampler-8": {
+    "width": 479,
+    "height": 640,
+    "image": "a5a2e190d02c309b945c4a590f41365e634f9816e8208bb8df0a0e696edef662"
+  },
+  "magazine-49": {
+    "width": 448,
+    "height": 640,
+    "image": "3e9dddf7b0739d4508a901c853015142ebf8ff0a3b7bfd9dfda3036a0772d4f2"
+  },
+  "sampler-4": {
+    "width": 480,
+    "height": 640,
+    "image": "3371aa793395a79b69389c656b7290be970c409cb618028585c5f4f28ddb6759"
+  },
+  "magazine-53": {
+    "width": 460,
+    "height": 640,
+    "image": "9cb2b7ece3390818084238f84ef1dca65e294492449e02706489c105e52b3044"
+  },
+  "sampler-18": {
+    "width": 474,
+    "height": 640,
+    "image": "30cdad588726addc603039fd4b4f8f57aa8ee7013ea3e06d00fb4be20f280d87"
+  },
+  "magazine-22": {
+    "width": 461,
+    "height": 640,
+    "image": "f28054c7a4fa140740a48e7d0b5932d52c7f3bcc18356b4d3dfbdcb7ca581596"
+  },
+  "doctor-11": {
+    "width": 246,
+    "height": 640,
+    "image": "ef42fb4ff9af788bb42d3f0b903351c678eb547cf020e91d91a0aee1ed4351ce"
+  },
+  "doctor-12": {
+    "width": 238,
+    "height": 640,
+    "image": "c6286e897786a830630826bc1019d4c4b033b6f7a8a4b4ce9bb9431d20cf066e"
+  },
+  "magazine-35": {
+    "width": 458,
+    "height": 640,
+    "image": "1428fbab0b65b54440f1ae7bb1f63ea6695fc72730505db275d7d8ea9d2da088"
+  },
+  "magazine-47": {
+    "width": 446,
+    "height": 640,
+    "image": "f7e323a19ab9d63b8fd3688c4115e6664b246479b1197c7d5ca7dd6ea11bc135"
+  },
+  "magazine-3": {
+    "width": 480,
+    "height": 344,
+    "image": "58fc8d4b56b984b1959fef463b5beb1315ef5da06173272313e197c2a6cbb5b1"
+  },
+  "sampler-10": {
+    "width": 478,
+    "height": 640,
+    "image": "e4f2199540196ac3dfcc51f5d1875e38bac2d8514bf55938274e89acf0e13052"
+  },
+  "magazine-31": {
+    "width": 480,
+    "height": 640,
+    "image": "bce42c4c6bb105ecb079edacb720b94133f2a8366793b8859bb8c0a5872bc405"
+  },
+  "sampler-11": {
+    "width": 477,
+    "height": 640,
+    "image": "eb3a88ab47fab8e32d053fd379a7c86453a0351e3aa4411db7a3f8f9c90d6de2"
+  },
+  "magazine-28": {
+    "width": 451,
+    "height": 640,
+    "image": "81723a35886cbe53112b8b8a735d48ed68fc48c67a6d8db1dbbe647c78cd84b7"
+  },
+  "sampler-30": {
+    "width": 480,
+    "height": 639,
+    "image": "c75ec149771193d695eaf282c7d7cf7306d80bee03813c9f13e2f42a12fda652"
+  },
+  "magazine-48": {
+    "width": 446,
+    "height": 640,
+    "image": "fe06e0bb978a19a405408703a68e485d786a38890ed0c083b68845d551fdd3b4"
+  },
+  "magazine-37": {
+    "width": 458,
+    "height": 640,
+    "image": "28347e29d755811a2b1407c5ec2c7813700d4ee066ca7336301631ba36ad4e28"
+  },
+  "basic-9": {
+    "width": 466,
+    "height": 640,
+    "image": "bd4a3e03993cca33635f8990f8fc2fcba18899c20bc6f2d9543f1979d0023c97"
+  },
+  "sampler-20": {
+    "width": 475,
+    "height": 640,
+    "image": "8717ad0ed1edc403a0d37a08920e3d69418ca2d5275e0d7cc6de9bf501603b56"
+  },
+  "magazine-39": {
+    "width": 480,
+    "height": 631,
+    "image": "7598322b055e1a79b6bef26b404108801cf36e34043ebfcfd3d8b353a9daac70"
+  },
+  "sampler-37": {
+    "width": 480,
+    "height": 634,
+    "image": "4c19ec7937e7f26359337acb45df87d16f6e6a704b76d030a7bd5483540e0a03"
+  },
+  "magazine-30": {
+    "width": 449,
+    "height": 640,
+    "image": "c6f9bc68e87f65258e2babc0ea6f9559817f13eca78379f0cf9b6d61dc3fde46"
+  },
+  "magazine-21": {
+    "width": 471,
+    "height": 640,
+    "image": "9176dd78f052acf9eb8fe3e965f52104b72e04a9b1f7e8d33ca8346ac29305df"
+  },
+  "nibble-17": {
+    "width": 480,
+    "height": 624,
+    "image": "43bf29c11b6080a05594ff48f92a8a7607549ac4241ffb692569986a09d0fa2b"
+  },
+  "nibble-18": {
+    "width": 480,
+    "height": 626,
+    "image": "6a0c0f16e88cba7e3b1b1e45cd3aababf03d7706e2efed61f64b6933ccb54d14"
+  },
+  "magazine-14": {
+    "width": 480,
+    "height": 634,
+    "image": "584a6341b7e91ed57c4f93b737138f2b3456ae62594cbf5c6023fc02c1419147"
+  },
+  "sampler-14": {
+    "width": 480,
+    "height": 639,
+    "image": "728775bc8e413667d9a1a40a42638feff08fe855c80521e01b9529c070c0cb1f"
+  },
+  "sampler-36": {
+    "width": 480,
+    "height": 634,
+    "image": "fe3224bcfe32e7d8f592ff26e13414bde296ac028aa9f3f77cf99bf3bc57985e"
+  },
+  "sampler-32": {
+    "width": 480,
+    "height": 639,
+    "image": "a4d9e9f0a9215e3bfc4bb619211dd25f49b2ff04964f66114dc0142beca59274"
+  },
+  "basic-8": {
+    "width": 466,
+    "height": 640,
+    "image": "75391a6dd205bb7f23e33932342d1c28984646f22fbc30cd6bb193bf7f48e1b4"
+  },
+  "sampler-15": {
+    "width": 475,
+    "height": 640,
+    "image": "17daa47f3c1257eb4934bd15370413d0113640e668e89d0aea3ecfa8f848bb18"
+  },
+  "sampler-13": {
+    "width": 476,
+    "height": 640,
+    "image": "62ecc86e93b0b5cf8a6cd180a0d3eb4cc5b279e28e9dc8ec7d06e204bf54afe8"
+  },
+  "magazine-6": {
+    "width": 447,
+    "height": 640,
+    "image": "2373e21be4f60fc19f38194e2632150c2edcd1f974b6613ce0b5269ee4f6b180"
+  },
+  "magazine-25": {
+    "width": 425,
+    "height": 640,
+    "image": "37ee7f36fe09c9e134eac51143d8dc44a2a58989437ded1c11be84655714e38e"
+  },
+  "sampler-12": {
+    "width": 477,
+    "height": 640,
+    "image": "f0cd290260e2830cf0ff80996065559e7cdaa1da0a839f86968de5c0fa9b16a3"
+  },
+  "sampler-34": {
+    "width": 480,
+    "height": 637,
+    "image": "a8073bb038c01edffd9a1e89d3e1eeca7026be2a76131c718b31307a54a9407d"
+  },
+  "byte7-187": {
+    "width": 454,
+    "height": 640,
+    "image": "fbc014ac1242ed1ddeca87b636acd41c809a26f189416a453193f81eef6bcd1a"
+  },
+  "byte8-327": {
+    "width": 453,
+    "height": 640,
+    "image": "5b6080cb95ff624fbaecdd9e5d37e75e4f01541b68764550d9f3297d1ac03cfd"
+  },
+  "sampler-21": {
+    "width": 474,
+    "height": 640,
+    "image": "a217a31d28bf70c6d22c3ffda0a3670cbeab967fd57731c0a82931a1f41168ab"
+  },
+  "magazine-38": {
+    "width": 480,
+    "height": 631,
+    "image": "79ad19436b55f870df800d2cbe7a8f98eddc1593e2849e1f028efc9601bb6b7d"
+  },
+  "magazine-44": {
+    "width": 480,
+    "height": 625,
+    "image": "9e07de98ce5db06ba7708aa77057122dbe820352c1e55cce4d7d62f81ab129a4"
+  },
+  "sampler-9": {
+    "width": 479,
+    "height": 640,
+    "image": "d3afd74a13faeac30b9cf250bae3d39bcd9a3ea7abc7a1a13f8e8c169aacf09c"
+  },
+  "sampler-23": {
+    "width": 475,
+    "height": 640,
+    "image": "40f13ef3f2790a9ea0c176b0ab6df83147d929aaec9aacfa5a9b73be405a2966"
+  },
+  "sampler-22": {
+    "width": 474,
+    "height": 640,
+    "image": "a24bebe6ca63cdb44ea143b8ffcffa0c5dc2321cce06b3c006f9041cbb6ac940"
+  },
+  "magazine-23": {
+    "width": 450,
+    "height": 640,
+    "image": "7a1e756576de92916b7a8af89c209abd128808dc87b2cdaa8e1a61c875d88414"
+  },
+  "mac10-171": {
+    "width": 457,
+    "height": 640,
+    "image": "e49d434e43a8a8b5e951849fd2d4e5e266ff76c39add0abb4c0b05c929a27036"
+  },
+  "mac12-206": {
+    "width": 458,
+    "height": 640,
+    "image": "8b001583512394b6a8099a32265312675114751dbefc7083ed17f45bd107bc8f"
+  },
+  "sampler-35": {
+    "width": 480,
+    "height": 634,
+    "image": "a489df18d5a3399c48cf25aa00533e4e66bac02e4d7a20f3b1c66437637da997"
+  },
+  "magazine-50": {
+    "width": 448,
+    "height": 640,
+    "image": "17dec03e5c9d7ec123881dfa9877b3002558ecd0f4e2a0dc36d2a32bbb6e92ed"
+  },
+  "incider-72": {
+    "width": 474,
+    "height": 640,
+    "image": "929f81fc5d2d1f5a33e37080d6be447dd09bbf573cb02e26b73ea5b1ee6c051a"
+  },
+  "magazine-27": {
+    "width": 442,
+    "height": 640,
+    "image": "5b33d60bdb8280e6f87f3cf9e4481e0f24953e75ebac325522ef6bb348c2d609"
+  },
+  "sampler-28": {
+    "width": 474,
+    "height": 640,
+    "image": "6d245a0c96b4ed66128d48c42e5354ad90526e1554c2dde460eafdb83515a2c6"
+  },
+  "nibble-20": {
+    "width": 480,
+    "height": 624,
+    "image": "8af80df06fa82703bb9aa265ad2d5dbb7ad5cb090c54d7b9b7847ddc7aa4d30e"
+  },
+  "magazine-13": {
+    "width": 463,
+    "height": 640,
+    "image": "29055be9f696579c8cbf5daa013f160ada392916873751b335b40bc516a91987"
+  },
+  "sampler-17": {
+    "width": 476,
+    "height": 640,
+    "image": "2e8436764e74cf02b48efa33c9e423c50efcf363eef7c1c7e679fc65e6a71bf9"
+  },
+  "magazine-46": {
+    "width": 446,
+    "height": 640,
+    "image": "72d7a70aa862935c27684a216835c6b1d79416eb0b7428bf193097d4ad0bd955"
+  },
+  "sampler-6": {
+    "width": 480,
+    "height": 640,
+    "image": "f7003c4d15a5494e476af0cfa2cc52894e5e57c8839945608a92b21fb1536b60"
+  },
+  "sampler-25": {
+    "width": 474,
+    "height": 640,
+    "image": "2b2e8f6f1dbb6bfb239cba82e34f3c4d5182f8d8084c6c086c1f0b9046de5d91"
+  },
+  "byte": {
+    "width": 439,
+    "height": 640,
+    "image": "364743bc5e96bfa5e70b43cf8fdf17a421361fea20e18e568a4fa1bc70872f98"
+  },
+  "mac": {
+    "width": 461,
+    "height": 640,
+    "image": "80b85840f011b88cb692235034341ca48588ee6a2299f45886a81f87e61dbafb"
+  },
+  "inc": {
+    "width": 474,
+    "height": 640,
+    "image": "0bc7c922f4783cdf2d503844ecffd87740fd91a3ea092f12e9807a3ac2b93a57"
+  },
+  "brians-theme": {
+    "width": 480,
+    "height": 316,
+    "image": "c8dafd49faf27a272d83a7967bb754b65b5a427db33267ce133858ec030bb426"
+  },
+  "color-demosoft": {
+    "width": 480,
+    "height": 316,
+    "image": "c68b0e1f46f02ff5b864ebccffe82f1c088e5c36afa7abfdf21ac7853dcf2472"
+  },
+  "sep1": {
+    "width": 480,
+    "height": 619,
+    "image": "86bd93c4b1dc21b53c0232d2a3c834c22094d7ae7640411ddfca61fe554f9bc4"
+  },
+  "sep80": {
+    "width": 480,
+    "height": 637,
+    "image": "9d8a310420b60072105e6ae347405a73afc683486ac6ff3840b9667e8aa2bfbf"
+  },
+  "sep85": {
+    "width": 480,
+    "height": 453,
+    "image": "b992e2f88d605eca68646a8a7da167ff4c0b2c566dd0c0ad76db0d0ce945f180"
+  },
+  "sep86": {
+    "width": 480,
+    "height": 457,
+    "image": "826491065a7c31bc5fcac91ee041cbfa4aaa0618405832b1a1173bda47d59931"
+  },
+  "sep94": {
+    "width": 479,
+    "height": 640,
+    "image": "eb6e05551939f62079c7c49a7cd66b0b5ec790b1503d170a478e2c0732d54966"
+  },
+  "may35": {
+    "width": 480,
+    "height": 463,
+    "image": "91545513f48dde765d7fa14cb30a81510675c55711dfb1f3ea021443653bbfa3"
+  }
+}

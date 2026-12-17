@@ -1,0 +1,38 @@
+{
+  "id": "disk-doctor",
+  "title": "Disk Doctor",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Nibble Disk Doctor p. 11–12",
+  "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+  "sources": [
+    "Nibble Disk Doctor p. 11–12"
+  ],
+  "programHashes": [
+    "049b26421ec2569e24dd58be905eb81507252d5b599ee42fafe1f5f8d17a489f"
+  ],
+  "edition": "560c13a16f89c04c973d18463f403079133df12ec99c456b5174432db9d9dead",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Examine the contents of a floppy disk and try to recover deleted files.",
+  "printings": [
+    {
+      "publication": "Nibble Disk Doctor",
+      "printed": "1985",
+      "page": "PDF 11–12",
+      "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+    }
+  ],
+  "author": "Ben E. Colley",
+  "dated": {
+    "year": 1981,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program lists a 1981 copyright and January 1982 date. Its StripWare page credits Nibble volume III, 1983.",
+  "stripHeader": "000000bd0aaa4449534b204481000000",
+  "player": "printer",
+  "engine": "apple2",
+  "hint": "Enter 1, then track 17 and sector 15, each with Return. Type Y and Return for a printout of this temporary disk’s directory sector.",
+  "trial": "Reassembled the three strips across two pages and compared all 256 bytes of a printed sector with the virtual disk."
+}

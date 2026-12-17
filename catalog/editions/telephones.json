@@ -1,0 +1,37 @@
+{
+  "id": "telephones",
+  "title": "Telephones",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 36",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36",
+  "sources": [
+    "Apple Sampler Library p. 36"
+  ],
+  "programHashes": [
+    "f38bb6a141500c108ce5eba2f13b5d4ce9c4d3116a04e42cfa6fb0389eb77aed"
+  ],
+  "edition": "844efb10cb2e46e686af5be8a86504482b7d2d779cbe6eebbce337ff1f30d197",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Find words hidden in a seven-digit phone number or turn a word into a number.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "72",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36"
+    }
+  ],
+  "author": "George Stewart",
+  "dated": {
+    "year": 1984,
+    "label": "Source book"
+  },
+  "dateNote": "The Apple Program Factory by George Stewart is the source credited in the sampler.",
+  "stripHeader": "000000f407db54454c45504801000000",
+  "hint": "Enter 1 for names or 2 for numbers. Try a short number like 23. At the printer prompt, Return selects the screen.",
+  "player": "printer",
+  "trial": "A name produced a number. Going the other way, two digits gave nine letter pairs on paper. Only the screen and the paper preview are connected."
+}

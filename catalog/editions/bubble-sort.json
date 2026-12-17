@@ -1,0 +1,118 @@
+{
+  "id": "bubble-sort",
+  "title": "Bubble Sort",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 7",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+  "sources": [
+    "Magazine Strips p. 7"
+  ],
+  "programHashes": [
+    "b9f8d61931144bea6054889228bb6d2d0b2432a53f3467666ccec0db8dd4eb99"
+  ],
+  "edition": "8b679483c17ef9524f968c26f98c8e059e48f94636f6b0ef51fbbbaa3f0cf6af",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Alex May",
+  "credit": "UpTime · volume 10, number 9",
+  "creditNote": "The A+ ad and program title name Alex May. The archived program identifies the UpTime issue.",
+  "description": "Watch an Apple II arrange colors or numbers in order.",
+  "pageRefs": [
+    {
+      "publication": "A+ · April 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+      "page": 7,
+      "area": [
+        [
+          0.545515,
+          0.075971,
+          0.092137,
+          0.83302
+        ],
+        [
+          0.659136,
+          0.076128,
+          0.092359,
+          0.832707
+        ],
+        [
+          0.7732,
+          0.076441,
+          0.092359,
+          0.832237
+        ],
+        [
+          0.887486,
+          0.076754,
+          0.093245,
+          0.830044
+        ]
+      ],
+      "caption": "A+ used the four rightmost strips for Bubble Sort. The other two contain Tower Puzzle."
+    },
+    {
+      "publication": "inCider · May 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=24",
+      "page": 24,
+      "area": [
+        [
+          0.426272,
+          0.190578,
+          0.083068,
+          0.624943
+        ],
+        [
+          0.539348,
+          0.190425,
+          0.081479,
+          0.625095
+        ],
+        [
+          0.653418,
+          0.191188,
+          0.081876,
+          0.625095
+        ],
+        [
+          0.7657,
+          0.191798,
+          0.083466,
+          0.62479
+        ],
+        [
+          0.87659,
+          0.19256,
+          0.085652,
+          0.619302
+        ]
+      ],
+      "caption": "This later printing uses five strips for the same program. The scan is cropped at the left edge in the archive."
+    }
+  ],
+  "barcodeCount": 4,
+  "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "April 1986",
+      "page": "69",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7"
+    },
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 24",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=24"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "UpTime copyright"
+  },
+  "dateNote": "The program names UpTime volume 10, number 9. The inCider reprint credits the UpTime programs to Viking Technologies, 1985.",
+  "stripHeader": "000000490913425542424c4581000000",
+  "hint": "Press Return for the menu. Choose 3 for a color sort, or 5 for the second menu.",
+  "player": "graphics"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "one-liners",
+  "title": "One Liners",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Apple Sampler Library p. 4",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4",
+  "sources": [
+    "Apple Sampler Library p. 4"
+  ],
+  "programHashes": [
+    "9fd3f5361758596010530774ee07d99a22be2a3561b0bc7fab902b04d04c2229"
+  ],
+  "edition": "f913501ae46124b901569f73f93ad0360721a25b18245af7032f7c1b7730d2ce",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Eight contest winners each fit a program on one line, from an alarm timer to a game.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "8",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "The sampler describes a selection from January through August 1985 issues of Nibble.",
+  "stripHeader": "000000cb071c4f4e452e4c4901000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Tap 1–8. Try 4 for a picture or 2 for sound. Use left and right in Space Pilot. Some entries take a while to draw.",
+  "trial": "Exercised the original selection menu, graphics, countdown, steering and speaker."
+}

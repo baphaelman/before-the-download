@@ -1,0 +1,55 @@
+/* Program-specific Mac desktop. Everything inside the white drawing area
+   comes from the guest's QuickDraw calls, apart from the blue input marker. */
+.macGuess{width:100%;min-width:0;container-type:inline-size}
+.macGuess button:active:not(:disabled){transform:none}
+.macGuess .mgrDesk{position:relative;color:#111;background:repeating-conic-gradient(#888 0% 25%,white 0% 50%) 0 0 / 4px 4px;border:2px solid #141820;border-radius:8px;overflow:hidden;isolation:isolate;user-select:none}
+.macGuess .mgrBar{position:relative;display:flex;align-items:stretch;min-height:clamp(30px,5cqw,38px);padding:0 1.3%;background:#fff;border-bottom:1px solid #000;z-index:3}
+.macGuess .mgrBar button{display:block;font:700 clamp(13px,2.6cqw,17px)/1 Arial,sans-serif;color:black;padding:6px 2.2cqw}
+.macGuess .mgrBar button:is(:hover,:focus-visible,[aria-expanded=true]):not(:disabled){background:#000;color:white}
+.macGuess .mgrBar button:focus-visible{outline-offset:-2px}
+.macGuess .mgrMenu{position:absolute;top:100%;width:max-content;max-width:100%;border:1.5px solid #111;box-shadow:2px 2px #111;background:white}
+.macGuess .mgrMenu button{position:relative;text-align:left;width:100%;min-height:33px;padding:6px 16px 6px 29px}
+.macGuess .mgrMenu button.checked:before{content:"✓";display:grid;place-items:center;position:absolute;inset:0 auto 0 0;width:28px}
+.macGuess .mgrWindow{margin:1.6%;background:#fff;border:1.5px solid #111;box-shadow:1px 1px #000}
+.macGuess .mgrTitle{position:relative;background:#fff;display:grid;place-items:center;border-bottom:1px solid #000;min-height:clamp(21px,4.1cqw,29px);font:700 clamp(12px,2.35cqw,17px)/1 Arial,sans-serif}
+.macGuess .mgrTitle:before{content:'';position:absolute;inset:14% 1%;background:repeating-linear-gradient(black 0,black 1px,white 1px,white 17%)}
+.macGuess .mgrTitle strong{isolation:isolate;background:#fff;padding-inline:1.8cqw}
+.macGuess .mgrView{position:relative;width:100%}
+.macGuess .mgrCanvas{display:block;width:100%;height:auto;image-rendering:pixelated;touch-action:none;cursor:pointer}
+.macGuess .mgrCanvas:focus-visible{outline-offset:-2px}
+.macGuess .mgrCursor,.macGuess .mgrDrag{position:absolute;translate:-50% -50%;width:5.1%;aspect-ratio:1;pointer-events:none}
+.macGuess .mgrCursor{outline:2px solid #1848c9;border-radius:20%}
+.macGuess .mgrDrag canvas{width:100%;height:100%;border:1px solid black;image-rendering:pixelated}
+.macGuess .mgrPopup,.macGuess .mgrClosed{position:absolute;inset:50% auto auto 50%;translate:-50% -50%;width:min(88%,310px);padding:10px 12px;border:2px solid #000;box-shadow:inset 0 0 0 2px white,inset 0 0 0 3px #000,3px 3px #111;background:white;color:black;font:600 clamp(12px,2.25cqw,15px)/1.25 Arial,sans-serif;text-align:left}
+.macGuess .mgrClosed{display:grid;place-items:center}
+.macGuess .mgrPopup p{font:inherit;color:black;margin:0 0 8px;overflow-wrap:anywhere}
+.macGuess .mgrScore{width:42%;right:1%;left:auto;translate:0 -50%;padding:9px 8px;font-size:clamp(10px,2.2cqw,15px)}
+.macGuess .mgrReply{display:flex;flex-direction:column;gap:clamp(2px,.65cqw,6px)}
+.macGuess :is(.mgrReply,.mgrClosed) button{align-self:stretch;border:1px solid #000;border-radius:6px;min-height:clamp(22px,5.7cqw,37px);padding:2px}
+.macGuess .mgrReply button:first-child{border:2px solid black;order:1}
+.macGuess :is(.mgrReply,.mgrClosed) button:is(:hover,:focus-visible):not(:disabled){background:black;color:white}
+.macGuess .mgrReply button:focus-visible{outline-offset:1px}
+.macGuess .mgrPrompt{display:flex;align-items:center;min-height:4.5em;margin:5px 0 7px;line-height:1.42;font-size:15px;font-weight:520;color:var(--ink)}
+.macGuess .mgrKeys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(3px,1.1cqw,8px)}
+.macGuess .mgrKeys button{display:grid;place-items:center;gap:4px;min-width:0;min-height:53px;line-height:1;padding:5px 0 4px;border:1px solid #b5b6aa;border-radius:6px;background:#fffef8;font:600 12px/1 var(--mono)}
+.macGuess .mgrKeys button:hover:not(:disabled){color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);border-color:var(--blue)}
+.macGuess .mgrKeys canvas{max-width:90%;height:auto;outline:1px solid black;outline-offset:-1px}
+.macGuess .mgrActions,.macGuess .mgrActions div{display:flex;align-items:center;gap:6px}
+.macGuess .mgrActions{margin-top:10px}
+.macGuess .mgrActions div{margin-left:auto}
+.macGuess .mgrActions button{height:41px;min-width:39px;display:grid;place-items:center;padding:6px 12px;font-size:15px;line-height:1}
+.macGuess .mgrActions div button{font:600 19px/1 system-ui}
+.macGuess .mgrActions button.mgrSend{min-width:68px}
+.macGuess .mgrInfo{margin:12px 0;font-size:14px}
+.macGuess summary{font-size:14px;font-weight:600}
+.macGuess pre{font:500 13px/1.4 var(--mono);white-space:pre;overflow:auto}
+@container (max-width:430px){
+ .macGuess .mgrCanvas{image-rendering:auto}
+ .macGuess .mgrPrompt{min-height:5.9em;font-size:14px}
+ .macGuess .mgrActions button{padding:5px 7px;font-size:13px;min-width:33px}
+ .macGuess .mgrActions button.mgrSend{min-width:49px}
+ .macGuess .mgrScore{width:43%;font-size:clamp(9px,2.83cqw,12px);line-height:1.12;padding:7px}
+ .macGuess .mgrReply{gap:2px}
+ .macGuess .mgrScore p{margin-bottom:4px}
+ .macGuess .mgrScore button{min-height:clamp(17px,6.75cqw,27px);padding:0}
+}

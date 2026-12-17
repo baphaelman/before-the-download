@@ -1,0 +1,34 @@
+{
+  "id": "switch",
+  "title": "Switch",
+  "platform": "Macintosh",
+  "category": "Utility",
+  "source": "Nibble Mac · May/June 1986",
+  "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n19/mode/1up",
+  "author": "Scott Gillespie",
+  "status": "archive",
+  "permission": "public-domain",
+  "notice": "The DA and source are public domain.",
+  "evidence": "https://usenet.trashworldnews.com/?thread=239485",
+  "sourceCode": "https://usenet.trashworldnews.com/?thread=239484",
+  "description": "On an early Macintosh, quitting a program usually brought back the Finder desktop. Switch let you pick another application to open instead.",
+  "trial": "The original accessory recognized applications on a simulated disk, changed the Finder name, and refused a 16-character name. Its 1,798-byte resource fork matches the author’s release. The source comes from a separate post.",
+  "programHashes": [
+    "b3111226c26937c48b8a695e9ad450289f644d99f97e59e44f9a1bb11edb8690"
+  ],
+  "printings": [
+    {
+      "publication": "Nibble Mac",
+      "printed": "May–June 1986",
+      "page": "Archive leaf 19",
+      "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n19/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Author release"
+  },
+  "dateNote": "Scott Gillespie posted the program and source on November 2, 1985.",
+  "engine": "mac68k",
+  "hint": "Choose a name in the Switch menu. The tiny window on the right shows what the Mac would open next."
+}

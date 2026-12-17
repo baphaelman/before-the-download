@@ -1,0 +1,56 @@
+{
+  "id": "kentucky-derby",
+  "title": "Kentucky Derby",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 28",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+  "sources": [
+    "Magazine Strips p. 28"
+  ],
+  "programHashes": [
+    "63a00dc617ca6fcc9e8d74312cc31b5afc1bdecace41dc56f5283fdcd09c52ea"
+  ],
+  "edition": "e9679a1ab04f5ccdace561b1d6beb5a84018ba73eee2453c8e573232cf403a35",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": null,
+  "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+  "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+  "description": "Take turns picking horses at a text-based race meeting.",
+  "hint": "Enter two names, each followed by Return. The game uses fictional money.",
+  "trial": "We ran two races, checked the result and left the game.",
+  "pageRefs": [
+    {
+      "publication": "inCider · May 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+      "page": 28,
+      "area": [
+        [
+          0.850733,
+          0.114811,
+          0.08283,
+          0.807026
+        ]
+      ],
+      "caption": "The second strip holds the end of Grand Prix and all of Kentucky Derby."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 28",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The insert credits Tim Hartnell’s Second Giant Book of Computer Games, published in 1985.",
+  "stripHeader": "0000009c0c26524f424f542e81000000"
+}

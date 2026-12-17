@@ -1,0 +1,56 @@
+{
+  "id": "mugwump",
+  "title": "Mugwump",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 24",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+  "sources": [
+    "Apple Sampler Library p. 24"
+  ],
+  "programHashes": [
+    "2c465ad6ceb8e9d1689a61d2a48181a21dec581086e342616a9659391a4c99aa"
+  ],
+  "edition": "b8ceb2c7b301a095b51be5bf661832fbb51172552d82f6b5ea8b76d4916e7dde",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": null,
+  "credit": "BASIC Computer Games · edited by David H. Ahl",
+  "creditNote": "Apple Sampler Library, printed p. 49. The booklet identifies an editor and illustrator George Beker, without naming a game author.",
+  "description": "Find four creatures hidden on a ten-by-ten grid.",
+  "hint": "Enter a pair of coordinates such as 4,5 and press Return. Use the distances to narrow your next guess.",
+  "trial": "The game reported distances to the creatures and advanced to turn two.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+      "page": 24,
+      "area": [
+        [
+          0.849556,
+          0.272945,
+          0.078958,
+          0.458901
+        ]
+      ],
+      "caption": "One printed strip contains Mugwump."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "49",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24"
+    }
+  ],
+  "dated": {
+    "year": 1978,
+    "label": "Source book"
+  },
+  "dateNote": "A one-creature predecessor appeared in April 1973. This four-creature version credits BASIC Computer Games, edited by David H. Ahl. The exact date of the Apple II adaptation is unknown.",
+  "stripHeader": "0000009d056c4d554757554d01000000"
+}

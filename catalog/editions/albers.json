@@ -1,0 +1,56 @@
+{
+  "id": "albers",
+  "title": "Albers",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 31",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+  "sources": [
+    "Apple Sampler Library p. 31"
+  ],
+  "programHashes": [
+    "34661601f528e7c4143a50386388ce113ea6fb1c965c5ea05d16701f35aac8f3"
+  ],
+  "edition": "37210ec4a0c92b31c7fba9980ab492b1280ceb9986d1ca8ae3039ff3214d31f4",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "author": "Michael Crichton",
+  "credit": "Creative Computing · February 1985",
+  "creditNote": "Apple Sampler Library, printed p. 63 and the program credit. Spelling as printed. No inference about the author’s identity beyond the credited name.",
+  "description": "Watch a changing composition of nested colors.",
+  "hint": "No keys needed. Pause on a pattern or change the drawing speed.",
+  "trial": "Three different frames appeared at three points in the run.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+      "page": 31,
+      "area": [
+        [
+          0.84886,
+          0.272454,
+          0.07577,
+          0.322469
+        ]
+      ],
+      "caption": "One printed strip contains Albers."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "63",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to the February 1985 issue of Creative Computing.",
+  "stripHeader": "000000ed030f414c4245525301000000",
+  "player": "graphics"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "starwatch",
+  "title": "Starwatch",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 6",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6",
+  "sources": [
+    "Magazine Strips p. 27",
+    "Magazine Strips p. 6"
+  ],
+  "programHashes": [
+    "105339d7910ab69c42c4b7f4426f259d0f5ae8e658da0bb61b5beb1a5f97faa6"
+  ],
+  "edition": "2240e7a372b0e15a26bbd52c186e7f9137cb6d1f2e34223e60d970b9f9446b95",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Follow Halley’s Comet through the constellations and test how many you can recognize.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "May 1986",
+      "page": "Clipping 6",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6"
+    },
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 27",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=27"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "UpTime copyright"
+  },
+  "dateNote": "The inCider insert credits the UpTime programs to Viking Technologies, 1985.",
+  "stripHeader": "0000000a0c3a53544152574181000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "B draws constellations. Press Return to step through them or Esc for the menu. Use C for the quiz or D to follow Halley’s Comet.",
+  "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path."
+}

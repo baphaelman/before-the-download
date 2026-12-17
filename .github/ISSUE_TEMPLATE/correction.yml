@@ -1,0 +1,31 @@
+name: Correct an entry
+description: Document a different author, page, publication, version or other catalog detail.
+title: "[Correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use public links or a brief source description. This is a public discussion. Keep personal information, copyrighted page images and program files out of the report.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry title or link
+      placeholder: "Mugwump"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Tell us what the entry says now and what you believe is more accurate. Uncertainty is fine.
+      placeholder: "The name under the illustration appears to be the illustrator’s credit. The page lists the editor separately."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where can someone check this?
+      description: Share a public link, the publication and page, or another way to find the evidence. If two versions disagree, identify each one.
+      placeholder: "Apple Sampler Library, printed page 49, PDF page 24, byline beneath the description"
+    validations:
+      required: true

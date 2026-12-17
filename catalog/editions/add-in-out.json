@@ -1,0 +1,33 @@
+{
+  "id": "add-in-out",
+  "title": "Add In Out",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 12",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12",
+  "sources": [
+    "Magazine Strips p. 12"
+  ],
+  "programHashes": [
+    "7f3799dafe9923a700319eeaecd84caeec28ffe5c20af4d27f20312ebd60ff9d"
+  ],
+  "edition": "49e0ba83ec5e87bb0b29d07443515550d385cf2f8a8a57241c9afeae25c9aa65",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "An update lets BASIC programs call the In & Out extension with a single ampersand.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "February 1987",
+      "page": "123",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12"
+    }
+  ],
+  "dateNote": "The update appears in the February 1987 Hints/Techniques column. A separate creation date is unconfirmed.",
+  "stripHeader": "0000004d09a848494e54532f81000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "At the ] prompt, try the word wrap comparison or type a BASIC command. Put & before PRINT to keep whole words together.",
+  "trial": "After installation, printing the same sentence with and without & moved the last word intact to the next line."
+}

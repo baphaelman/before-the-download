@@ -1,0 +1,39 @@
+{
+  "id": "stack-attack",
+  "title": "Stack Attack",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "inCider · June 1986",
+  "url": "https://archive.org/details/inCider_1986-06/page/n71/mode/1up",
+  "sources": [
+    "inCider June 1986 (archive leaf 71)"
+  ],
+  "programHashes": [
+    "892cefdc6faaa5816f0318872aebd894bf27c18e6ec1b87aebc1d02a510b3a42",
+    "dd351a40b91fec7b98f278fe030d5ed07f91275dea4a33d7d7e0f2b6fcfe5f6c"
+  ],
+  "edition": "1c364412d3b2e1937947e6410f8b61e3c362ebc01d3415f2be06dd9e08e05f5d",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Beat the computer to four in a row on a stack of four game boards.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "June 1986",
+      "page": "Archive leaf 71",
+      "url": "https://archive.org/details/inCider_1986-06/page/n71/mode/1up"
+    }
+  ],
+  "author": "Subu Magge",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program carries a 1984 inCider copyright. The June 1986 insert reprints it.",
+  "stripHeader": "00000086080a535441434b2e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Y to play first, N for the computer. Tap three digits from 1–4 for level, column and row. The computer takes time to reply.",
+  "trial": "Played on two levels, received replies and tested an occupied square. The first reply took around 18 seconds at normal speed."
+}

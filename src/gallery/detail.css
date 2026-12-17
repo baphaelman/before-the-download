@@ -1,0 +1,65 @@
+/* Figure 1 and the line on p. 79 are windows onto the unmodified scans. */
+#groove .drsChoose{margin-top:0;margin-bottom:10px}
+.printedYoke{position:absolute;display:block;overflow:hidden;width:94%;top:50%;left:3%;aspect-ratio:1062/562;transform:translateY(-50%);box-shadow:1px 2px 6px #31190e55}
+.printedYoke img,.lineCrop img{display:block;position:absolute;max-width:none;height:auto}
+.printedYoke img{width:116.29%;left:-10.54%;top:-126%}
+.seePage:has(.printedYoke:not([hidden])){background:var(--board)}
+.plateHead .openScan{flex:none}
+.pulseStudy{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);align-items:start;gap:clamp(22px,3.2vw,50px);border-top:3px double;padding:26px 0 29px}
+.quoteIntro h2{font:400 clamp(23px,2.38vw,34px)/1.13 var(--coverHead);letter-spacing:-.025em;margin:.36em 0}
+.pulseStudy p{font:400 clamp(15px,1.31vw,19px)/1.39 var(--bodyface);margin:.65em 0;color:inherit}
+.pulseStudy .dateline{font:700 clamp(11px,1vw,15px) var(--mono);letter-spacing:0}
+.quoteIntro .lineCrop{display:block;position:relative;overflow:hidden;width:min(100%,392px);aspect-ratio:200/33;background:#bacb74;border:0;box-shadow:0 0 0 1px currentColor;margin-top:17px;cursor:zoom-in}
+.lineCrop img{width:622.5%;left:-380.5%;top:0;transform:translateY(-69.45455%)}
+.lineCrop span{position:absolute;left:79.8%;top:13%;height:65%;width:10.5%;border:2px solid #982110;box-shadow:0 0 0 1.2px #fff6bd,0 0 0 1.4px #fff6bd inset;background:#ffe97660}
+.quoteIntro .scanQuote{display:block;font:700 14px var(--sans);padding:9px 0;text-decoration:underline;text-underline-offset:.22em}
+.pulseSwitch{display:flex;gap:0}
+.pulseSwitch button{background:transparent;color:var(--ink);border:1px solid currentColor;min-height:40px;flex:1;font:700 15px var(--sans);padding:4px 6px}
+.pulseSwitch button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--stock)}
+.pulseSwitch button:hover{ text-decoration:underline;text-underline-offset:.2em}
+.pulseSwitch button:focus-visible{position:relative;z-index:1}
+.quoteGraph svg{display:block;width:100%;height:auto;margin:13px auto 8px}
+.quoteGraph text{font:700 29px var(--mono)}
+.quoteGraph figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap;font:700 13px/1.3 var(--mono)}
+.quoteGraph strong{color:var(--rubric)}
+[data-checked=true] .quoteGraph strong{color:#035735}
+[data-edition=sleeve] [data-checked=true] .quoteGraph strong{color:#b2e5b2}
+[data-edition=listing] .quoteIntro h2{font-weight:700;letter-spacing:-.055em}
+.quoteGraph p{margin-bottom:0}
+@container(max-width:412px){
+ .recordSound label{display:grid;grid-template-columns:1fr;gap:6px}
+ .recordSound select{width:100%;font-size:14px}
+ .recordSound select:disabled{display:none}
+}
+@container(max-width:345px){
+ .drs .drsChoose select{font-size:12px;padding-inline:3px}
+ .drs .drsChoose .drsQuick{font-size:12px;padding-inline:5px}
+ [data-edition=listing] .drs .drsChoose select,[data-edition=listing] .drs .drsChoose .drsQuick{font-family:Arial,sans-serif}
+}
+@media(max-width:750px){
+ .pulseStudy{grid-template-columns:minmax(0,1fr);gap:12px;padding-block:22px}
+ .pulseSwitch button{font-size:14px}
+ .pulseStudy .dateline{font-size:11px}
+ .pulseStudy h2{font-size:clamp(23px,6vw,32px)}
+ .quoteGraph figcaption{display:grid;gap:5px;font-size:12px}
+ [data-edition=listing] .pulseSwitch button{font-size:13px}
+ .quoteGraph text{font-size:35px}
+}
+@media(max-width:380px){.pulseSwitch button{font-size:13px}}
+.leadArticle .dateline{line-height:1.25}
+.leadArticle .dateline:before{box-sizing:content-box}
+.leadArticle .coverType{margin-block:.27em .28em}
+.paperFrame .frontStory .leadArticle .deckText{min-height:var(--deckSpace,6.9cqw)}
+@media(max-width:1100px){.frontStory{--deckSpace:87px}}
+@media(max-width:720px){.frontStory{--deckSpace:clamp(94px,18.8cqw,112px)}}
+@media(max-width:505px){.frontStory{--deckSpace:96px}}
+@media(min-width:1101px){
+ .frontStory .featureActions .runCover,.frontStory .featureActions .listenCover{min-height:100%;max-height:100%}
+}
+@media(min-width:721px){
+ .mainNav .tools{min-width:0}
+}
+
+#groove .drs .drsChoose .drsQuick{display:inline-flex;align-items:center;white-space:nowrap}
+.leadArticle .dateline{height:1.42em}
+[data-edition=sleeve] .leadArticle .dateline:before{box-sizing:border-box;width:1.08em;height:1.08em}

@@ -1,0 +1,55 @@
+.drs{--drs-rule:var(--line,#aaa08b);--drs-ink:var(--ink,#27231e);--drs-primary:var(--rust,#922d1f);--drs-label:var(--mono,monospace);min-width:0;color:var(--drs-ink);container-type:inline-size}
+.drs button,.drs select{font:600 14px/1.1 var(--sans,system-ui);cursor:pointer;background:transparent;border:1px solid var(--drs-rule);border-radius:3px;padding:9px 12px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;color:inherit}
+.drs button:is(:hover,:focus-visible):not(:disabled){border-color:currentColor}
+.drs button:disabled{opacity:.48;cursor:default}
+.drs .drsQuick,.drs button[aria-pressed=true]{color:var(--paper,#faf5e9);background:var(--drs-ink);border-color:var(--drs-ink)}
+.drs .drsQuick{background:var(--drs-primary);border-color:var(--drs-primary)}
+.drsTabs,.drsTabs>div,.drsBar,.drsKeyRow,.drsChoose,.drsChoose label{display:flex;align-items:center;gap:6px}
+.drsTabs{justify-content:space-between;margin-bottom:10px}
+.drsTabs>div{gap:0}
+.drsTabs>div button{border-radius:3px 0 0 3px;min-width:85px}
+.drsTabs>div button+button{border-radius:0 3px 3px 0}
+.drsStage{position:relative;width:100%;aspect-ratio:4/3;background:#1f211e;overflow:hidden;border:1px solid #4b453d}
+.drsStage:focus-within{outline:2px solid var(--drs-primary);outline-offset:2px}
+.drsTube,.drsRoll{position:absolute;inset:0;padding:2.5%}
+.drsRoll{background:#d8d1be;overflow:auto;overscroll-behavior:contain}
+.drsRoll:not(.drsLarge){display:grid;place-items:center}
+.drsEmpty{position:absolute;inset:auto;text-align:center}
+.drsRoll:not(.drsLarge) .drsPaper{height:100%;width:100%;position:absolute;inset:0;box-sizing:border-box;object-fit:contain;padding:1.65%}
+.drsLarge .drsPaper{display:block;width:max(100%,1170px);height:auto;max-width:none}
+.drs .drsScreen{display:block;image-rendering:pixelated;width:100%;height:100%;background:black}
+.drs .drsKeys{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;cursor:text;padding:0}
+.drsBar{min-height:37px;margin-top:6px;justify-content:flex-end;gap:14px}
+.drsBar .drsProgress{margin-right:auto;font:500 12px/1.3 var(--drs-label);text-transform:uppercase;letter-spacing:.03em}
+.drsBar button{border:0;padding:5px 0;font-size:13px}
+.drsBar button:hover{text-decoration:underline}
+.drs .drsTip{margin:1px 0 10px;font:480 15px/1.42 var(--sans,system-ui);min-height:4.26em;color:inherit}
+.drsKeyRow button{flex:1;min-width:0;padding-left:5px;padding-right:5px}
+.drsKeyRow button:nth-last-child(-n+2){flex:1.55}
+.drsChoose{margin-top:8px}
+.drsChoose label{font:550 14px/1.2 var(--sans,system-ui);min-width:0;flex:1;gap:10px}
+.drsChoose select{flex:1;min-width:0;background-color:transparent;color:inherit;padding-inline:8px 24px;text-overflow:ellipsis}
+.drs details{margin-top:16px;font-size:14px}
+.drs pre{max-height:420px;overflow:auto;white-space:pre;font:13px/1.3 var(--drs-label)}
+.drs [hidden]{display:none!important}
+@container(max-width:465px){
+ .drs button,.drs select{font-size:13px;padding:8px}
+ .drs .drsKeys{font-size:16px}
+ .drs .drsTip{font-size:14px;min-height:5.7em}
+ .drs .drsKeyRow{gap:4px}
+ .drs .drsKeyRow button{padding:6px 2px}
+ .drs .drsBar{gap:8px}
+ .drs .drsBar button{padding:6px 0}
+ .drsBar .drsProgress{font-size:11px}
+ .drs .drsChoose{display:grid;align-items:stretch;grid-template-columns:minmax(0,1fr) auto}
+ .drs .drsChoose label{font-size:0;gap:0}
+ .drs .drsChoose select{width:100%;padding-inline:5px 20px}
+ .drs .drsTabs>div button{min-width:70px}
+}
+
+
+.drsTabs>div:last-child button{min-width:0}
+.drsTabs>div:last-child button:only-child{border-radius:3px}
+@container (max-width:375px){
+ .drs .drsTabs>div button{padding-inline:7px;min-width:0;font-size:12px}
+}

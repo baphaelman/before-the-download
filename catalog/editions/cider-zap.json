@@ -1,0 +1,38 @@
+{
+  "id": "cider-zap",
+  "title": "Cider Zap",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 18",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=18",
+  "sources": [
+    "Magazine Strips p. 18"
+  ],
+  "programHashes": [
+    "32f1e51df7c47e3c041b95d757267735cf9b697264959ce7290148eb87210f48"
+  ],
+  "edition": "390593f52f4822a3cca6f5a926e4cabbd9db1f1d4b50d52aa72ef2c45aab3e61",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Inspect a floppy disk one sector at a time, check for damage or recover deleted files.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "June 1986",
+      "page": "Clipping 18",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=18"
+    }
+  ],
+  "author": "Michael Petersen",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000008608a743494445522e81000000",
+  "player": "printer",
+  "engine": "apple2",
+  "hint": "Press a key, then 1. Accept slot 6 and drive 1 with Return. Try track 17 and sector 15 to see the directory of this temporary disk.",
+  "trial": "Read the directory, edited a blank sector, rebooted and checked that only the intended byte changed."
+}

@@ -1,0 +1,152 @@
+{
+  "red2blue": {
+    "label": "Reconstructed strip",
+    "caption": "This drawing reproduces the program strip from BYTE. Both 1986 printings gave the same 599 bytes, including the header. A separate instruction strip is omitted.",
+    "bytes": 562,
+    "source": "https://archive.org/details/byte-magazine-1986-07/page/n186/mode/1up",
+    "fileSHA256": "ab860f14250d9c32333325bd0a11a9dbc96bc0436ff9ed01885e90f7d68ef6d0",
+    "matchesOriginalPackets": true,
+    "grid": {
+      "nibbles": 7,
+      "cell": 11,
+      "row": 18,
+      "syncRows": 9,
+      "heightCode": 96,
+      "headerHeight": 84,
+      "margin": 24,
+      "dpi": 1200
+    },
+    "strips": [
+      {
+        "file": "red2blue-1.png",
+        "sequence": 1,
+        "width": 818,
+        "height": 3390,
+        "rows": 172,
+        "packetBytes": 599,
+        "packetSHA256": "c602432d971a2d3720d616a266eea3e88519caa63d30dd0044a68f9a9142e241",
+        "sha256": "bc68d85d4adc2f0412ffa4b145b9243418f42e59102d6035be4bc847b7b0974b"
+      }
+    ]
+  },
+  "switch": {
+    "label": "New encoding",
+    "caption": "The two magazine strips also contained a separate manual. We encoded Switch alone, so the second strip here is much shorter. The recovered program is unchanged.",
+    "bytes": 2048,
+    "source": "https://archive.org/details/nibble-mac-may-june-1986/page/n19/mode/1up",
+    "fileSHA256": "b3111226c26937c48b8a695e9ad450289f644d99f97e59e44f9a1bb11edb8690",
+    "matchesOriginalPackets": false,
+    "grid": {
+      "nibbles": 9,
+      "cell": 9,
+      "row": 24,
+      "syncRows": 6,
+      "heightCode": 126,
+      "headerHeight": 86,
+      "margin": 24,
+      "dpi": 1219
+    },
+    "strips": [
+      {
+        "file": "switch-1.png",
+        "sequence": 1,
+        "width": 822,
+        "height": 10742,
+        "rows": 436,
+        "packetBytes": 1960,
+        "packetSHA256": "5e3a2f1d17d323e91a0bd321e6a949f6ec523a5a988b9622fc742a19ccea35da",
+        "sha256": "9619ccd43913f7b6dedff9c4bbd436ff391bd822cb0a4615ac05e3b2610fc282"
+      },
+      {
+        "file": "switch-2.png",
+        "sequence": 2,
+        "width": 822,
+        "height": 998,
+        "rows": 30,
+        "packetBytes": 135,
+        "packetSHA256": "4d6d039579c62587780fd1a743667bf86a298ca0e38018f908f776e626fa8d17",
+        "sha256": "2a8eccd36d30293eb6459b2428425d790197dc3834bd45a87b7e309c5e03204b"
+      }
+    ]
+  },
+  "masterguess": {
+    "label": "Reconstructed strips",
+    "caption": "These drawings reproduce six strips printed over two pages of Nibble Mac. All six match the recovered data, including the headers. The last strip is shown upright for reading.",
+    "bytes": 14976,
+    "source": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "fileSHA256": "218fe0bc26ef28e4c5d1c6492387604a753a479bf6d8f9c08b04c5936d94c578",
+    "matchesOriginalPackets": true,
+    "grid": {
+      "nibbles": 9,
+      "cell": 9,
+      "row": 12,
+      "syncRows": 13,
+      "heightCode": 66,
+      "headerHeight": 82,
+      "margin": 24,
+      "dpi": 1164
+    },
+    "strips": [
+      {
+        "file": "masterguess-1.png",
+        "sequence": 1,
+        "width": 822,
+        "height": 7006,
+        "rows": 560,
+        "packetBytes": 2520,
+        "packetSHA256": "d14d847da890fa04c4036d955a0c18165fb1f8c0dbdc64df8b1a635350ba6191",
+        "sha256": "bda1df9bed458e1c0f58bcd1f5e843ae37503de1edc2d4ad7038ecdf8d50b519"
+      },
+      {
+        "file": "masterguess-2.png",
+        "sequence": 2,
+        "width": 822,
+        "height": 7006,
+        "rows": 560,
+        "packetBytes": 2520,
+        "packetSHA256": "9e38c28667f5773ff1093f6934e3486c39e0a6eef7ab1fcce82ba4b79ecc4e33",
+        "sha256": "bbbbd151ae228cab55b5663ab459db67afcb2499970d167b3acf487007838b82"
+      },
+      {
+        "file": "masterguess-3.png",
+        "sequence": 3,
+        "width": 822,
+        "height": 7006,
+        "rows": 560,
+        "packetBytes": 2520,
+        "packetSHA256": "f1ca9504e2d6483dc46e6c9b4821e5e5551418d5befbc1a3dd26411df60e6c2d",
+        "sha256": "bddd947d0a5a03e5bdd4e36948bf0cf4aab336bd6526ff24d37204b50e1d2c16"
+      },
+      {
+        "file": "masterguess-4.png",
+        "sequence": 4,
+        "width": 822,
+        "height": 7006,
+        "rows": 560,
+        "packetBytes": 2520,
+        "packetSHA256": "b3787cebb8a98eea1292254b9993f6b7d5fe6660d2d90240fef072f0f00f43ff",
+        "sha256": "c065a636a9d88612001012b39d7b464a0d9cba825a653c35334c603f8faac105"
+      },
+      {
+        "file": "masterguess-5.png",
+        "sequence": 5,
+        "width": 822,
+        "height": 7006,
+        "rows": 560,
+        "packetBytes": 2520,
+        "packetSHA256": "813b1adfc719adb64a7ba35a7c409660fc74fe601d92496b59596c379e6f0220",
+        "sha256": "7e00927df6353adb0a4a383ce786d52b15897c6ad2ef68e9a7897f735abe0e9e"
+      },
+      {
+        "file": "masterguess-6.png",
+        "sequence": 6,
+        "width": 822,
+        "height": 6934,
+        "rows": 554,
+        "packetBytes": 2489,
+        "packetSHA256": "6723e7dcc2eb6a7b4def3f9f3795c8fe2f04439ce9f31fe05bcd4719e52509f3",
+        "sha256": "ed0a00ccb79c10d20fc3c6e7414c3c2dd834dacd3afbc0d4d7bc032a94991ebf"
+      }
+    ]
+  }
+}

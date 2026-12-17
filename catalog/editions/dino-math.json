@@ -1,0 +1,38 @@
+{
+  "id": "dino-math",
+  "title": "Dino Math",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 22",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=22",
+  "sources": [
+    "Magazine Strips p. 22"
+  ],
+  "programHashes": [
+    "199da5cc4c92de127b1840c1123d52ff2f33ada7d0984526f080f5d6ed2754c1"
+  ],
+  "edition": "dc6790b447b052515837103985b9319570225bdeaac7571feda05726a482643e",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Count dinosaurs or use them to practice addition and subtraction.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "June 1986",
+      "page": "Clipping 22",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=22"
+    }
+  ],
+  "author": "Michael A. Seeds",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000aa057144494e4f2e4d81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press any key, then 0 to count, 1 to add, 2 to subtract, 3 for a mix or 4 to exit. Answer with one digit. Escape goes back to the menu.",
+  "trial": "A wrong digit sounded an alert but kept the equation. A correct digit sounded a tune and advanced. Escape returned to the menu."
+}

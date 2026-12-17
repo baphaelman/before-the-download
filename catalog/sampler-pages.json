@@ -1,0 +1,233 @@
+{
+  "4": {
+    "offset": 5015034,
+    "length": 2070288,
+    "sha256": "6ecf43926243eb1c1037567253472516916adec5d3ad80d37318268b213a793c",
+    "width": 4949,
+    "height": 6603
+  },
+  "6": {
+    "offset": 8621841,
+    "length": 2023563,
+    "sha256": "cc3309c7edf169f74a4e90eb80507af846e327cbba50c01c18df6c833ff4cce2",
+    "width": 4982,
+    "height": 6647
+  },
+  "7": {
+    "offset": 10651660,
+    "length": 1450596,
+    "sha256": "0bb667fd475243ccb4e174efb5138a4f88369b582485e5d6087604993fda2e1f",
+    "width": 4958,
+    "height": 6624
+  },
+  "8": {
+    "offset": 12109929,
+    "length": 1380206,
+    "sha256": "e7e2b6b6780fd324e8d48ddc30cad79433702a8a0df64d1fab1f01f234f092d9",
+    "width": 4978,
+    "height": 6650
+  },
+  "9": {
+    "offset": 13494664,
+    "length": 1735263,
+    "sha256": "301374e59af405cb2aeeaf27bb552769811fe71e6950d188ddd04fc22d5e2dbc",
+    "width": 4965,
+    "height": 6628
+  },
+  "10": {
+    "offset": 15235469,
+    "length": 1533179,
+    "sha256": "f715248572bb7180b4ccf618759b3ec1cbcc9efc75237cef2dafb289e6f18001",
+    "width": 4944,
+    "height": 6628
+  },
+  "11": {
+    "offset": 16776384,
+    "length": 1954740,
+    "sha256": "b3c3613bdde3db1ec19b2fbc617d6ed1503c99b1443e6d6f56ec58807d0ac46e",
+    "width": 4952,
+    "height": 6639
+  },
+  "12": {
+    "offset": 18737874,
+    "length": 2018122,
+    "sha256": "3a90fc9faa7f85a563ff6ff4ae2b5759f87128106864cf95fe1f76fbcec8c042",
+    "width": 4952,
+    "height": 6639
+  },
+  "13": {
+    "offset": 20760435,
+    "length": 1635528,
+    "sha256": "d3d5bf76bb824bfb2ab3a89f9fed250bbe65fb3a4953565963a2a2ff9ea9842a",
+    "width": 4952,
+    "height": 6658
+  },
+  "14": {
+    "offset": 22399059,
+    "length": 2143923,
+    "sha256": "a1adae09c23d86a3de5538982786c1a244396f4139cc0ef6ed9721493a093477",
+    "width": 5000,
+    "height": 6658
+  },
+  "15": {
+    "offset": 24549013,
+    "length": 1764688,
+    "sha256": "a0ff481f7bfbdf92e3cd223bfb20c3bc7df0d1fcb6d165b98ad8bba824403e36",
+    "width": 4905,
+    "height": 6614
+  },
+  "16": {
+    "offset": 26318397,
+    "length": 1480415,
+    "sha256": "d694e06cd39a2cf4195dacba4e1d06a910a2d4b6c42e5819005b908f82fb7313",
+    "width": 4921,
+    "height": 6655
+  },
+  "17": {
+    "offset": 27804744,
+    "length": 2144907,
+    "sha256": "c3a5435568399fe22a73c3d99da5c72dd772baa26e44e969c2dd94e33c4521f2",
+    "width": 4945,
+    "height": 6660
+  },
+  "18": {
+    "offset": 29954659,
+    "length": 1709082,
+    "sha256": "e71a536d5dd129a0a760ceae0b112a3904123bf63529ad81dfc514ec0d7417fa",
+    "width": 4933,
+    "height": 6663
+  },
+  "19": {
+    "offset": 31673788,
+    "length": 1719072,
+    "sha256": "c4c77a425cf91aa228529f8d53754c8a7191b4d5ad9e77dfa195fbfb389f623b",
+    "width": 4926,
+    "height": 6656
+  },
+  "20": {
+    "offset": 33398501,
+    "length": 1230300,
+    "sha256": "7a0ca880988b99020edc6da995c3bc815737bf5a2d140eade5e746460a5756ba",
+    "width": 4910,
+    "height": 6623
+  },
+  "21": {
+    "offset": 34636764,
+    "length": 1741520,
+    "sha256": "ea18aeb2fcfc9a591f8d8e67d80b421baddfe5bc06e1a9a7175d008c20c30e7a",
+    "width": 4934,
+    "height": 6656
+  },
+  "22": {
+    "offset": 36384689,
+    "length": 1456892,
+    "sha256": "d6ddd8f1858a902ab381636f73bb88606a8915e9c75631eda75b24420f8f4324",
+    "width": 4926,
+    "height": 6645
+  },
+  "23": {
+    "offset": 37847067,
+    "length": 1493533,
+    "sha256": "1d2dc2d84073b77369affb200b1d13331e6b0cda578ea8dd0aa8d081db73e51f",
+    "width": 4918,
+    "height": 6634
+  },
+  "24": {
+    "offset": 39350217,
+    "length": 1497064,
+    "sha256": "d2e21898d2a1327d46e6faf5506f627b39733cf41ef019929cbfc46fdd63eecb",
+    "width": 4910,
+    "height": 6623
+  },
+  "25": {
+    "offset": 40852289,
+    "length": 1707105,
+    "sha256": "e30e3903a481c5e9a56825630796e7882482accf1ab3d183f8240d15e070650d",
+    "width": 4926,
+    "height": 6645
+  },
+  "27": {
+    "offset": 44128439,
+    "length": 1535799,
+    "sha256": "28e9528d8933aac6c5525026794b12fe65443b6899b6d652809097a23eb1ec16",
+    "width": 4933,
+    "height": 6635
+  },
+  "28": {
+    "offset": 45671228,
+    "length": 1894087,
+    "sha256": "f719ede6b7eda4c68a9f20509d9f1b4ed7209c345469b1b52820451a514f3ac0",
+    "width": 4910,
+    "height": 6624
+  },
+  "30": {
+    "offset": 49343703,
+    "length": 1901536,
+    "sha256": "800ed838d813dddaa4cb0fb0dd41c14fae258489bd81f64e1349ec104c7292ac",
+    "width": 4993,
+    "height": 6647
+  },
+  "31": {
+    "offset": 51251594,
+    "length": 1542875,
+    "sha256": "5d526b15e419274344962e9730da47cb8163bdaf1e94050df945bca5ccb4abd6",
+    "width": 4985,
+    "height": 6635
+  },
+  "32": {
+    "offset": 52799314,
+    "length": 1390193,
+    "sha256": "5199bde6154944cbdc43b69c7812697ca541334985559b2b1e8bfa4126f94b75",
+    "width": 4968,
+    "height": 6613
+  },
+  "33": {
+    "offset": 54194386,
+    "length": 1446122,
+    "sha256": "68644597245b7fa3edaabfcbb27d4ab1c870ef35af863fd172eece518b14398e",
+    "width": 4968,
+    "height": 6613
+  },
+  "34": {
+    "offset": 55651826,
+    "length": 1396829,
+    "sha256": "cb9078704fbc64f4d8cd5c7258d5ef71a4823618bb6cb39a826a6fe7a75ab804",
+    "width": 4992,
+    "height": 6625
+  },
+  "35": {
+    "offset": 57054293,
+    "length": 2050316,
+    "sha256": "2a6b6958fdad25e40ef825529603b8b062f609a8b36e13a59da5c2018c2c4a4b",
+    "width": 5013,
+    "height": 6625
+  },
+  "36": {
+    "offset": 59112052,
+    "length": 1954636,
+    "sha256": "1aafd7cc59d3acce002557c69aee6bb5c4a46a1db44be856010b01c7c1e602e1",
+    "width": 4996,
+    "height": 6603
+  },
+  "37": {
+    "offset": 61074481,
+    "length": 2161126,
+    "sha256": "2192c999f6479cb0da40f64149fc2290d0ef429073c6b38e27f99308e7e5786d",
+    "width": 5005,
+    "height": 6614
+  },
+  "39": {
+    "offset": 64754830,
+    "length": 1813823,
+    "sha256": "ba18565399be30b070444ccd136b72942e762ecea1795920bd534a02a39d4ac0",
+    "width": 4986,
+    "height": 6603
+  },
+  "40": {
+    "offset": 66571353,
+    "length": 2249065,
+    "sha256": "9b6e7218a77516692bafc1723bb1eed529a8f3c2456044a363249c3f970e7b42",
+    "width": 5044,
+    "height": 6614
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "hammurabi",
+  "title": "Hammurabi",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 30",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+  "sources": [
+    "Apple Sampler Library p. 30"
+  ],
+  "programHashes": [
+    "cf75cc663fec1af8765894e783bea15ca37ebf5dcf013cdad3b1b5e82a3e929c"
+  ],
+  "edition": "39ce68645b5cb9797f6cd17694291eb401d3f5d3cf19ffde362ffb1e8c5989ed",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "David H. Ahl",
+  "credit": "Computers in Science and Social Studies · 1983",
+  "creditNote": "Credit for this version on Apple Sampler Library, printed p. 61. This does not establish authorship of the earliest version.",
+  "description": "Buy land and grow enough grain to feed a city.",
+  "hint": "Enter a number and press Return for each decision. You can enter zero to skip buying or selling land.",
+  "trial": "One year completed and the next land market opened.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+      "page": 30,
+      "area": [
+        [
+          0.854258,
+          0.267307,
+          0.081168,
+          0.577564
+        ]
+      ],
+      "caption": "One printed strip contains Hammurabi."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "61",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30"
+    }
+  ],
+  "dated": {
+    "year": 1983,
+    "label": "Earlier publication"
+  },
+  "dateNote": "This version is credited to Computers in Science and Social Studies (1983). Earlier versions of the game exist.",
+  "stripHeader": "000000340e8e48414d4d555201000000"
+}

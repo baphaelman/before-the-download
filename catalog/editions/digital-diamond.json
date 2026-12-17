@@ -1,0 +1,56 @@
+{
+  "id": "digital-diamond",
+  "title": "Digital Diamond",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 18",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18",
+  "sources": [
+    "Apple Sampler Library p. 18"
+  ],
+  "programHashes": [
+    "6bf69143be91597abf8fa8cd954d74c1276992ab23b26f3a360aa940bc361b1c"
+  ],
+  "edition": "6fc583124ec2b9033dcdcc3768605e6ee08905a6155b95aa2435ca200798db25",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Richard Chevat",
+  "credit": "Enter · May 1985",
+  "creditNote": "Apple Sampler Library, printed p. 37. Illustration by Brad Hamann.",
+  "description": "Pick the next batter in a baseball game.",
+  "hint": "Press the number of an available batter. Give the Apple II a moment to play out the at-bat.",
+  "trial": "Two choices changed the lineup and produced two outs in the test.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18",
+      "page": 18,
+      "area": [
+        [
+          0.86119,
+          0.260824,
+          0.081951,
+          0.551161
+        ]
+      ],
+      "caption": "One printed strip contains Digital Diamond."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "37",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to the May 1985 issue of Enter.",
+  "stripHeader": "0000009c0dd544494749544101000000"
+}

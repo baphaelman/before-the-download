@@ -1,0 +1,101 @@
+<section id="finds" class="room" data-room hidden>
+ <header class="findHead">
+  <h1>New finds</h1>
+  <nav aria-label="Jump to a discovery"><a href="#finds/bubbles">The TV signal</a><a href="#finds/stereo">The stereo</a><a href="#finds/flower">The flower</a></nav>
+ </header>
+ <article id="find-bubbles" class="findStory" tabindex="-1">
+  <header><span class="objectLabel">BBC1 &nbsp; / &nbsp; 28 December 1985</span>
+   <h2>What else did you tape <em>off the telly?</em></h2>
+  </header>
+  <div class="storyWords">
+   <p>Say you taped a film on BBC1 over Christmas. Without knowing it, you might have saved a computer program too.</p>
+   <p>The BBC tucked pages of text into lines of the TV signal you couldn’t see. You could call up the news and football scores on a service called Ceefax. Look at page 701, just below the calendar.</p>
+   <p><strong>BUBBLES. Just for fun!</strong> That was our clue. Page 702 told readers with a BBC Micro and a teletext adapter to load page 710. It came in four parts. We joined them and found 168 lines of instructions for a Christmas toast.</p>
+   <p>Press <strong>Watch Bubbles</strong> and keep an eye on the straw.</p>
+   <a class="lineLink" href="#contribute/bubbles">Remember recording BBC1? {{right}}</a>
+  </div>
+  <div class="findObject tvObject">
+   <div class="receiver">
+    <div class="tvGlass">
+     <img id="broadcast" width="640" height="480" data-excerpt="ceefax-0.png" alt="BBC Ceefax page 701. Between the calendar and games is Bubbles, Just for fun, on 710.">
+     <button id="rowRun" aria-label="Watch Bubbles from the program index"></button>
+     <canvas id="broadcastSlot" width="640" height="512" hidden role="img" aria-label="Christmas 1985. A glass fills with a fizzy yellow drink, drains through a straw and refills in red."></canvas>
+    </div>
+    <div class="tvKeys" role="group" aria-label="Choose a Ceefax page or watch the greeting">
+     <button data-tt="0" aria-pressed="true">701<span> Index</span></button><button data-tt="1" aria-pressed="false">702<span> Guide</span></button><button data-tt="2" aria-pressed="false">710<span> Data</span></button>
+     <button id="tvRun" aria-pressed="false">{{play}} Watch Bubbles</button>
+    </div>
+   </div>
+   <div class="tvReadout"><span role="status" id="tvStatus">701 · Program index</span>
+    <button id="tvExpand" data-photo="ceefax">Enlarge {{expand}}</button>
+    <div id="parts" hidden role="group" aria-label="Page 710, choose part">
+     <button data-part="2">1</button><button data-part="3">2</button><button data-part="4">3</button><button data-part="5">4</button></div>
+    <div id="runningTV" hidden><button id="tvHold">Pause</button><input id="tvSeek" type="range" min="0" max="2149" step="1" value="0" aria-label="Move through the screen recording"><output id="tvTime" aria-live="off"></output></div>
+   </div>
+  </div>
+  <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. We recorded 43 seconds of the recovered program running on a BBC Micro emulator, <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>.</p>
+ </article>
+ <article id="find-stereo" class="findStory" tabindex="-1">
+  <header><span class="objectLabel">NOS Hobbyscoop &nbsp; / &nbsp; Netherlands, 1988</span>
+   <h2>Why is she talking <em>over herself?</em></h2>
+  </header>
+  <div class="storyWords">
+   <p>Press <strong>Both</strong>. It sounds as if the presenter has interrupted herself. Now try the left channel alone. She’s introducing a maths lesson. On the right, she’s introducing bingo.</p>
+   <p>Both came from <em>Hobbyscoop</em>, a Dutch radio show where listeners sent in programs. The producers wanted to put them on a CD-ROM. Almost nobody had a drive.</p>
+   <p>Joop Niggebrugge had an idea. Make an ordinary audio CD, with a different program in each ear. Plug just one channel into the computer’s cassette input. That little trick made room for sixty programs.</p>
+   <a class="lineLink" href="#contribute/stereo">Did you tape the radio show? {{right}}</a>
+  </div>
+  <div class="findObject soundObject">
+   <div class="discPlayer">
+    <button class="discSleeve" data-photo="cd-cover" aria-label="Enlarge the original CD cover"><img data-excerpt="cover.gif" alt="The Best of Basicode 5, the original red, white and blue CD cover"></button>
+    <div class="sleeveCaption"><b>The Best of<br>Basicode 5</b><span>Track 05 &nbsp; / &nbsp; NOS</span></div>
+   </div>
+   <div class="audioBench">
+    <div class="channelKeys" role="group" aria-label="Play or stop an excerpt">
+     <button data-head="2" aria-pressed="false">{{play}} Both</button>
+     <button data-head="0" aria-pressed="false">{{play}} Left</button>
+     <button data-head="1" aria-pressed="false">{{play}} Right</button>
+    </div>
+    <div class="groovePlot" aria-hidden="true"><canvas id="channelGraph" width="800" height="72"></canvas><i id="needleTime"></i></div>
+    <p id="earCaption" aria-live="polite">Hear both introductions together. The short buzz at the end is the software.</p>
+    <p id="programSource">Each program opens here from Rob Hagemans’s archive on GitHub.</p>
+    <div class="programPair"><button data-code="0"><span>Left &nbsp; / &nbsp; 14,844 bytes</span>Run maths {{right}}</button><button data-code="1"><span>Right &nbsp; / &nbsp; 15,075 bytes</span>Run bingo {{right}}</button></div>
+   </div>
+  </div>
+  <p class="findingSource">We took these seven seconds from the <a href="https://ub.fnwi.uva.nl/computermuseum/hsdata.html" target="_blank" rel="noreferrer">University of Amsterdam’s stereo transfer</a> of <em>The Best of Basicode 5</em>. We kept the voices in sync, cut the long steady tones and turned down the buzz. We decoded Leo Janssen’s <em>Hoofdrekenen</em> and Frans Verberkt’s <em>Bingo 75</em> from the full track. Both match <a href="https://github.com/robhagemans/basicode/tree/master/Best_of_Basicode_5" target="_blank" rel="noreferrer">Hagemans’s copies</a>. His interpreter runs them in Dutch with our English tips alongside.</p>
+ </article>
+ <article id="find-flower" class="findStory" tabindex="-1">
+  <header><span class="objectLabel">Brother &nbsp; / &nbsp; Punch card 19D</span>
+   <h2>Who told the flower <em>to turn red?</em></h2>
+  </header>
+  <div class="storyWords">
+   <p>There are 373 holes in this knitting pattern. One of them picks out a single green stitch in the stem. Try finding the same stitch in the wool.</p>
+   <p>As the card passed through a Brother knitting machine, a row of holes selected needles. We couldn’t get the leaves to line up with the holes until we tried reading the card from right to left.</p>
+   <p>Then we spotted a star in the margin. It was an instruction for the person at the machine. When the star reached the slot, it was time to change the yarn.</p>
+   <a class="lineLink" href="#contribute/flower">Have you knitted this flower? {{right}}</a>
+  </div>
+  <div class="findObject textile">
+   <div class="sampleBook">
+    <button data-photo="flower-card" aria-label="Enlarge the complete punch card"><span class="studyCard"><img data-excerpt="flower-card.png" alt="Diagram of Brother punch card 19D"><i></i></span></button>
+    <button data-photo="flower-swatch" aria-label="Enlarge the original knitted swatch"><span class="studyWool"><img data-excerpt="flower-portrait.jpg" alt="A bright red flower on a dark green stem, knitted in cream wool"><i></i></span></button>
+   </div>
+   <div class="stitchKeys" role="group" aria-label="Match holes to stitches">
+    <button data-stitch="all" aria-pressed="true">All</button><button data-stitch="20">Stem</button><button data-stitch="14">Leaves</button><button data-stitch="30">Petals</button><button data-stitch="star">Star</button>
+   </div>
+   <p id="stitchCaption" aria-live="polite">Choose a detail to match the holes to the yarn. Select either picture to enlarge it.</p>
+  </div>
+  <p class="findingSource">From the <a target="_blank" rel="noreferrer" href="https://mkmanuals.com/downloadable/download/sample/sample_id/836/#page=32">Brother Series D cards</a> and the <a target="_blank" rel="noreferrer" href="https://s3.amazonaws.com/xenaknits/machine-pdfs/brother_kh830_836_ug.pdf#page=50">knitting instructions</a>. These are two pictures in a manual. Our marks show where the holes line up with the stitches. We’d love to compare them with a piece someone has kept.</p>
+ </article>
+ <dialog id="radioDialog" aria-labelledby="radioTitle">
+  <div class="radioHeader"><h2 id="radioTitle"></h2><button id="radioClose">Close {{close}}</button></div>
+  <p role="status" id="radioLoading" hidden></p>
+  <div class="radioContents" hidden>
+   <div class="dutchScreen"><canvas id="radioCanvas" aria-label="Original Dutch program"></canvas><input id="radioKeyboard" aria-describedby="radioHint radioText" aria-label="Type into the Dutch program" autocomplete="off" autocapitalize="off" spellcheck="false"><pre class="visuallyHidden" id="radioText"></pre></div>
+   <div class="radioHelp"><span class="objectLabel" id="radioChannel"></span><p id="radioHint" aria-live="polite"></p>
+    <div id="radioKeys"></div>
+    <div class="radioTools"><button id="radioRestart">Restart</button><button id="radioPaper" disabled>Printer</button></div>
+   </div>
+  </div>
+  <dialog id="radioPrintout" aria-label="Bingo printer"><div class="radioHeader"><button>Close {{close}}</button><button id="saveCards">Save paper as PNG</button></div><pre></pre></dialog>
+ </dialog>
+</section>

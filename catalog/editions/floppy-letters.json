@@ -1,0 +1,30 @@
+{
+  "id": "floppy-letters",
+  "title": "A Program for Writing Letters",
+  "author": "John MacDougall",
+  "platform": "IMSAI",
+  "category": "Utility",
+  "medium": "flexi",
+  "engine": "letters",
+  "source": "Interface Age · Floppy ROM No. 5, side 2",
+  "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n99/mode/1up",
+  "printings": [
+    {
+      "publication": "Interface Age",
+      "printed": "September 1978",
+      "page": "94",
+      "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n99/mode/1up"
+    }
+  ],
+  "dateNote": "The date on the letter is built into the program. September 1978 is the magazine issue that carried the record.",
+  "credit": "Floppy ROM No. 5, side two. The transfer is preserved on the Internet Archive.",
+  "programHashes": [
+    "b09cd10270f006ddbfe01ad7182a94ee500d09d8beab5f54e2f2307ebcc128b1"
+  ],
+  "edition": "b383289f6a4ac9bb7f24eaf660b11e9a0d258e1af5bb8d9e939f9156499229b8",
+  "permission": "catalog",
+  "status": "tested",
+  "description": "A magazine gave readers the same letter writer twice. Once in a table of numbers and once in the grooves of a record. Try changing the name on the envelope.",
+  "hint": "Enter a title and name such as Dr Ada Hart. Leave one blank line between addresses.",
+  "trial": "All 669 bytes read from Table III match the program recovered from the second track on side two. The third track agrees after relocating its addresses and allowing for three empty working bytes. We tuned the reader to this scan using the known program as a check."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "demo",
+  "title": "Demo",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 53",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=53",
+  "sources": [
+    "Magazine Strips p. 53"
+  ],
+  "programHashes": [
+    "0dd9bfce69d047e7e85307110bcd978c02d95a92725f709f378289f754653a3d"
+  ],
+  "edition": "42dffb59ddc7790c13ba5827950f65e72d161824350cabcacd4eae507b658713",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "The strip holds the controls for Hi-res Packer. The compressor itself was printed as 780 digits in another magazine. Read both and try a picture.",
+  "printings": [
+    {
+      "publication": "The Apple II Review",
+      "printed": "Spring 1986",
+      "page": "Clipping 53",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=53"
+    }
+  ],
+  "dateNote": "The ad describes a short demonstration of Michael Ackerman’s Hi-res Packer, published in October 1985. The demonstration itself is undated.",
+  "stripHeader": "000000fd03d844454d4f2e7301000000",
+  "player": "graphics",
+  "hint": "Tap P, type PAGE and press Return. Tap Y to save. To unpack, tap U, enter PAGE and Return, then Y.",
+  "trial": "The strip and Michael Ackerman’s October 1985 listing worked together. The author’s reconstructed test image packed into 164 bytes and came back with all 8,192 bytes intact. No independent disk copy was found.",
+  "engine": "apple2",
+  "credit": "Michael Ackerman · Hi-res Packer, Call-A.P.P.L.E., October 1985, pp. 29–32"
+}

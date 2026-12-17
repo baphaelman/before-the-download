@@ -1,0 +1,36 @@
+{
+  "id": "r-for-red",
+  "title": "R For Red",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 34",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=34",
+  "sources": [
+    "Apple Sampler Library p. 34"
+  ],
+  "programHashes": [
+    "c30251cbbdac545a835979588976981359a00ddf17e9bb3f0a6670e9f3b2ae94"
+  ],
+  "edition": "7d66dcf91c10a26ad37b5eb2a8532cd2cd5b16d2d566f16ce6ad12fe111a2566",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Repeat a growing sequence of colored flashes, each paired with its own musical note.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "68",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=34"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+  "stripHeader": "000000f30761522e464f522e01000000",
+  "hint": "Pick a skill level from 1 to 5. Repeat the colors with B, G, Y or R. Turn on sound to hear the tones.",
+  "player": "graphics",
+  "trial": "Two difficulty settings played different lengths of tone. A wrong key led back to the skill menu."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "codes-master",
+  "title": "Codes Master",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 19",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+  "sources": [
+    "Apple Sampler Library p. 19"
+  ],
+  "programHashes": [
+    "a1c0ce353dca5692cc15daa0c0d6578a0051d03a876aa5428a79c7f574d3dae6"
+  ],
+  "edition": "105d45523158d2e7dfb19acdb330065ca88216df6765bbb964b049957554f598",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Daniel E. Cohn",
+  "credit": "Enter · June 1984",
+  "creditNote": "Apple Sampler Library, printed p. 38. Illustration by Kurt Vargo.",
+  "description": "Shift letters by a number to disguise a message.",
+  "hint": "Choose 1 to encode or 2 to decode. Enter an integer key, then a message without commas. Press Return after each answer.",
+  "trial": "With a shift of 4 the original transformed HELLO into LIPPS.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+      "page": 19,
+      "area": [
+        [
+          0.069279,
+          0.266966,
+          0.076954,
+          0.447982
+        ]
+      ],
+      "caption": "One printed strip contains Codes Master."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "38",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19"
+    }
+  ],
+  "dated": {
+    "year": 1984,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to the June 1984 issue of Enter.",
+  "stripHeader": "000000b00352434f4445532e01000000"
+}

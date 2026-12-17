@@ -1,0 +1,38 @@
+{
+  "id": "ecto-blaster",
+  "title": "Ecto Blaster",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 35",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+  "sources": [
+    "Magazine Strips p. 35"
+  ],
+  "programHashes": [
+    "f00cb074ebb22245f6c87fffaec1b1471dee51c28c4816414ac3a94fb83e3860"
+  ],
+  "edition": "8cff90c0c9053ea8ef7649f70fd1e9fd89efdb739d1ac9c1a83ca5696d114089",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Drive off the ghosts invading your home with the keyboard or a joystick.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "April–May 1986",
+      "page": "Clipping 35",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+    }
+  ],
+  "author": "Stephan Schwirzke",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000004c0dec4543544f2e4201000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Use the arrows to aim. Hold Space to fire. Press it again at the end to restart.",
+  "trial": "Moved the target with both axes, fired twice, saw changing targets and heard the blaster. This is the quick start with no title screen."
+}

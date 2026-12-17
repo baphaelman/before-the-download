@@ -1,0 +1,4384 @@
+[
+  {
+    "id": "add-in-out",
+    "title": "Add In Out",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 12",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12",
+    "sources": [
+      "Magazine Strips p. 12"
+    ],
+    "programHashes": [
+      "7f3799dafe9923a700319eeaecd84caeec28ffe5c20af4d27f20312ebd60ff9d"
+    ],
+    "edition": "49e0ba83ec5e87bb0b29d07443515550d385cf2f8a8a57241c9afeae25c9aa65",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "An update lets BASIC programs call the In & Out extension with a single ampersand.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "February 1987",
+        "page": "123",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12"
+      }
+    ],
+    "dateNote": "The update appears in the February 1987 Hints/Techniques column. A separate creation date is unconfirmed.",
+    "stripHeader": "0000004d09a848494e54532f81000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "At the ] prompt, try the word wrap comparison or type a BASIC command. Put & before PRINT to keep whole words together.",
+    "trial": "After installation, printing the same sentence with and without & moved the last word intact to the next line."
+  },
+  {
+    "id": "addition",
+    "title": "Addition",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Apple Sampler Library p. 39",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=39",
+    "sources": [
+      "Apple Sampler Library p. 39"
+    ],
+    "programHashes": [
+      "bf5603afe0eb07d9a1353174a16386196b401c0629d5a14dba9e9e8c9ed45e9e",
+      "d1ec6bd2db0ef825a5a4d3a488aaef824ffa3fc7689e1b376e5e8dced436546e"
+    ],
+    "edition": "10e3acfebadd14b8da9f70d7a39b3b5bf2e353383935a69bc5124a78b259cfd7",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Practice adding columns of digits, including the tricky business of carrying a one.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "78–79",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=39"
+      }
+    ],
+    "author": "CBS Software",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The lesson credits CBS Software and displays a 1984 copyright notice.",
+    "stripHeader": "000000e80f074144442e494e81000000",
+    "hint": "Enter a name and press Return. Y shows instructions. N goes to practice. The sampler always uses a 3 by 3 sum.",
+    "player": "text",
+    "trial": "The example accepted digits and a carry. In practice, the lesson responded to a wrong answer and showed the error report on request."
+  },
+  {
+    "id": "albers",
+    "title": "Albers",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 31",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+    "sources": [
+      "Apple Sampler Library p. 31"
+    ],
+    "programHashes": [
+      "34661601f528e7c4143a50386388ce113ea6fb1c965c5ea05d16701f35aac8f3"
+    ],
+    "edition": "37210ec4a0c92b31c7fba9980ab492b1280ceb9986d1ca8ae3039ff3214d31f4",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "author": "Michael Crichton",
+    "credit": "Creative Computing · February 1985",
+    "creditNote": "Apple Sampler Library, printed p. 63 and the program credit. Spelling as printed. No inference about the author’s identity beyond the credited name.",
+    "description": "Watch a changing composition of nested colors.",
+    "hint": "No keys needed. Pause on a pattern or change the drawing speed.",
+    "trial": "Three different frames appeared at three points in the run.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+        "page": 31,
+        "area": [
+          [
+            0.84886,
+            0.272454,
+            0.07577,
+            0.322469
+          ]
+        ],
+        "caption": "One printed strip contains Albers."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "63",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the February 1985 issue of Creative Computing.",
+    "stripHeader": "000000ed030f414c4245525301000000",
+    "player": "graphics"
+  },
+  {
+    "id": "algebra",
+    "title": "Algebra",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Apple Sampler Library p. 40",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40",
+    "sources": [
+      "Apple Sampler Library p. 40"
+    ],
+    "programHashes": [
+      "b3a3511bd1ee4dcf24491b7d29c329e4e418a87a34e0d0a120f39eefc81883aa",
+      "cd72beaab867a0753e633a3b3c98957d390e48d3462ebca62ea5317adf0b9831"
+    ],
+    "edition": "0235b51a9a1238a14c48cee48c13da522613c18f1072259fced941b4be7a2de1",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Don Ross",
+    "credit": "CBS Software · 1983",
+    "creditNote": "Name and copyright on the lesson’s own title screen. The 1985 printing is a sampler.",
+    "description": "Solve equations your own way with the original CBS lesson.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40",
+        "page": 40,
+        "area": [
+          [
+            0.175459,
+            0.190297,
+            0.080419,
+            0.736176
+          ],
+          [
+            0.07212,
+            0.190146,
+            0.080221,
+            0.736025
+          ],
+          [
+            0.7459,
+            0.188639,
+            0.082592,
+            0.735423
+          ],
+          [
+            0.849042,
+            0.188941,
+            0.081012,
+            0.543468
+          ]
+        ],
+        "caption": "Four strips carry two files, the CBS introduction and the lesson itself. The two on the left run upside down."
+      }
+    ],
+    "barcodeCount": 4,
+    "trial": "Two solution routes and all five equations worked. The lesson recorded both types of mistakes.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "80–81",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40"
+      }
+    ],
+    "dated": {
+      "year": 1983,
+      "label": "Program copyright"
+    },
+    "dateNote": "The title screen of the lesson credits Don Ross and shows a 1983 copyright.",
+    "stripHeader": "0000004012d34c494e45415281000000",
+    "hint": "Enter any name. Choose Y for the lesson’s own example or N to try problems. Use the number keys for choices.",
+    "player": "text"
+  },
+  {
+    "id": "amazing",
+    "title": "Amazing",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 24",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+    "sources": [
+      "Apple Sampler Library p. 24"
+    ],
+    "programHashes": [
+      "82ab1d2f01bb15b8f921de38a7c20c1e8f1280ed29d20752a598352e178f2fbb"
+    ],
+    "edition": "fa00bf9ecbbb17b20f678b36238daeda18b5e00e2eb7cec1e244768ff6a3099b",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Jack Hauber",
+    "credit": "BASIC Computer Games · edited by David H. Ahl",
+    "creditNote": "Apple Sampler Library, printed p. 48. The printed page distinguishes the program author from the book editor.",
+    "description": "Generate a different maze from two dimensions.",
+    "hint": "Enter two small dimensions such as 7,5 and press Return. Use Restart to make another maze.",
+    "trial": "The program drew a maze and returned to the Apple prompt.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+        "page": 24,
+        "area": [
+          [
+            0.064822,
+            0.263513,
+            0.082593,
+            0.515047
+          ]
+        ],
+        "caption": "One printed strip contains Amazing."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "48",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24"
+      }
+    ],
+    "dated": {
+      "year": 1978,
+      "label": "Source book"
+    },
+    "dateNote": "The 1978 edition of BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+    "stripHeader": "0000005409f6414d415a494e01000000"
+  },
+  {
+    "id": "ant-race",
+    "title": "Ant Race",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 45",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+    "sources": [
+      "Magazine Strips p. 45"
+    ],
+    "programHashes": [
+      "f5e3982e6a86bda2f3ca70d98ffc76080cfbeda3f1258e43a33a4b4f4b9fd271"
+    ],
+    "edition": "a594728732c9e6b551f3134e85e0b81ee0e5d614dbd763f2a3847f83f83df453",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Check the odds in the Antville Times, pick an ant and watch the race across the screen.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 45",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+      }
+    ],
+    "author": "Bill Lazenby",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000001f0c6f414e542e524181000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "Press Return. Enter the number of players, an ant from 1 to 8 and your wager, each with Return. Space races again. Q finishes.",
+    "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card."
+  },
+  {
+    "id": "apple-badminton",
+    "title": "Apple Badminton",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 45",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+    "sources": [
+      "Magazine Strips p. 45"
+    ],
+    "programHashes": [
+      "ba9f25c013b37c4c948fcf9f2e35366e0988836d810d99bc851ef039e1bf5dd3"
+    ],
+    "edition": "c79b209b3f806374829f5a028fc21f1f763ef83f62afa219eb4c4bf689b50da0",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Two players use paddle controllers to rally in the finals of the Nibbleton Tournament.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 45",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+      }
+    ],
+    "author": "Steven Wong",
+    "dated": {
+      "year": 1983,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000650d544150504c452e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key. Enter two names and a four-digit year, each with Return. H or T calls the toss. The blinking player serves.",
+    "trial": "Entered two names and the year, tossed a coin, served, moved both paddles and used both buttons through the next serve."
+  },
+  {
+    "id": "bar-graph",
+    "title": "Bar Graph",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "The Basic Apple IIc p. 5",
+    "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+    "sources": [
+      "The Basic Apple IIc p. 5"
+    ],
+    "programHashes": [
+      "40865cfb1b0601ab2094d8e8041f290ff77f73f01e7929fd7c92e944fceead50"
+    ],
+    "edition": "3262455904e323ac6909580d90ac38b03272b3262462b40d0d1d710cd1b0c9f0",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Gary Cornell and William Abikoff",
+    "credit": "The BASIC Apple IIc · John Wiley & Sons",
+    "creditNote": "Bar Graph credits in the recovered program and PDF p. 6, with both full names on PDF p. 4. The program points to p. 175 in the accompanying book.",
+    "description": "Draw a bar chart for three months.",
+    "pageRefs": [
+      {
+        "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+        "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=5",
+        "page": 5,
+        "area": [
+          [
+            0.83137,
+            0.380429,
+            0.074009,
+            0.362
+          ]
+        ],
+        "caption": "One printed strip contains Bar Graph."
+      }
+    ],
+    "barcodeCount": 1,
+    "trial": "The graph passed checks at all 40 input levels.",
+    "printings": [
+      {
+        "publication": "The BASIC Apple IIc",
+        "printed": "1985",
+        "page": "PDF 5",
+        "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+    "stripHeader": "000000a804174241522e475201000000",
+    "hint": "Enter three whole numbers from 0 to 39 separated by commas, then press Return.",
+    "player": "graphics"
+  },
+  {
+    "id": "beep-customizer",
+    "title": "Beep Customizer",
+    "platform": "Apple II",
+    "category": "Sound",
+    "source": "Magazine Strips p. 43",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43",
+    "sources": [
+      "Magazine Strips p. 43"
+    ],
+    "programHashes": [
+      "960c1faf7fd533b8c18ed8e3e1d55e54ff3b05e17170baf12188029f5f24ec59"
+    ],
+    "edition": "01ec1209a749438c50c302357beafab08f04c3f1c41820a7f077e33733b9dc52",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Change the pitch and length of the Apple II beep, listen to it and save your favorite.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 43",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43"
+      }
+    ],
+    "author": "John Baumbach",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000cd076c424545502e4301000000",
+    "player": "music",
+    "engine": "apple2",
+    "hint": "A changes length and pitch. Enter 1–255 with Return for each. B plays the beep, C saves and quits, D quits without saving.",
+    "trial": "Changed the beep length, saved the result, then checked the new system beep. The program rejects zero."
+  },
+  {
+    "id": "big-zeez",
+    "title": "Big Zeez",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 7",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7",
+    "sources": [
+      "Apple Sampler Library p. 7"
+    ],
+    "programHashes": [
+      "d5b8de72f6e2e2a0def95d01f660d9ce3dfdb465d2dc4ecc31d2055b4501ca63"
+    ],
+    "edition": "846f0da730c1d3deef30a48fddb34e8b8d9c1d5ffc7455d711223443b661b893",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "One repeated shape creates the illusion of lines and flat surfaces floating in space.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "14",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7"
+      }
+    ],
+    "author": "William H. DeWitt",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Art and Graphics on the Apple II/IIe is the source credited in the sampler.",
+    "stripHeader": "000000a201454249472e5a4501000000",
+    "hint": "Watch the repeated shapes. Pause at any time to inspect the pattern.",
+    "player": "graphics",
+    "trial": "We checked that the shape pattern repeats and compared the drawing with an Apple II rendering."
+  },
+  {
+    "id": "black-mask",
+    "title": "Black Mask",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 16",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16",
+    "sources": [
+      "Apple Sampler Library p. 16"
+    ],
+    "programHashes": [
+      "48634e8a8210459c991557b776c56065e8ae84eab89c16b68bce8c824c9be185"
+    ],
+    "edition": "08fff8901308f101a2adf0478adf1fe4da76fec1ce962684558563fa32aaa55f",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "A black mask fills the screen with eyes that dart back and forth and sometimes cross.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "33",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16"
+      }
+    ],
+    "author": "Joey Latimer",
+    "dated": {
+      "year": 1984,
+      "label": "Earlier publication"
+    },
+    "dateNote": "The program names the October 1984 issue of Family Computing. The page also cites its 1985 anthology.",
+    "stripHeader": "000000650438424c41434b2e01000000",
+    "hint": "Watch the eyes. Pause the image or change the speed at any time.",
+    "player": "graphics",
+    "trial": "We compared the face with the Apple II display and checked that the eyes moved."
+  },
+  {
+    "id": "bongo-bash",
+    "title": "Bongo Bash",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 26",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=26",
+    "sources": [
+      "Magazine Strips p. 26"
+    ],
+    "programHashes": [
+      "d7f94bacb332803c8833d23c2cad62aa303d89a86867c4c7e29fae3e232b5a9e"
+    ],
+    "edition": "2f8525e0f09841f7a4995515b7fc9c42d63b804cb472f2afd4a9daf435e8f1e0",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Guide Bongo the gorilla through a maze of flashing coconuts and patrolling robots.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 26",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=26"
+      }
+    ],
+    "author": "John and Ralph Romero",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000d006af424f4e474f2e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key at both titles. Space shows instructions, Return starts. Level 6 is easiest. Arrows move, Space drops a tree and Return retrieves it.",
+    "trial": "Moved in two directions, dropped a tree and quit through the original farewell."
+  },
+  {
+    "id": "brians-theme",
+    "title": "Brian’s Theme",
+    "platform": "Apple II",
+    "category": "Art",
+    "medium": "cassette",
+    "source": "The Apple Tapes · Apple II Plus",
+    "url": "https://www.brutaldeluxe.fr/projects/cassettes/apple/apple_theappletapes_appleiiplus_manual.pdf#page=6",
+    "author": "Brian Howard",
+    "dated": {
+      "label": "Cassette",
+      "year": 1979
+    },
+    "dateNote": "The label carries a 1979 copyright. The Apple II Plus manual credits Brian Howard.",
+    "programHashes": [
+      "20de7ab2a1e03d5eb894f62d08b7e143ee997096557370c8e10a1cd412650bbd"
+    ],
+    "edition": "701c4eb873f199f2fc0a23e0fb46cfbf67a1dc2514b50b0a7984b0d346168eab",
+    "diskMatch": true,
+    "permission": "catalog",
+    "status": "trial",
+    "player": "graphics",
+    "description": "Watch fine lines cross and form patterns of color. The Apple II picks a new center for each drawing.",
+    "hint": "Press Return to draw. Esc stops the demonstration.",
+    "trial": "Both copies on the cassette passed their checksums. All 1,161 program bytes and the length matched the August 1980 DOS 3.3 System Master."
+  },
+  {
+    "id": "bubble-sort",
+    "title": "Bubble Sort",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 7",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+    "sources": [
+      "Magazine Strips p. 7"
+    ],
+    "programHashes": [
+      "b9f8d61931144bea6054889228bb6d2d0b2432a53f3467666ccec0db8dd4eb99"
+    ],
+    "edition": "8b679483c17ef9524f968c26f98c8e059e48f94636f6b0ef51fbbbaa3f0cf6af",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Alex May",
+    "credit": "UpTime · volume 10, number 9",
+    "creditNote": "The A+ ad and program title name Alex May. The archived program identifies the UpTime issue.",
+    "description": "Watch an Apple II arrange colors or numbers in order.",
+    "pageRefs": [
+      {
+        "publication": "A+ · April 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+        "page": 7,
+        "area": [
+          [
+            0.545515,
+            0.075971,
+            0.092137,
+            0.83302
+          ],
+          [
+            0.659136,
+            0.076128,
+            0.092359,
+            0.832707
+          ],
+          [
+            0.7732,
+            0.076441,
+            0.092359,
+            0.832237
+          ],
+          [
+            0.887486,
+            0.076754,
+            0.093245,
+            0.830044
+          ]
+        ],
+        "caption": "A+ used the four rightmost strips for Bubble Sort. The other two contain Tower Puzzle."
+      },
+      {
+        "publication": "inCider · May 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=24",
+        "page": 24,
+        "area": [
+          [
+            0.426272,
+            0.190578,
+            0.083068,
+            0.624943
+          ],
+          [
+            0.539348,
+            0.190425,
+            0.081479,
+            0.625095
+          ],
+          [
+            0.653418,
+            0.191188,
+            0.081876,
+            0.625095
+          ],
+          [
+            0.7657,
+            0.191798,
+            0.083466,
+            0.62479
+          ],
+          [
+            0.87659,
+            0.19256,
+            0.085652,
+            0.619302
+          ]
+        ],
+        "caption": "This later printing uses five strips for the same program. The scan is cropped at the left edge in the archive."
+      }
+    ],
+    "barcodeCount": 4,
+    "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "April 1986",
+        "page": "69",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7"
+      },
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 24",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=24"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "UpTime copyright"
+    },
+    "dateNote": "The program names UpTime volume 10, number 9. The inCider reprint credits the UpTime programs to Viking Technologies, 1985.",
+    "stripHeader": "000000490913425542424c4581000000",
+    "hint": "Press Return for the menu. Choose 3 for a color sort, or 5 for the second menu.",
+    "player": "graphics"
+  },
+  {
+    "id": "car-cost",
+    "title": "Car Cost",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 33",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33",
+    "sources": [
+      "Apple Sampler Library p. 33"
+    ],
+    "programHashes": [
+      "62a503cdddfc7eb1461dd3cf9ba3d8dd20a33c547f985ed89f0846836c66007f"
+    ],
+    "edition": "ee894c666c1506173c5a353e40fa2eedd1d86e254f5c25d356dcf39e663bc01a",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": null,
+    "credit": "Home Applications and Games for the Apple II Computers · Timothy P. Banse",
+    "creditNote": "Apple Sampler Library, printed p. 66. The credit identifies the source book’s author. The program calls itself Car Cost Calculator.",
+    "description": "Estimate the cost of running a car.",
+    "hint": "Enter a yearly mileage without thousands separators. Use Return after each amount.",
+    "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33",
+        "page": 33,
+        "area": [
+          [
+            0.070372,
+            0.269751,
+            0.076369,
+            0.591619
+          ]
+        ],
+        "caption": "One printed strip contains Car Cost."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "66",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+    "stripHeader": "0000005907ed4341522e434f01000000"
+  },
+  {
+    "id": "cash-budget",
+    "title": "Cash Budget",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 9",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9",
+    "sources": [
+      "Magazine Strips p. 10",
+      "Magazine Strips p. 36",
+      "Magazine Strips p. 9"
+    ],
+    "programHashes": [
+      "4e62109093d07ab3301c92eb9130deb4a80fa2462e3d73ff8db4af1117134f3f"
+    ],
+    "edition": "8dc2509621638d1d394cab2ee2ed754e96b89f470e4d44ae4e22ea7813d7b098",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Plan a small business budget and spot cash shortages across as many as 20 periods.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "February 1986",
+        "page": "9",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9"
+      },
+      {
+        "publication": "II Computing",
+        "printed": "February–March 1986",
+        "page": "Clipping 36",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=36"
+      }
+    ],
+    "author": "Michael Kilpatrick",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The ad credits Michael Kilpatrick’s 1985 Essential Programs for Small Business Planning. The A+ clippings duplicate the same page.",
+    "stripHeader": "000000750c75434153482e4281000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Tap 1 to make a budget, then enter 1–20 periods. Press Return after each amount. Use slot 6 and drive 1 to save or reopen a file.",
+    "trial": "Made a two-period budget, saved it, restarted and read it back. The printout matched, and a missing file returned to the menu."
+  },
+  {
+    "id": "castle-game",
+    "title": "Castle Game",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 32",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32",
+    "sources": [
+      "Magazine Strips p. 32"
+    ],
+    "programHashes": [
+      "9edddc127b1d24c7ad298acb30d4bbd419f4042dda72b600a1fad2560fd871bb"
+    ],
+    "edition": "a41932f670489fdfebb57265d5f9f49696a5140f39207c04720d92443202007b",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Build a castle by identifying shapes or choosing the right formula for each area.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "August–September 1986",
+        "page": "Clipping 32",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32"
+      }
+    ],
+    "author": "Tracy and Lori Hershey",
+    "dated": {
+      "year": 1986,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000eb09ef434153544c4581000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key, then 1 for shapes or 2 for formulas. Let the castle draw. Enter a number and Return. Enter 8 for help.",
+    "trial": "Opened help and tried correct and incorrect answers. The castle takes about 27 seconds to draw at normal speed."
+  },
+  {
+    "id": "cauzin-demo",
+    "title": "Cauzin Demo",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 9",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9",
+    "sources": [
+      "Magazine Strips p. 10",
+      "Magazine Strips p. 36",
+      "Magazine Strips p. 9"
+    ],
+    "programHashes": [
+      "d8395fb7d0fc627a0bc6828f192b6db305bf96348dcf5ffa8485b3435b780d9d"
+    ],
+    "edition": "32d6229f774c82d9775e6d99a501ced5fc758d22e578732ed80b103112bc245e",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Cauzin’s store demo includes eight tiny programs, from a timer to the game Space Pilot.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "February 1986",
+        "page": "9",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9"
+      },
+      {
+        "publication": "II Computing",
+        "printed": "February–March 1986",
+        "page": "Clipping 36",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=36"
+      }
+    ],
+    "dateNote": "The demo collects several short programs. The two February A+ clippings come from the same issue.",
+    "stripHeader": "000000890bf64341555a494e01000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key on each of the two welcome pages. Tap 1–8 to run a one-line program. Try 4 for the apple or 2 for sound.",
+    "trial": "Passed both introductory pages and used the original menu to draw an apple and play the flying saucer sound."
+  },
+  {
+    "id": "cider-zap",
+    "title": "Cider Zap",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 18",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=18",
+    "sources": [
+      "Magazine Strips p. 18"
+    ],
+    "programHashes": [
+      "32f1e51df7c47e3c041b95d757267735cf9b697264959ce7290148eb87210f48"
+    ],
+    "edition": "390593f52f4822a3cca6f5a926e4cabbd9db1f1d4b50d52aa72ef2c45aab3e61",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Inspect a floppy disk one sector at a time, check for damage or recover deleted files.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Clipping 18",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=18"
+      }
+    ],
+    "author": "Michael Petersen",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000008608a743494445522e81000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Press a key, then 1. Accept slot 6 and drive 1 with Return. Try track 17 and sector 15 to see the directory of this temporary disk.",
+    "trial": "Read the directory, edited a blank sector, rebooted and checked that only the intended byte changed."
+  },
+  {
+    "id": "circle",
+    "title": "Circle",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 27",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27",
+    "sources": [
+      "Apple Sampler Library p. 27"
+    ],
+    "programHashes": [
+      "dee1e3fdcc7d442eed50c90908aded243364d08082d76df012ec9d424f038346"
+    ],
+    "edition": "d14b884625431ec6cd2ea282f566ee3168f1378c16890a330f37f3d8a855c683",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Watch straight lines connecting points around a circle build a string-art pattern.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "55",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27"
+      }
+    ],
+    "author": "Jeanette Sullivan and Dave Sullivan",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Applesoft BASIC Subroutines & Secrets is the source credited in the sampler.",
+    "stripHeader": "0000004e02ae434952434c4501000000",
+    "hint": "Let the lines build up. A key clears the finished picture.",
+    "player": "graphics",
+    "trial": "At the final prompt, the drawing matched all 7,680 bytes of the Apple II picture."
+  },
+  {
+    "id": "codes-master",
+    "title": "Codes Master",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 19",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+    "sources": [
+      "Apple Sampler Library p. 19"
+    ],
+    "programHashes": [
+      "a1c0ce353dca5692cc15daa0c0d6578a0051d03a876aa5428a79c7f574d3dae6"
+    ],
+    "edition": "105d45523158d2e7dfb19acdb330065ca88216df6765bbb964b049957554f598",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Daniel E. Cohn",
+    "credit": "Enter · June 1984",
+    "creditNote": "Apple Sampler Library, printed p. 38. Illustration by Kurt Vargo.",
+    "description": "Shift letters by a number to disguise a message.",
+    "hint": "Choose 1 to encode or 2 to decode. Enter an integer key, then a message without commas. Press Return after each answer.",
+    "trial": "With a shift of 4 the original transformed HELLO into LIPPS.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+        "page": 19,
+        "area": [
+          [
+            0.069279,
+            0.266966,
+            0.076954,
+            0.447982
+          ]
+        ],
+        "caption": "One printed strip contains Codes Master."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "38",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19"
+      }
+    ],
+    "dated": {
+      "year": 1984,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the June 1984 issue of Enter.",
+    "stripHeader": "000000b00352434f4445532e01000000"
+  },
+  {
+    "id": "color-demosoft",
+    "title": "Color Demosoft",
+    "platform": "Apple II",
+    "category": "Art",
+    "medium": "cassette",
+    "source": "The Apple Tapes · Apple II Plus",
+    "url": "https://www.brutaldeluxe.fr/projects/cassettes/apple/apple_theappletapes_appleiiplus_manual.pdf#page=4",
+    "author": "Jef Raskin and Rod Holt",
+    "dated": {
+      "label": "Cassette",
+      "year": 1979
+    },
+    "dateNote": "The label carries a 1979 copyright. The Apple II Plus manual credits Jef Raskin and Rod Holt.",
+    "programHashes": [
+      "62b0b6cebfc4db728593e5ed600a1277896f0e488bf34eb49be5a55e4abdd9f3"
+    ],
+    "edition": "905a413e13aa3162b6cbb9781277e7fd7dbcdb802863603e076f345c424c9e2f",
+    "diskMatch": true,
+    "permission": "catalog",
+    "status": "trial",
+    "player": "graphics",
+    "description": "Try Apple’s original color bars, a kaleidoscope and a drawing pad controlled by two paddles.",
+    "hint": "Enter 1–4 and press Return. Press Return again to go back to the menu.",
+    "trial": "Both copies on the cassette passed their checksums. All 1,821 program bytes and the length matched the August 1980 DOS 3.3 System Master."
+  },
+  {
+    "id": "comet-halley",
+    "title": "Comet Halley",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 20",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=20",
+    "sources": [
+      "Magazine Strips p. 20"
+    ],
+    "programHashes": [
+      "9dd224eef711b9c7db8135ec1d20f4a50615b52a3c93a2a788fba40a966779ef"
+    ],
+    "edition": "ffbc09e4011088ca190d2aa03f4d420354276c16daff27c66e7f7273b9bd4d4a",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Trace Halley’s orbit and record a 1986 sighting, from sky conditions to brightness.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Clipping 20",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=20"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "UpTime copyright"
+    },
+    "dateNote": "The inCider insert credits the UpTime programs to Viking Technologies, 1985.",
+    "stripHeader": "0000002d0a7e434f4d45542e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press Return. Y selects color, N monochrome. Choose an option by number. D draws when offered. Enter dates as four digits, month first.",
+    "trial": "Saved and reopened a sighting, then used the orbit display. The original drawing takes about half a minute at normal speed."
+  },
+  {
+    "id": "comet-quiz",
+    "title": "Comet Quiz",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 19",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=19",
+    "sources": [
+      "Magazine Strips p. 19"
+    ],
+    "programHashes": [
+      "8bffc75227d5101e19dc77ec54404ebb69b492ca959a1ee4141b5ebe9ecdef5b"
+    ],
+    "edition": "b518001e7b3a1469c41b6bfb5fbf84e2811cc4c9dca1dda23d7d5919138ed196",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Each correct answer about comets earns a chance to land a lunar module on the Moon.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Clipping 19",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=19"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "UpTime copyright"
+    },
+    "dateNote": "The inCider insert credits the UpTime programs to Viking Technologies, 1985.",
+    "stripHeader": "0000005e09e2434f4d45542e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press Return. Answer with A–D. After a correct answer, press Return and use the arrows to land on the marker.",
+    "trial": "Answered one question wrong and one correctly, flew into junk on the landing stage and returned to the quiz with one correct. Questions may vary."
+  },
+  {
+    "id": "compuglory",
+    "title": "Compuglory",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 8",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=8",
+    "sources": [
+      "Apple Sampler Library p. 8"
+    ],
+    "programHashes": [
+      "814bcd3153e2d9f53f501baddeff0b7bd1d20e068464ac14f49f493d53a95de1"
+    ],
+    "edition": "d4102a5ef43a37bae255704d8b1e03698dc3ed6231f0d25dc090252113a72e5c",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "A field of stars and rows of stripes turn into a waving American flag.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "16",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=8"
+      }
+    ],
+    "author": "William H. DeWitt",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Art and Graphics on the Apple II/IIe is the source credited in the sampler.",
+    "stripHeader": "000000240476434f4d50554701000000",
+    "hint": "Watch the changing shapes. Pause to stop on a pattern.",
+    "player": "graphics",
+    "trial": "We checked the changing shapes and compared the drawing with an Apple II rendering."
+  },
+  {
+    "id": "concentration",
+    "title": "Concentration",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 49",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=49",
+    "sources": [
+      "Apple Sampler Library p. 4",
+      "Magazine Strips p. 49"
+    ],
+    "programHashes": [
+      "5216988783021b9e7e169b28dc8168d2ac57a74053ba6a29081926e762e7a043"
+    ],
+    "edition": "e69c641eb0f6ad40939d3a5f1ce74275bcca37814b320befa29819abda8447ef",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Two players match hidden pairs, then solve a math problem to earn full credit.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "April 1986",
+        "page": "Clipping 49",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=49"
+      },
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "9",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4"
+      }
+    ],
+    "author": "Steven Wong",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The sampler cites the December 1984 issue of Nibble.",
+    "stripHeader": "000000a30d11434f4e43454e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key. Enter two different names and a level from 1–3, each with Return. Choose squares like A1 and B2, pressing Return after each.",
+    "trial": "Loaded M.SHAPES, entered two names, revealed two cards and saw the game score a mismatch."
+  },
+  {
+    "id": "demo",
+    "title": "Demo",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 53",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=53",
+    "sources": [
+      "Magazine Strips p. 53"
+    ],
+    "programHashes": [
+      "0dd9bfce69d047e7e85307110bcd978c02d95a92725f709f378289f754653a3d"
+    ],
+    "edition": "42dffb59ddc7790c13ba5827950f65e72d161824350cabcacd4eae507b658713",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "The strip holds the controls for Hi-res Packer. The compressor itself was printed as 780 digits in another magazine. Read both and try a picture.",
+    "printings": [
+      {
+        "publication": "The Apple II Review",
+        "printed": "Spring 1986",
+        "page": "Clipping 53",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=53"
+      }
+    ],
+    "dateNote": "The ad describes a short demonstration of Michael Ackerman’s Hi-res Packer, published in October 1985. The demonstration itself is undated.",
+    "stripHeader": "000000fd03d844454d4f2e7301000000",
+    "player": "graphics",
+    "hint": "Tap P, type PAGE and press Return. Tap Y to save. To unpack, tap U, enter PAGE and Return, then Y.",
+    "trial": "The strip and Michael Ackerman’s October 1985 listing worked together. The author’s reconstructed test image packed into 164 bytes and came back with all 8,192 bytes intact. No independent disk copy was found.",
+    "engine": "apple2",
+    "credit": "Michael Ackerman · Hi-res Packer, Call-A.P.P.L.E., October 1985, pp. 29–32"
+  },
+  {
+    "id": "digital-diamond",
+    "title": "Digital Diamond",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 18",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18",
+    "sources": [
+      "Apple Sampler Library p. 18"
+    ],
+    "programHashes": [
+      "6bf69143be91597abf8fa8cd954d74c1276992ab23b26f3a360aa940bc361b1c"
+    ],
+    "edition": "6fc583124ec2b9033dcdcc3768605e6ee08905a6155b95aa2435ca200798db25",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Richard Chevat",
+    "credit": "Enter · May 1985",
+    "creditNote": "Apple Sampler Library, printed p. 37. Illustration by Brad Hamann.",
+    "description": "Pick the next batter in a baseball game.",
+    "hint": "Press the number of an available batter. Give the Apple II a moment to play out the at-bat.",
+    "trial": "Two choices changed the lineup and produced two outs in the test.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18",
+        "page": 18,
+        "area": [
+          [
+            0.86119,
+            0.260824,
+            0.081951,
+            0.551161
+          ]
+        ],
+        "caption": "One printed strip contains Digital Diamond."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "37",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=18"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the May 1985 issue of Enter.",
+    "stripHeader": "0000009c0dd544494749544101000000"
+  },
+  {
+    "id": "dino-math",
+    "title": "Dino Math",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 22",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=22",
+    "sources": [
+      "Magazine Strips p. 22"
+    ],
+    "programHashes": [
+      "199da5cc4c92de127b1840c1123d52ff2f33ada7d0984526f080f5d6ed2754c1"
+    ],
+    "edition": "dc6790b447b052515837103985b9319570225bdeaac7571feda05726a482643e",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Count dinosaurs or use them to practice addition and subtraction.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Clipping 22",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=22"
+      }
+    ],
+    "author": "Michael A. Seeds",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000aa057144494e4f2e4d81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press any key, then 0 to count, 1 to add, 2 to subtract, 3 for a mix or 4 to exit. Answer with one digit. Escape goes back to the menu.",
+    "trial": "A wrong digit sounded an alert but kept the equation. A correct digit sounded a tune and advanced. Escape returned to the menu."
+  },
+  {
+    "id": "disk-doctor",
+    "title": "Disk Doctor",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Nibble Disk Doctor p. 11–12",
+    "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+    "sources": [
+      "Nibble Disk Doctor p. 11–12"
+    ],
+    "programHashes": [
+      "049b26421ec2569e24dd58be905eb81507252d5b599ee42fafe1f5f8d17a489f"
+    ],
+    "edition": "560c13a16f89c04c973d18463f403079133df12ec99c456b5174432db9d9dead",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Examine the contents of a floppy disk and try to recover deleted files.",
+    "printings": [
+      {
+        "publication": "Nibble Disk Doctor",
+        "printed": "1985",
+        "page": "PDF 11–12",
+        "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+      }
+    ],
+    "author": "Ben E. Colley",
+    "dated": {
+      "year": 1981,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program lists a 1981 copyright and January 1982 date. Its StripWare page credits Nibble volume III, 1983.",
+    "stripHeader": "000000bd0aaa4449534b204481000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Enter 1, then track 17 and sector 15, each with Return. Type Y and Return for a printout of this temporary disk’s directory sector.",
+    "trial": "Reassembled the three strips across two pages and compared all 256 bytes of a printed sector with the virtual disk."
+  },
+  {
+    "id": "ecto-blaster",
+    "title": "Ecto Blaster",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 35",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+    "sources": [
+      "Magazine Strips p. 35"
+    ],
+    "programHashes": [
+      "f00cb074ebb22245f6c87fffaec1b1471dee51c28c4816414ac3a94fb83e3860"
+    ],
+    "edition": "8cff90c0c9053ea8ef7649f70fd1e9fd89efdb739d1ac9c1a83ca5696d114089",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Drive off the ghosts invading your home with the keyboard or a joystick.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "April–May 1986",
+        "page": "Clipping 35",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+      }
+    ],
+    "author": "Stephan Schwirzke",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000004c0dec4543544f2e4201000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Use the arrows to aim. Hold Space to fire. Press it again at the end to restart.",
+    "trial": "Moved the target with both axes, fired twice, saw changing targets and heard the blaster. This is the quick start with no title screen."
+  },
+  {
+    "id": "electric-abacus",
+    "title": "Electric Abacus",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 47",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=47",
+    "sources": [
+      "Magazine Strips p. 47"
+    ],
+    "programHashes": [
+      "555588d5a022f3361c4898b3895d311a667ea6ed64711d3cdaa90874ad43a8ab"
+    ],
+    "edition": "2b8505fd6f192b4626616097a0147ce915a21d1c0615daae25e1ccdbbfc0d36d",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Watch beads move across an abacus as you add, subtract, multiply or divide.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 47",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=47"
+      }
+    ],
+    "author": "Paul Raymer",
+    "dated": {
+      "year": 1982,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000e20d54454c4543545201000000",
+    "hint": "Use a whole number up to nine digits. Choose an operation by letter. Press Return after each entry.",
+    "player": "graphics",
+    "trial": "We started at 12, added 3, subtracted 1, doubled the result and divided by 4. The abacus showed 7. Clear and quit also worked."
+  },
+  {
+    "id": "fastermind",
+    "title": "Fastermind",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 3",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=3",
+    "sources": [
+      "Apple Sampler Library p. 10",
+      "Magazine Strips p. 3"
+    ],
+    "programHashes": [
+      "16fb1acbf7116a9d0748dcd313cb66625e14555177df65d78ef60eef72893bef"
+    ],
+    "edition": "7bb2280c4198234476eb9ebb04025cf5f455296cd40ab938bdffd53ee0a8c04b",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Crack a four-digit code in eight guesses, keeping an eye out for repeated digits.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "September 1986",
+        "page": "Clipping 3",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=3"
+      },
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "20",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10"
+      }
+    ],
+    "author": "Tim Hartnell",
+    "dated": {
+      "year": 1983,
+      "label": "Source book"
+    },
+    "dateNote": "Tim Hartnell’s Giant Book of Computer Games, first published in Britain in 1983 is the source credited in the sampler.",
+    "stripHeader": "0000003a05e746415354455201000000",
+    "hint": "Press a key, then guess four digits from 1 to 9. Repeats are allowed. Press Return for each of eight guesses.",
+    "player": "text",
+    "trial": "The introduction promises nine tries. The actual loop ends at eight. We checked an incomplete guess and played to the end."
+  },
+  {
+    "id": "flash-math",
+    "title": "Flash Math",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 31",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31",
+    "sources": [
+      "Magazine Strips p. 31"
+    ],
+    "programHashes": [
+      "1644144ffd79fd0bdbef234adbf0de85b4f43635e27032d0cec09041e3905be1"
+    ],
+    "edition": "613b4f9366748c1faec48f4575cd942d9d20bb62be7f0e75df0b7e219eddd64c",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Choose a number range and a time limit, then practice with flashcards or take a quiz.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "October–November 1986",
+        "page": "Clipping 31",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31"
+      }
+    ],
+    "author": "Michael J. Biancalana",
+    "dated": {
+      "year": 1986,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000aa0a27424c4f434b2e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Tap 1 or 2 for the display. Pick an operation, then enter each limit with Return. Timer 0 gives you unlimited time.",
+    "trial": "Tried ten addition problems, missed one and received a score of 90 percent. Returned to the menu and quit."
+  },
+  {
+    "id": "floppy-dress",
+    "title": "The Automated Dress Pattern",
+    "author": "Wm. Smith, Wm. DePew and P. Essick",
+    "platform": "Apple II",
+    "category": "Utility",
+    "medium": "flexi",
+    "engine": "dress",
+    "source": "Interface Age · Floppy ROM No. 5, side 1",
+    "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n79/mode/1up",
+    "printings": [
+      {
+        "publication": "Interface Age",
+        "printed": "September 1978",
+        "page": "76–81",
+        "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n79/mode/1up"
+      }
+    ],
+    "dateNote": "The magazine credits McCall’s for the pattern. The reader checks the printed program and each of the four lists against their own fingerprints.",
+    "programHashes": [
+      "7afbd0de903b7a3606e9f3356810ee32e2e1e464136da662f332bc0a440adb41"
+    ],
+    "edition": "03162cea929d0f57403c40d9055011888ca72590f4d44cea4350581079831c6c",
+    "permission": "catalog",
+    "status": "tested",
+    "description": "The first side of a magazine record taught an Apple II to draw a dress pattern on a printer. Each edge is made of letters and punctuation.",
+    "hint": "Read the printed pages and load Apple Integer BASIC. Use Load & print to make a sheet. The original record ZIP is optional.",
+    "trial": "We recovered the program from pages 79 and 80, and four pattern pieces from page 81. Each produced the same printer output as the recorded version. The record also has a separate opening graphic."
+  },
+  {
+    "id": "floppy-letters",
+    "title": "A Program for Writing Letters",
+    "author": "John MacDougall",
+    "platform": "IMSAI",
+    "category": "Utility",
+    "medium": "flexi",
+    "engine": "letters",
+    "source": "Interface Age · Floppy ROM No. 5, side 2",
+    "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n99/mode/1up",
+    "printings": [
+      {
+        "publication": "Interface Age",
+        "printed": "September 1978",
+        "page": "94",
+        "url": "https://archive.org/details/197809InterfaceAgeV03I09/page/n99/mode/1up"
+      }
+    ],
+    "dateNote": "The date on the letter is built into the program. September 1978 is the magazine issue that carried the record.",
+    "credit": "Floppy ROM No. 5, side two. The transfer is preserved on the Internet Archive.",
+    "programHashes": [
+      "b09cd10270f006ddbfe01ad7182a94ee500d09d8beab5f54e2f2307ebcc128b1"
+    ],
+    "edition": "b383289f6a4ac9bb7f24eaf660b11e9a0d258e1af5bb8d9e939f9156499229b8",
+    "permission": "catalog",
+    "status": "tested",
+    "description": "A magazine gave readers the same letter writer twice. Once in a table of numbers and once in the grooves of a record. Try changing the name on the envelope.",
+    "hint": "Enter a title and name such as Dr Ada Hart. Leave one blank line between addresses.",
+    "trial": "All 669 bytes read from Table III match the program recovered from the second track on side two. The third track agrees after relocating its addresses and allowing for three empty working bytes. We tuned the reader to this scan using the known program as a check."
+  },
+  {
+    "id": "golden-days",
+    "title": "Golden Days",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 11",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=11",
+    "sources": [
+      "Apple Sampler Library p. 11"
+    ],
+    "programHashes": [
+      "5965c8077ec4e3b31df39ed48fe06534a27ad27d2fb99955bf69093d460999b7"
+    ],
+    "edition": "ae986b8be1aadcfdf94d393a54bb205aa934eca9c9083b161cdc4e09c7dcdc10",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Enter a birthday to chart a month of supposed physical, emotional and mental cycles.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "22",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=11"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Tim Hartnell’s Second Giant Book of Computer Games is the source credited in the sampler.",
+    "stripHeader": "000000e40740474f4c44454e01000000",
+    "hint": "Try a fictional birthday. Enter each number separately. Press a key to see the chart on paper.",
+    "player": "printer",
+    "trial": "Two different dates produced charts in one run. The original program’s beliefs about biorhythms are part of its history."
+  },
+  {
+    "id": "grand-prix",
+    "title": "Grand Prix",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 28",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+    "sources": [
+      "Magazine Strips p. 28"
+    ],
+    "programHashes": [
+      "ff48cca39727808ba064e6ead4d9724ccdc94b3c4b93ac6100a3c36fb9ceb1de"
+    ],
+    "edition": "a2b1b2f45bd174566fb8009fc481f3e3c1a5fbbf64aa2a80303f9fa95d5f686a",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": null,
+    "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+    "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+    "description": "Race a car by choosing gears, acceleration and braking.",
+    "hint": "Start in gear 1. Try 40 for acceleration and 0 for brakes. Press Return after each number.",
+    "trial": "We checked a rejected gear change, a stall, a crash and the next turn.",
+    "pageRefs": [
+      {
+        "publication": "inCider · May 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+        "page": 28,
+        "area": [
+          [
+            0.737921,
+            0.114964,
+            0.083909,
+            0.808242
+          ],
+          [
+            0.850733,
+            0.114811,
+            0.08283,
+            0.807026
+          ]
+        ],
+        "caption": "Grand Prix begins in the first strip and ends in the second. It shares this pair with two other games."
+      }
+    ],
+    "barcodeCount": 2,
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 28",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The insert credits Tim Hartnell’s Second Giant Book of Computer Games, published in 1985.",
+    "stripHeader": "0000009c0c26524f424f542e81000000"
+  },
+  {
+    "id": "hammurabi",
+    "title": "Hammurabi",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 30",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+    "sources": [
+      "Apple Sampler Library p. 30"
+    ],
+    "programHashes": [
+      "cf75cc663fec1af8765894e783bea15ca37ebf5dcf013cdad3b1b5e82a3e929c"
+    ],
+    "edition": "39ce68645b5cb9797f6cd17694291eb401d3f5d3cf19ffde362ffb1e8c5989ed",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "David H. Ahl",
+    "credit": "Computers in Science and Social Studies · 1983",
+    "creditNote": "Credit for this version on Apple Sampler Library, printed p. 61. This does not establish authorship of the earliest version.",
+    "description": "Buy land and grow enough grain to feed a city.",
+    "hint": "Enter a number and press Return for each decision. You can enter zero to skip buying or selling land.",
+    "trial": "One year completed and the next land market opened.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+        "page": 30,
+        "area": [
+          [
+            0.854258,
+            0.267307,
+            0.081168,
+            0.577564
+          ]
+        ],
+        "caption": "One printed strip contains Hammurabi."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "61",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30"
+      }
+    ],
+    "dated": {
+      "year": 1983,
+      "label": "Earlier publication"
+    },
+    "dateNote": "This version is credited to Computers in Science and Social Studies (1983). Earlier versions of the game exist.",
+    "stripHeader": "000000340e8e48414d4d555201000000"
+  },
+  {
+    "id": "happy-birthday",
+    "title": "Happy Birthday",
+    "platform": "Apple II",
+    "category": "Sound",
+    "source": "Magazine Strips p. 43",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43",
+    "sources": [
+      "Magazine Strips p. 43"
+    ],
+    "programHashes": [
+      "169e17978bb944da4bf91b2fcb87529c3a3cb624e83f4577db3816f6b521f805"
+    ],
+    "edition": "55edf7461211fdaf896a64bcf7360d0df491d84e2f60b66d1f30ceccd91dc3f8",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Set a name to the tune of Happy Birthday and choose how the letters appear.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 43",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43"
+      }
+    ],
+    "author": "Jonathan Cohen",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000440a2a48415050592e01000000",
+    "player": "music",
+    "engine": "apple2",
+    "hint": "Enter a name with Return. Tap a digit for how many letters go on the first note. Type F, I or N and press Return.",
+    "trial": "A custom name appeared during the tune. Saving and playing it from disk produced the same 10,499 speaker changes."
+  },
+  {
+    "id": "heading",
+    "title": "Heading",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 27",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27",
+    "sources": [
+      "Apple Sampler Library p. 27"
+    ],
+    "programHashes": [
+      "2f0771cbbe253ee434aadbc249fd7e0ee63dc3059aa01e135669d2c8f2e8e80e"
+    ],
+    "edition": "02640052787f3cf721ba095bf1de3b80a24338afb2765ad6f64784272dd32c05",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Replace the standard Disk Volume heading in an Apple DOS disk catalog with your own.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "54",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27"
+      }
+    ],
+    "author": "Jeanette Sullivan and Dave Sullivan",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Applesoft BASIC Subroutines & Secrets is the source credited in the sampler.",
+    "stripHeader": "000000b3024b48454144494e01000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "Enter a heading and press Return. Try 11 characters or fewer. The printed program drops the first letter of a 12-character heading.",
+    "trial": "Replaced the heading above the directory in Apple DOS. At twelve characters the original shifts the heading by one."
+  },
+  {
+    "id": "home-on-range",
+    "title": "Home on the Range",
+    "platform": "Apple II",
+    "category": "Sound",
+    "source": "Apple Sampler Library p. 16",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16",
+    "sources": [
+      "Apple Sampler Library p. 16"
+    ],
+    "programHashes": [
+      "cc017e6eff4adfa40d02c989804eb74cee25f240a8c6eca9f9e9864c0a52327d"
+    ],
+    "edition": "90fe3ebe39d0f3ad81367e9ece8b0f1ae9101950308eead34842a8d3d442603f",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Hear the Apple II play Home on the Range, one note at a time.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "32",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16"
+      }
+    ],
+    "author": "Michael Howard and Alan Arthur",
+    "dated": {
+      "year": 1984,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to Family Computing, December 1984.",
+    "stripHeader": "000000c80357484f4d452e4f01000000",
+    "player": "music",
+    "hint": "Press Play to hear the tune. Choose a point on the note display to listen from there.",
+    "trial": "All 74 notes matched a separate Apple II emulation, including the spacing of 32,511 speaker changes within the notes. The pauses between notes are approximate."
+  },
+  {
+    "id": "hour-glass",
+    "title": "Hour Glass",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 37",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37",
+    "sources": [
+      "Magazine Strips p. 37",
+      "Magazine Strips p. 48"
+    ],
+    "programHashes": [
+      "15c6d18bf023b50830ae0f43628ea52ef3b953642eab549b699ec0ab9eecb362"
+    ],
+    "edition": "c678fa48f0ce2fa6d63e1b32932249925cd6f66f28b036ba2f43c527461f3e58",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Paul Raymer",
+    "credit": "Micro-Sparc · 1982",
+    "creditNote": "Program credit and copyright. The scan anthology labels its two reprints as Nibble in 1986. Pages 43–48 form a May insert, and page 37 begins a June insert.",
+    "description": "Choose a desert and start a sand timer.",
+    "pageRefs": [
+      {
+        "publication": "Nibble · 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=48",
+        "page": 48,
+        "area": [
+          [
+            0.762226,
+            0.124072,
+            0.086503,
+            0.805181
+          ]
+        ],
+        "caption": "The whole timer fits on a single strip here."
+      },
+      {
+        "publication": "Nibble · June 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37",
+        "page": 37,
+        "area": [
+          [
+            0.579581,
+            0.204508,
+            0.089199,
+            0.554077
+          ],
+          [
+            0.467343,
+            0.2036,
+            0.087719,
+            0.554379
+          ]
+        ],
+        "caption": "The timer is in the first two strips of the upside-down sequence, on the right. The set also contains instructions."
+      }
+    ],
+    "barcodeCount": 1,
+    "trial": "All four sands moved 97 grains in a one-minute run. A two-minute test moved 194. The browser speed control also changes how long a minute lasts.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 48",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=48"
+      },
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 37",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37"
+      }
+    ],
+    "dated": {
+      "year": 1982,
+      "label": "Program copyright"
+    },
+    "dateNote": "The instruction file credits Nibble, volume 3, number 5. Both 1986 printings contain the same program.",
+    "stripHeader": "0000006407f1484f55522e4781000000",
+    "hint": "Type a number of minutes and press Return. Choose a desert with M, N, G or S. Timing is approximate.",
+    "player": "graphics"
+  },
+  {
+    "id": "i-ching",
+    "title": "I Ching",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Apple Sampler Library p. 33",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33",
+    "sources": [
+      "Apple Sampler Library p. 33"
+    ],
+    "programHashes": [
+      "6d85106fe748327bc9229ab81fd71bd270b68fe09a6d91bbcc00bfb3ad790be9"
+    ],
+    "edition": "91ac91507181bca475db99718fdfae747b9bb967658bcfc6b12ed407ceb9a213",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Each keypress simulates six coin tosses and displays the results as colored bars.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "67",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+    "stripHeader": "000000af0445492e4348494e01000000",
+    "hint": "Press a key for a new pattern. Ctrl+C ends the program.",
+    "player": "graphics",
+    "trial": "A key produced a new pattern. We also checked the exit control."
+  },
+  {
+    "id": "jumble",
+    "title": "Jumble",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "The Basic Apple IIc p. 9",
+    "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+    "sources": [
+      "The Basic Apple IIc p. 9"
+    ],
+    "programHashes": [
+      "a65825682d8b53c8ef3ca0f9d455829d40a5f9d8f821fee711a46ed183505032"
+    ],
+    "edition": "51cf35ad45159cf3a17f24d966d6fe1f4eb6bd284a8e2ceca6c36ad939c2a399",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Gary Cornell and William Abikoff",
+    "credit": "The BASIC Apple IIc · John Wiley & Sons",
+    "creditNote": "Program credits and PDF pp. 4, 10. The program points to p. 326 in the accompanying book.",
+    "description": "Unscramble a word while the clock runs.",
+    "hint": "Start with any nonzero whole number and Return. Wait for the letters to disappear before typing your guess.",
+    "trial": "The game showed a scrambled word, took a guess and offered another round.",
+    "pageRefs": [
+      {
+        "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+        "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=9",
+        "page": 9,
+        "area": [
+          [
+            0.79839,
+            0.264429,
+            0.073027,
+            0.460857
+          ]
+        ],
+        "caption": "One printed strip contains Jumble."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "The BASIC Apple IIc",
+        "printed": "1985",
+        "page": "PDF 9",
+        "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+    "stripHeader": "000000fd07fd4a554d424c4501000000"
+  },
+  {
+    "id": "jumping-fallout",
+    "title": "Jumping Fallout",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 10",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10",
+    "sources": [
+      "Apple Sampler Library p. 10"
+    ],
+    "programHashes": [
+      "ce3de2ed2e6536998969b5b99dd468fb9f780456ad907f9b7852b5ab61cdcfd1"
+    ],
+    "edition": "d72e367cf63ca56a62a6ca1699f3485e1641e1595d455d25f717dcdd4f1bfe37",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Neal Cavalier-Smith",
+    "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+    "creditNote": "Apple Sampler Library, printed p. 21.",
+    "description": "Shift a row to move through the numbered levels.",
+    "hint": "Press a row number from 1 to 8, then a single digit to shift left. Both take effect immediately.",
+    "trial": "Choosing level 2 produced a new prompt for the move.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10",
+        "page": 10,
+        "area": [
+          [
+            0.868968,
+            0.266717,
+            0.082172,
+            0.361295
+          ]
+        ],
+        "caption": "One printed strip contains Jumping Fallout."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "21",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Tim Hartnell’s Second Giant Book of Computer Games is the source credited in the sampler.",
+    "stripHeader": "0000006a06e04a554d50494e01000000"
+  },
+  {
+    "id": "kaleidoscope",
+    "title": "Kaleidoscope",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 20",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20",
+    "sources": [
+      "Apple Sampler Library p. 20"
+    ],
+    "programHashes": [
+      "1874deac485e97936be0500cf7f7fe6d5c809eb0e9954a65743027ae9ae0b5ec"
+    ],
+    "edition": "5c226a527c1bd06c80f6907e91c4eb2bd1118f2e7e75add015f030d2e2854bdc",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Philip Millwood",
+    "credit": "Enter · March 1985",
+    "creditNote": "Apple Sampler Library, printed p. 40.",
+    "description": "A tiny program that draws an ever-changing quilt.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20",
+        "page": 20,
+        "area": [
+          [
+            0.078756,
+            0.268154,
+            0.079766,
+            0.331786
+          ]
+        ],
+        "caption": "One printed strip contains Kaleidoscope."
+      }
+    ],
+    "barcodeCount": 1,
+    "trial": "Twelve different patterns appeared in 90 seconds of Apple II time.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "40",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the March 1985 issue of Enter.",
+    "stripHeader": "0000005901634b414c45494401000000",
+    "hint": "Watch the colored squares change. Pause to hold a pattern.",
+    "player": "graphics"
+  },
+  {
+    "id": "kentucky-derby",
+    "title": "Kentucky Derby",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 28",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+    "sources": [
+      "Magazine Strips p. 28"
+    ],
+    "programHashes": [
+      "63a00dc617ca6fcc9e8d74312cc31b5afc1bdecace41dc56f5283fdcd09c52ea"
+    ],
+    "edition": "e9679a1ab04f5ccdace561b1d6beb5a84018ba73eee2453c8e573232cf403a35",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": null,
+    "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+    "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+    "description": "Take turns picking horses at a text-based race meeting.",
+    "hint": "Enter two names, each followed by Return. The game uses fictional money.",
+    "trial": "We ran two races, checked the result and left the game.",
+    "pageRefs": [
+      {
+        "publication": "inCider · May 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+        "page": 28,
+        "area": [
+          [
+            0.850733,
+            0.114811,
+            0.08283,
+            0.807026
+          ]
+        ],
+        "caption": "The second strip holds the end of Grand Prix and all of Kentucky Derby."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 28",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The insert credits Tim Hartnell’s Second Giant Book of Computer Games, published in 1985.",
+    "stripHeader": "0000009c0c26524f424f542e81000000"
+  },
+  {
+    "id": "ladybug",
+    "title": "Ladybug",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 35",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+    "sources": [
+      "Magazine Strips p. 35"
+    ],
+    "programHashes": [
+      "ab417c628d6e6b1fcd9398a105511a926875bc6af1dec37f149a58dedd55c77b"
+    ],
+    "edition": "a3d1eff1f8f3ed463ec0bceff849730c486500f280bec9dec272a3491807cd00",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Steer a ladybug with the keyboard or joystick to draw a trail of color.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "April–May 1986",
+        "page": "Clipping 35",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+      }
+    ],
+    "author": "Steve Koepke",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The printed page credits Steve Koepke, abbreviated S. R. Koepke in the program.",
+    "stripHeader": "000000a606e34c414459425501000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Draw with the arrow keys. Space changes color, minus changes the stamp, Return clears the picture and Esc exits.",
+    "trial": "Moved with the joystick and a key, switched color and shape, then cleared back to the identical starting picture and exited."
+  },
+  {
+    "id": "loan-reduction",
+    "title": "Loan Reduction",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 39",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39",
+    "sources": [
+      "Magazine Strips p. 39"
+    ],
+    "programHashes": [
+      "52985596db2f2739ab32dc7494be2077c3f750a41aa9a6db46fc9fe1b9673933"
+    ],
+    "edition": "78d8dfe9152fb5b234b53a1a75db124f98d8afd55a2944ad8ae8e8a7dfea0941",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Compare monthly payments for five loan amounts at a range of interest rates.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 39",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39"
+      }
+    ],
+    "author": "Larry Abrams",
+    "dated": {
+      "year": 1980,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000007106304c4f414e2e5281000000",
+    "player": "text",
+    "hint": "For the example, enter 3000, 250, 12, .25 and 36 on separate lines. Enter N for the table.",
+    "trial": "We checked the companion text and compared two example tables against an Apple II emulator. All 90 payment figures agreed. This is a historical demonstration."
+  },
+  {
+    "id": "love",
+    "title": "Love",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 30",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+    "sources": [
+      "Apple Sampler Library p. 30"
+    ],
+    "programHashes": [
+      "975ef75ebf6a504a9e83ac69adc06792032d8a0c959b538b7083f1d44794aa93"
+    ],
+    "edition": "1c30958a74d6e8a1c1dee450326779ff7a9ea4863b7843fed64c4d9f2b5060ce",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Your message repeats across the paper. The gaps spell out Robert Indiana’s LOVE.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "60",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30"
+      }
+    ],
+    "author": "David H. Ahl",
+    "dated": {
+      "year": 1976,
+      "label": "Source book"
+    },
+    "dateNote": "The Best of Creative Computing, volume 1 is the source credited in the sampler.",
+    "stripHeader": "000000b405384c4f56452e5301000000",
+    "hint": "Type a message or choose Use page text for the 1985 example. Press Return, then any key to print.",
+    "player": "printer",
+    "trial": "With the message from page 60, the program put ink and blanks in the same 2,160 positions as the printed example."
+  },
+  {
+    "id": "lunatic",
+    "title": "Lunatic",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 37",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=37",
+    "sources": [
+      "Apple Sampler Library p. 37"
+    ],
+    "programHashes": [
+      "3f7013acdf2c80652fbb954879b9f6df2f3914222d4a5c2b7283df785a80ea9e"
+    ],
+    "edition": "fed98691b8ee1bf3ef96d30fb1944b29498c60d497ca01bc4c6d3c3c32665455",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Use a joystick to bring a lunar lander down gently in the middle of a landing pad.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "74",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=37"
+      }
+    ],
+    "author": "Clifford M. Wilcox",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program credits Apple Fun and Games by Clifford M. Wilcox.",
+    "stripHeader": "000000bb10f14c554e41544901000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press a key to launch. Use left and right to steer, up and down to adjust thrust. Aim for the flat landing pad and watch your fuel.",
+    "trial": "Changing both paddles in flight changed the reported speed, direction and fuel."
+  },
+  {
+    "id": "m-battleship",
+    "title": "M Battleship",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 30",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=30",
+    "sources": [
+      "Magazine Strips p. 30"
+    ],
+    "programHashes": [
+      "e09537f290be4c28ffff714e6b83e18b926511c2bd23a976886682e726eb9d52"
+    ],
+    "edition": "84484c8213b9fda1428704c70dc0e530caacb2530f133a4e07356d70f5f64b63",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "In Modem Battleship, two Apple IIs exchange shots over a phone line. Here the link stays inside this tab. Two players take turns on one screen.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "March 1986",
+        "page": "Clipping 30",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=30"
+      }
+    ],
+    "author": "Kerry J. Lanz and Robert M. Ryan",
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "The page cites the May 1985 issue of inCider.",
+    "stripHeader": "0000000c0c854d2e4241545481000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Two people share this device. Use the arrows to aim, K to mark each end of a ship or fire. Pass the screen when prompted.",
+    "trial": "Two copies exchanged shots through a simulated modem. Both agreed on the winner and exchanged rematch messages. No phone call or network connection is made."
+  },
+  {
+    "id": "mailing-list",
+    "title": "Mailing List",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 21",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=21",
+    "sources": [
+      "Magazine Strips p. 21"
+    ],
+    "programHashes": [
+      "011c4c8ebfa8f32fcb8de8fb6fce651d2a382364909efe04437536c0d9441209"
+    ],
+    "edition": "518825fbabbeb78a6c5dd8563478b03a69d64d85dea92e5ce2f46541cb908739",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Keep an address book on disk, update entries and print addresses on envelopes.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Clipping 21",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=21"
+      }
+    ],
+    "author": "George Duffey",
+    "dated": {
+      "year": 1985,
+      "label": "Program date"
+    },
+    "dateNote": "The Envelope Addresser header is dated January 23, 1985.",
+    "stripHeader": "000000e208844d41494c494e81000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Tap 1 to create a list. Try fictional names and addresses, pressing Return after each line. A blank name finishes the list. Tap 4 for envelopes.",
+    "trial": "Saved an address, reopened it after a restart, printed an envelope, then added and edited a second address."
+  },
+  {
+    "id": "marble-mania",
+    "title": "Marble Mania",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 35",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+    "sources": [
+      "Magazine Strips p. 35"
+    ],
+    "programHashes": [
+      "6299f8629cf67c68736272d839a6a3f5258db5279b1429c0820bab94ba7e011a"
+    ],
+    "edition": "897980d16027c9e58cf31e2cd68a3d1af53efcee34968fc9e952d8f7c7fe0bfa",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Jump marbles over one another until a single marble remains in the center.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "April–May 1986",
+        "page": "Clipping 35",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+      }
+    ],
+    "author": "Bill Marquardt",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000006a0ae54d4152424c4581000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Move with I up, J left, K right and M down. Space selects a marble. Choose the jump direction with the same keys. Escape restarts.",
+    "trial": "Made a legal jump into the empty center, saw the jumped marble disappear, and reset to the original board."
+  },
+  {
+    "id": "masterguess",
+    "title": "MasterGuess",
+    "platform": "Macintosh",
+    "category": "Game",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "author": "Bob Arning",
+    "status": "archive",
+    "permission": "redistributable",
+    "notice": "MasterGuess, by Bob Arning, 1985. This program may be freely copied and distributed.",
+    "evidence": "https://n-1.nl/mac/bcs/index.html",
+    "description": "Crack a hidden pattern of five pegs, or set a pattern and let the Macintosh try to guess it.",
+    "trial": "The original game scored guesses and checked our feedback. Its solo mode solved 80 different test positions. The 14,848-byte resource fork matches the Boston Computer Society disk.",
+    "programHashes": [
+      "218fe0bc26ef28e4c5d1c6492387604a753a479bf6d8f9c08b04c5936d94c578"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaves 16–17",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Author credit"
+    },
+    "dateNote": "The preserved application credits Bob Arning, 1985.",
+    "engine": "mac68k",
+    "hint": "Choose five patterns and press OK. Black marks a correct peg in the right spot. White marks a match in a different spot."
+  },
+  {
+    "id": "menumaker",
+    "title": "Menumaker",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 14",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=14",
+    "sources": [
+      "Magazine Strips p. 14"
+    ],
+    "programHashes": [
+      "57be60f9ac7e33a57cca2072f2b990e323ea958dc96be5c71305eb897be85de1"
+    ],
+    "edition": "64c60e0154524a5f2aaa7c328e99a7d230137bc07ff57e65c2fe3ab966568357",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Turn titles on a floppy disk into a menu and launch them by letter.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "October 1986",
+        "page": "Clipping 14",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=14"
+      }
+    ],
+    "author": "Ken Watters",
+    "dated": {
+      "year": 1985,
+      "label": "Reprint credit"
+    },
+    "dateNote": "The page credits the Apple Puget Sound Program Library Exchange, 1985.",
+    "stripHeader": "000000a505dd4d454e554d4181000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "Press Return. For this disk, enter 1 and then MENUMAKER, each with Return. At the ] prompt, type RUN MENU and press Return.",
+    "trial": "Created a one-item menu on the virtual disk. A launched the original program from the new menu."
+  },
+  {
+    "id": "moire",
+    "title": "Moire",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 14",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=14",
+    "sources": [
+      "Apple Sampler Library p. 14"
+    ],
+    "programHashes": [
+      "d7867e33771c44038dbef58504beea7050699e87c672f77d9208f6d2ec3a89a5"
+    ],
+    "edition": "6e71b6b4422d230b4d5b157b5280ed700543b422ae3190cf750673954ff57d48",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Fans of colored lines overlap to create rippling patterns like watered silk.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "28",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=14"
+      }
+    ],
+    "author": "Roy E. Myers",
+    "dated": {
+      "year": 1982,
+      "label": "Source book"
+    },
+    "dateNote": "Microcomputer Graphics for the Apple Computer is the source credited in the sampler.",
+    "stripHeader": "000000bc013a4d4f4952452e01000000",
+    "hint": "Watch the overlapping lines. Press Escape to exit.",
+    "player": "graphics",
+    "trial": "The drawing changed over time and Escape returned the program to text mode."
+  },
+  {
+    "id": "mouse-busters",
+    "title": "Mouse Busters",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 36",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36",
+    "sources": [
+      "Apple Sampler Library p. 36"
+    ],
+    "programHashes": [
+      "1b9ea3fc6299f5e648ed41a88c11e4a6dedd992f3c92d7157d2a1429b0295715"
+    ],
+    "edition": "f87b19e3fb6bcc3baf2f49930f81b2e8e7678bb6e9bfedbab06926de220654e3",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Steer a snake to catch ten mice in one game and dodge mousetraps in another.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "73",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36"
+      }
+    ],
+    "author": "Clifford M. Wilcox",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program credits Apple Fun and Games by Clifford M. Wilcox.",
+    "stripHeader": "000000040df44d4f5553452e01000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "M starts Mouse Buster, T starts Trap Attack. Use the arrows to steer or A for up and Z for down. A new direction replaces the previous one.",
+    "trial": "Steered the snake in two directions, saw the clock change and tested the second game."
+  },
+  {
+    "id": "mugwump",
+    "title": "Mugwump",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 24",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+    "sources": [
+      "Apple Sampler Library p. 24"
+    ],
+    "programHashes": [
+      "2c465ad6ceb8e9d1689a61d2a48181a21dec581086e342616a9659391a4c99aa"
+    ],
+    "edition": "b8ceb2c7b301a095b51be5bf661832fbb51172552d82f6b5ea8b76d4916e7dde",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": null,
+    "credit": "BASIC Computer Games · edited by David H. Ahl",
+    "creditNote": "Apple Sampler Library, printed p. 49. The booklet identifies an editor and illustrator George Beker, without naming a game author.",
+    "description": "Find four creatures hidden on a ten-by-ten grid.",
+    "hint": "Enter a pair of coordinates such as 4,5 and press Return. Use the distances to narrow your next guess.",
+    "trial": "The game reported distances to the creatures and advanced to turn two.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+        "page": 24,
+        "area": [
+          [
+            0.849556,
+            0.272945,
+            0.078958,
+            0.458901
+          ]
+        ],
+        "caption": "One printed strip contains Mugwump."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "49",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24"
+      }
+    ],
+    "dated": {
+      "year": 1978,
+      "label": "Source book"
+    },
+    "dateNote": "A one-creature predecessor appeared in April 1973. This four-creature version credits BASIC Computer Games, edited by David H. Ahl. The exact date of the Apple II adaptation is unknown.",
+    "stripHeader": "0000009d056c4d554757554d01000000"
+  },
+  {
+    "id": "music-composer",
+    "title": "Music Composer",
+    "platform": "Apple II",
+    "category": "Sound",
+    "source": "Apple Sampler Library p. 32",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=32",
+    "sources": [
+      "Apple Sampler Library p. 32"
+    ],
+    "programHashes": [
+      "7d740a108ba34ae87820f4d5255d387e1fd425fe8ff20508cd380ac991586d6d"
+    ],
+    "edition": "e11c9df2a08f75baf59d831663780bb25912ac969c30cd9b71625dff43c5bb05",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Play three octaves of music on three rows of the Apple II keyboard.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "65",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=32"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+    "stripHeader": "00000060067c4d555349432e01000000",
+    "player": "music",
+    "hint": "Use the on-screen keys or play the three rows of letters on your keyboard.",
+    "trial": "We compared all 24 keys with the same program on an emulated Apple II. All 11,056 speaker changes matched, including the timing within each note."
+  },
+  {
+    "id": "one-liners",
+    "title": "One Liners",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Apple Sampler Library p. 4",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4",
+    "sources": [
+      "Apple Sampler Library p. 4"
+    ],
+    "programHashes": [
+      "9fd3f5361758596010530774ee07d99a22be2a3561b0bc7fab902b04d04c2229"
+    ],
+    "edition": "f913501ae46124b901569f73f93ad0360721a25b18245af7032f7c1b7730d2ce",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Eight contest winners each fit a program on one line, from an alarm timer to a game.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "8",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "The sampler describes a selection from January through August 1985 issues of Nibble.",
+    "stripHeader": "000000cb071c4f4e452e4c4901000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Tap 1–8. Try 4 for a picture or 2 for sound. Use left and right in Space Pilot. Some entries take a while to draw.",
+    "trial": "Exercised the original selection menu, graphics, countdown, steering and speaker."
+  },
+  {
+    "id": "organ-apple",
+    "title": "Organ Apple",
+    "platform": "Apple II",
+    "category": "Sound",
+    "source": "Magazine Strips p. 43",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43",
+    "sources": [
+      "Magazine Strips p. 43"
+    ],
+    "programHashes": [
+      "7a4edab2800fed4a6b3b744e260b067471b1c1629272b19f0d09119f6a240659"
+    ],
+    "edition": "e3ffc6b42c5a0a860b1892950e95013fa627c6bc38c4c7471054df7eb5bc7147",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Turn the Apple II into an organ with two rows of keys and a space bar for rests.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 43",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43"
+      }
+    ],
+    "author": "Joseph Youngblood",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000009606934f5247414e2e81000000",
+    "player": "music",
+    "engine": "apple2",
+    "hint": "Press a key to start. Try Z, X and C or Q, W and E. Space silences the organ. Esc then Y quits.",
+    "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt."
+  },
+  {
+    "id": "orrery",
+    "title": "Orrery",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 32",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32",
+    "sources": [
+      "Magazine Strips p. 32"
+    ],
+    "programHashes": [
+      "e529f4ae49dc5db8d08c4a7f90dbb28aeb6938dae368765520acce36d753a367"
+    ],
+    "edition": "bf343a700b8436192c2cb6851a64fe882fad8119f4c55ecbbcefd19a08cf18b9",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Choose a date and a range of planets to see how their positions change over time.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "August–September 1986",
+        "page": "Clipping 32",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32"
+      }
+    ],
+    "author": "Donald Tattersfield",
+    "dated": {
+      "year": 1986,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000eb09ef434153544c4581000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Enter two planets from 1–9, pressing Return after each. Try a date like 1986,5,12, then 365 days in steps of 7. A key stops the motion.",
+    "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture."
+  },
+  {
+    "id": "paint-brush",
+    "title": "Paint Brush",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "The Basic Apple IIc p. 8",
+    "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+    "sources": [
+      "The Basic Apple IIc p. 8"
+    ],
+    "programHashes": [
+      "c9d18fce2fa57e9af32cd552cca05b891b8fd9ae08bbe540b8a98cf45090125f"
+    ],
+    "edition": "ae27df7c7284009d91b8feaee53dceed5e09829a9f7844a44932185941e78c63",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "author": "Gary Cornell and William Abikoff",
+    "credit": "The BASIC Apple IIc · John Wiley & Sons",
+    "creditNote": "Program credits and PDF pp. 4, 8. The program points to p. 183 in the accompanying book.",
+    "description": "Move a brush around a 40 × 40 grid and paint with 16 colors.",
+    "pageRefs": [
+      {
+        "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+        "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=8",
+        "page": 8,
+        "area": [
+          [
+            0.03671,
+            0.395857,
+            0.072634,
+            0.380286
+          ]
+        ],
+        "caption": "One printed strip contains Paint Brush."
+      }
+    ],
+    "barcodeCount": 1,
+    "trial": "The sample drawing matched all 1,600 expected pixels.",
+    "printings": [
+      {
+        "publication": "The BASIC Apple IIc",
+        "printed": "1985",
+        "page": "PDF 8",
+        "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+    "stripHeader": "0000008a06835041494e544201000000",
+    "hint": "Type S and press Return to start. P asks for a color. Pick a swatch or enter 0–15 and press Return. 1 is crimson.",
+    "player": "graphics"
+  },
+  {
+    "id": "perpetual-calendar",
+    "title": "Perpetual Calendar",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 15",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15",
+    "sources": [
+      "Apple Sampler Library p. 15"
+    ],
+    "programHashes": [
+      "47c58b38baa3e4409532adf128cfff6b76fe7cac3337ea64eb4cb504ca9af514"
+    ],
+    "edition": "671d08e0886393ca35aa9cbd81c078f6fd25094e57040ec21dc9d4ed29d1eb6b",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Joey Latimer",
+    "credit": "Family Computing · January 1985",
+    "creditNote": "Apple Sampler Library, printed p. 31.",
+    "description": "See the weekday and calendar for a date.",
+    "hint": "Type month, day and year separated by commas, then press Return. Use a year from 1801 through 2399.",
+    "trial": "The calendar correctly placed December 25, 1985 on a Wednesday.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15",
+        "page": 15,
+        "area": [
+          [
+            0.866343,
+            0.274516,
+            0.076954,
+            0.569155
+          ]
+        ],
+        "caption": "One printed strip contains Perpetual Calendar."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "31",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to Family Computing, January 1985.",
+    "stripHeader": "0000001d07fd50455250455401000000"
+  },
+  {
+    "id": "polar-coords",
+    "title": "Polar Coords",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 7",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7",
+    "sources": [
+      "Apple Sampler Library p. 7"
+    ],
+    "programHashes": [
+      "5c34075c2599e11a87a506c2f9335807ee284f5a46976dfc299e7e093b4db537"
+    ],
+    "edition": "b45135060420b1d8a2ae60b7bedcde20cd61b623e3f86a77f81d7222b6700ac4",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Turn trigonometry into drawings of hearts, roses and four-leaf clovers.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "15",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7"
+      }
+    ],
+    "author": "Gary Cornell and William Abikoff",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+    "stripHeader": "0000001c064e504f4c41522e01000000",
+    "hint": "Press a key, then choose Y or N for complexity. Set the drawing speed from 0 (fast) to 9 (slow).",
+    "player": "graphics",
+    "trial": "We chose a pattern and followed the drawing to the next key prompt."
+  },
+  {
+    "id": "polar-hex-sign",
+    "title": "Polar Hex Sign",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 13",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13",
+    "sources": [
+      "Apple Sampler Library p. 13"
+    ],
+    "programHashes": [
+      "6fedcc9a54aff42475fd0663db0d4238baeefec8b3a24cbfe1fe3cf9023d6a41"
+    ],
+    "edition": "af417fb3a1eaca42f5ec77844887d179fc1a4948868af5283e8f26470700f10a",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Circles and looping figure eights form a pattern inspired by Pennsylvania Dutch hex signs.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "27",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13"
+      }
+    ],
+    "author": "Roy E. Myers",
+    "dated": {
+      "year": 1982,
+      "label": "Source book"
+    },
+    "dateNote": "Microcomputer Graphics for the Apple Computer is the source credited in the sampler.",
+    "stripHeader": "000000a80222504f4c41522e01000000",
+    "hint": "Press any key to begin drawing.",
+    "player": "graphics",
+    "trial": "The finished picture matched the Apple II display data after we corrected the precision of a loop counter."
+  },
+  {
+    "id": "poster-printer",
+    "title": "Poster Printer",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 6",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6",
+    "sources": [
+      "Magazine Strips p. 25",
+      "Magazine Strips p. 6"
+    ],
+    "programHashes": [
+      "3e142da3f39402e604bcae01a5e3953a20fc61f822c7b86de3b0954829bd29eb"
+    ],
+    "edition": "6c793e538b1b6f21b97175032ca09a9f50ce6de086e9c0de64e1b3c59b55ec62",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Turn a short message into a poster by stretching the letters taller or wider.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "May 1986",
+        "page": "Clipping 6",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6"
+      },
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 25",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=25"
+      }
+    ],
+    "author": "Jeffery Mills and John Fedak",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program carries a 1984 inCider copyright. The 1986 ad gives a separate 1985 reprint credit.",
+    "stripHeader": "000000ae0787504f5354455281000000",
+    "hint": "Choose a printer slot, height and width. All slots lead to the paper preview. Type your message and press Return.",
+    "player": "printer",
+    "trial": "The two printed editions produced the same program. We made a normal poster and a wider inverse poster on different virtual printers."
+  },
+  {
+    "id": "pyramid",
+    "title": "Pyramid",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 12",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=12",
+    "sources": [
+      "Apple Sampler Library p. 12"
+    ],
+    "programHashes": [
+      "81c775a30377a29a8e1307eda6dee43e75c22680a053654a728f4dc6e483a74e"
+    ],
+    "edition": "fb14cd6d48feed4f457e08044e8ed94db47aaf1b3869dd2ece4271e72cf84630",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Watch a pyramid turn in three dimensions as the computer hides the edges at the back.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "25",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=12"
+      }
+    ],
+    "author": "Roy E. Myers",
+    "dated": {
+      "year": 1982,
+      "label": "Source book"
+    },
+    "dateNote": "Microcomputer Graphics for the Apple Computer is the source credited in the sampler.",
+    "stripHeader": "000000ab0967505952414d4901000000",
+    "hint": "Let the computer calculate the angles, then press Return at READY to start the rotation.",
+    "player": "graphics",
+    "trial": "We compared the picture at the first page change with all 7,680 display bytes from the Apple II."
+  },
+  {
+    "id": "r-for-red",
+    "title": "R For Red",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 34",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=34",
+    "sources": [
+      "Apple Sampler Library p. 34"
+    ],
+    "programHashes": [
+      "c30251cbbdac545a835979588976981359a00ddf17e9bb3f0a6670e9f3b2ae94"
+    ],
+    "edition": "7d66dcf91c10a26ad37b5eb2a8532cd2cd5b16d2d566f16ce6ad12fe111a2566",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Repeat a growing sequence of colored flashes, each paired with its own musical note.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "68",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=34"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+    "stripHeader": "000000f30761522e464f522e01000000",
+    "hint": "Pick a skill level from 1 to 5. Repeat the colors with B, G, Y or R. Turn on sound to hear the tones.",
+    "player": "graphics",
+    "trial": "Two difficulty settings played different lengths of tone. A wrong key led back to the skill menu."
+  },
+  {
+    "id": "red2blue",
+    "title": "Red to Blue",
+    "platform": "IBM PC",
+    "category": "Utility",
+    "source": "BYTE · July & August 1986",
+    "url": "https://archive.org/details/byte-magazine-1986-07/page/n186/mode/1up",
+    "status": "archive",
+    "permission": "public-domain",
+    "notice": "This is a Public Domain utility. Use it freely.",
+    "evidence": "https://archive.org/details/byte-magazine-1986-08/page/n326/mode/1up",
+    "description": "An Apple text file could arrive on a PC as one long line. This 562-byte utility fixed the missing line breaks.",
+    "trial": "Two editions of BYTE yielded exactly the same program. Both instruction files identify the utility as public domain.",
+    "programHashes": [
+      "ab860f14250d9c32333325bd0a11a9dbc96bc0436ff9ed01885e90f7d68ef6d0"
+    ],
+    "printings": [
+      {
+        "publication": "BYTE",
+        "printed": "July 1986",
+        "page": "183",
+        "url": "https://archive.org/details/byte-magazine-1986-07/page/n186/mode/1up"
+      },
+      {
+        "publication": "BYTE",
+        "printed": "August 1986",
+        "page": "293",
+        "url": "https://archive.org/details/byte-magazine-1986-08/page/n326/mode/1up"
+      }
+    ],
+    "dateNote": "The same utility was recovered from both BYTE issues. Its original creation date is unconfirmed."
+  },
+  {
+    "id": "robot-minefield",
+    "title": "Robot Minefield",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 28",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+    "sources": [
+      "Magazine Strips p. 28"
+    ],
+    "programHashes": [
+      "e6c1032873efaf8a58dfb46a485ff308bbb0f773512a921147e32e23fd7d396e"
+    ],
+    "edition": "7e50eb16b943c401da2ebd2e95ceea1f1a62d44ad1acfe1acc30fdb5e13bcca5",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": null,
+    "credit": "Tim Hartnell’s Giant Book of Computer Games · Ballantine Books",
+    "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+    "description": "Move through a minefield while evading robots.",
+    "hint": "Move with N, S, E or W. The robots move first. If they catch you, press a key to continue.",
+    "trial": "We checked movement, capture and another round. Sometimes the robots caught us before the first move.",
+    "pageRefs": [
+      {
+        "publication": "inCider · May 1986",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+        "page": 28,
+        "area": [
+          [
+            0.737921,
+            0.114964,
+            0.083909,
+            0.808242
+          ]
+        ],
+        "caption": "The first strip holds Robot Minefield and the start of Grand Prix."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 28",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+      }
+    ],
+    "dated": {
+      "year": 1983,
+      "label": "Source book"
+    },
+    "dateNote": "Tim Hartnell’s first Giant Book of Computer Games appeared in Britain in 1983. The insert cites 1983 and 1984.",
+    "stripHeader": "0000009c0c26524f424f542e81000000"
+  },
+  {
+    "id": "rotating-fan",
+    "title": "Rotating Fan",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 21",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=21",
+    "sources": [
+      "Apple Sampler Library p. 21"
+    ],
+    "programHashes": [
+      "e31f1bbd06589a03cbe3881d75a319e4d46675250d91deb2be4d02ea1f0ea605"
+    ],
+    "edition": "97c3f0bbd99718796179ccc676ba75973254d25d8f6ff94e639acb21dbf31837",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Lines sweep across the screen in a fan of randomly sized and colored segments.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "43",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=21"
+      }
+    ],
+    "author": "Mitchell Waite",
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+    "stripHeader": "000000890278524f5441544901000000",
+    "hint": "Watch the fan draw itself. Pause to hold a pattern.",
+    "player": "graphics",
+    "trial": "We compared the low-resolution colors with an Apple II run while the fan was drawing."
+  },
+  {
+    "id": "scramble",
+    "title": "Scramble",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 38",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=38",
+    "sources": [
+      "Magazine Strips p. 38",
+      "Magazine Strips p. 44"
+    ],
+    "programHashes": [
+      "233ce44d992fa679e912392947b27bf5608b5641b6ee3688bfbdb36527a6c436"
+    ],
+    "edition": "0f84d8470cd8a642de5f0dce9eea910a5cc47131f6481ba0965517fea7bc318e",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Slide fifteen numbered tiles back into order and see how many moves it takes.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 38",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=38"
+      },
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 44",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=44"
+      }
+    ],
+    "author": "Donald W. Miller Jr.",
+    "dated": {
+      "year": 1982,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000ca0667534352414d4281000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Tap Y or N, then 1–3. Type a tile number beside the gap and press Return. Or move the gap with BU, BD, BL or BR and Return.",
+    "trial": "Loaded the tile shapes and moved the blank. A valid move raised the counter and a blocked move left it unchanged."
+  },
+  {
+    "id": "scroll-demo",
+    "title": "Scroll Demo",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 39",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39",
+    "sources": [
+      "Magazine Strips p. 39"
+    ],
+    "programHashes": [
+      "1895d2e330032e1c12417bdd47909a109ba60ca33532165952ff7d844dfbd4d7"
+    ],
+    "edition": "08d0af1116a9160d40d5ec70971fb17768ea9f5737cc96697fc7989014285149",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "See how the Apple II can slide a whole screen of text down, left or right.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 39",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39"
+      }
+    ],
+    "author": "Bill Fortenberry",
+    "dated": {
+      "year": 1982,
+      "label": "Program copyright"
+    },
+    "dateNote": "The instruction file credits Apple Scroller in Nibble, volume 3, number 7.",
+    "stripHeader": "000000850a345343524f4c4c81000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "Watch the text slide. At the first flashing prompt, press any key for the moving exit and the original program listing.",
+    "trial": "Watched text move in multiple directions and continued to the original listing."
+  },
+  {
+    "id": "sheep-station",
+    "title": "Sheep Station",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 9",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9",
+    "sources": [
+      "Apple Sampler Library p. 9"
+    ],
+    "programHashes": [
+      "93ad7c03cb9b57f8f9d45bb4be2f0bff384baa1281133dbb85fccc6c8d0c3861"
+    ],
+    "edition": "c21b70a2bf52919707ae2bda29db7ea9f0a2e9686d6bebc93b9947c9ca55d729",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Philip Coates",
+    "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+    "creditNote": "Apple Sampler Library, printed p. 19 and the program’s opening credit.",
+    "description": "Manage a farm’s land, sheep, grain and cash.",
+    "hint": "Use whole numbers and Return. At the first land prompt, 666 shows help and 999 quits.",
+    "trial": "Declining to buy land brought up the option to sell.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9",
+        "page": 9,
+        "area": [
+          [
+            0.864529,
+            0.27199,
+            0.081363,
+            0.655509
+          ]
+        ],
+        "caption": "One printed strip contains Sheep Station."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "19",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=9"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Tim Hartnell’s Second Giant Book of Computer Games is the source credited in the sampler.",
+    "stripHeader": "00000033102753484545502e01000000"
+  },
+  {
+    "id": "slinky",
+    "title": "Slinky",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 23",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=23",
+    "sources": [
+      "Apple Sampler Library p. 23"
+    ],
+    "programHashes": [
+      "f0bb5effe5354af37fcc665084a1c90f3d7db0d65d3394396e4b103ae346791c"
+    ],
+    "edition": "44660102c40b0301a3b7187cb70e18538816112f4683f9a1d3058d7e22af637e",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Lines join random dots, then pull them toward one point in a spring-like animation.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "46",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=23"
+      }
+    ],
+    "author": "Mitchell Waite",
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+    "stripHeader": "000000ba02b4534c494e4b5901000000",
+    "hint": "Watch the lines pull together. Pause on any frame.",
+    "player": "graphics",
+    "trial": "The program repeatedly drew and moved its lines. The starting points can vary."
+  },
+  {
+    "id": "snowflake",
+    "title": "Snowflake",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 22",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22",
+    "sources": [
+      "Apple Sampler Library p. 22"
+    ],
+    "programHashes": [
+      "d8e84b59919eadb615c57e49007f670640bad500c6087440faea68b313b81011"
+    ],
+    "edition": "ce13884b83eee4a11134439d28cab2f6e7fc2872a40d7668ba5c408ce8f7439f",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "A single square spun at different sizes creates four colorful snowflake designs.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "45",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22"
+      }
+    ],
+    "author": "Mitchell Waite",
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+    "stripHeader": "0000002303fd534e4f57464c01000000",
+    "hint": "Let the shapes build up. Press a key to clear the finished picture.",
+    "player": "graphics",
+    "trial": "The shape drawing reached its key prompt. We compared it with an Apple II rendering."
+  },
+  {
+    "id": "softball-stats",
+    "title": "Softball Stats",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 23",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=23",
+    "sources": [
+      "Magazine Strips p. 23"
+    ],
+    "programHashes": [
+      "a16469794d8a063b670df045eecafd6a917527c63f4eedb1f5f810ed7dec9d51"
+    ],
+    "edition": "ed24e405c704f661b4d21f404ffb04fe290051d2e4f7f607cf128856d9048810",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Enter a team’s results after each game and print batting and fielding averages.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 23",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=23"
+      }
+    ],
+    "author": "Bob Ryan",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "00000049077f534f4654424181000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Tap 4 to create a team. Type a team name and player names with Return. Confirm with Y. A blank name ends the roster. Use printer slot 1.",
+    "trial": "Created a team, restarted, added a game and printed batting and fielding statistics."
+  },
+  {
+    "id": "sound-of-pascal",
+    "title": "The Sound of Pascal",
+    "platform": "Macintosh",
+    "category": "Sound",
+    "source": "MacUser · October & December 1986",
+    "url": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171",
+    "author": "Steven Martin",
+    "status": "music",
+    "permission": "catalog",
+    "description": "Four printed strips hold two pieces of music for the Macintosh. In Bach’s Crab Canon, the program plays the notes backward halfway through.",
+    "trial": "We checked 184 musical values against the printed tables. A reader calibrated with our two-issue recovery reproduces the same file from October’s full-size image. We have no independent disk copy.",
+    "programHashes": [
+      "8c6fb67180b25e994871deaff74d9ac7cefa7b55b6ed261e3ee531f2b4bc5b40"
+    ],
+    "pageRefs": [
+      {
+        "publication": "MacUser · October 1986",
+        "link": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171",
+        "page": 171,
+        "area": [
+          [
+            0.549697,
+            0.10549,
+            0.084702,
+            0.809994
+          ],
+          [
+            0.648228,
+            0.10549,
+            0.084702,
+            0.809377
+          ],
+          [
+            0.746759,
+            0.104874,
+            0.085566,
+            0.80876
+          ],
+          [
+            0.846154,
+            0.104257,
+            0.084702,
+            0.772363
+          ]
+        ],
+        "caption": "The four rightmost strips hold the music program. The short strip at left is a different program."
+      },
+      {
+        "publication": "MacUser · December 1986",
+        "link": "https://vintageapple.org/macuser/pdf/MacUser_8612_December_1986.pdf#page=206",
+        "page": 206,
+        "area": [
+          [
+            0.369547,
+            0.102203,
+            0.082121,
+            0.808446
+          ],
+          [
+            0.272027,
+            0.102815,
+            0.082977,
+            0.807834
+          ],
+          [
+            0.174508,
+            0.104039,
+            0.082977,
+            0.807222
+          ],
+          [
+            0.077844,
+            0.140759,
+            0.082977,
+            0.771114
+          ]
+        ],
+        "caption": "MacUser reprinted the damaged page with the strips upside down. The left four belong to the music program."
+      }
+    ],
+    "printings": [
+      {
+        "publication": "MacUser",
+        "printed": "October 1986",
+        "page": "163",
+        "url": "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171"
+      },
+      {
+        "publication": "MacUser",
+        "printed": "December 1986",
+        "page": "198",
+        "url": "https://vintageapple.org/macuser/pdf/MacUser_8612_December_1986.pdf#page=206"
+      }
+    ],
+    "dated": {
+      "year": 1986,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program displays a 1986 copyright and credits Steven Martin. The score is older.",
+    "stripHeader": "000000910bf7534f554e442e81000000"
+  },
+  {
+    "id": "speed-drills",
+    "title": "Speed Drills",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Apple Sampler Library p. 35",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=35",
+    "sources": [
+      "Apple Sampler Library p. 35"
+    ],
+    "programHashes": [
+      "13090070ddc516e3d5063ef22e101c77f2c1c70a8bce22cdbce93efcc7c41689"
+    ],
+    "edition": "4a6e1f8fa2233b4d3451a2a3c1f0d03c3c7039ce89af0395758530fa5d379759",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Set a time limit for each math problem and decide how close an estimate must be.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "71",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=35"
+      }
+    ],
+    "author": "George Stewart",
+    "dated": {
+      "year": 1984,
+      "label": "Source book"
+    },
+    "dateNote": "The Apple Program Factory by George Stewart is the source credited in the sampler.",
+    "stripHeader": "000000560d2753504545442e01000000",
+    "player": "text",
+    "hint": "Enter a starting number and press Return. Type 0 to begin or 4 to change the time limit.",
+    "trial": "With an approximate three-second limit a blank response to a nonzero sum was marked incorrect. The original accepted an estimate within 15% and an exact answer."
+  },
+  {
+    "id": "spinner-demo1",
+    "title": "Spinner Demo1",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 50",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50",
+    "sources": [
+      "Magazine Strips p. 50"
+    ],
+    "programHashes": [
+      "031371f62ac777a1ef08050e311097b228478e2dfe8c7cf716c957b02e3e77fd"
+    ],
+    "edition": "5529bc4ee435d0f76965f8fecd34c008683759531c3a6700b10f90c28566a5ad",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Send a message spinning around the edges of the screen like a theater marquee.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "March 1986",
+        "page": "Clipping 50",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50"
+      }
+    ],
+    "author": "Steven Kearns",
+    "dated": {
+      "year": 1985,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program carries a 1985 copyright. The page cites an earlier Screen Spinner article from November 1984.",
+    "stripHeader": "0000005d0b635350494e4e4501000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "Press Space to advance each border animation. The floating title takes a few moments.",
+    "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title."
+  },
+  {
+    "id": "stack-attack",
+    "title": "Stack Attack",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "inCider · June 1986",
+    "url": "https://archive.org/details/inCider_1986-06/page/n71/mode/1up",
+    "sources": [
+      "inCider June 1986 (archive leaf 71)"
+    ],
+    "programHashes": [
+      "892cefdc6faaa5816f0318872aebd894bf27c18e6ec1b87aebc1d02a510b3a42",
+      "dd351a40b91fec7b98f278fe030d5ed07f91275dea4a33d7d7e0f2b6fcfe5f6c"
+    ],
+    "edition": "1c364412d3b2e1937947e6410f8b61e3c362ebc01d3415f2be06dd9e08e05f5d",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Beat the computer to four in a row on a stack of four game boards.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "June 1986",
+        "page": "Archive leaf 71",
+        "url": "https://archive.org/details/inCider_1986-06/page/n71/mode/1up"
+      }
+    ],
+    "author": "Subu Magge",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program carries a 1984 inCider copyright. The June 1986 insert reprints it.",
+    "stripHeader": "00000086080a535441434b2e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Y to play first, N for the computer. Tap three digits from 1–4 for level, column and row. The computer takes time to reply.",
+    "trial": "Played on two levels, received replies and tested an occupied square. The first reply took around 18 seconds at normal speed."
+  },
+  {
+    "id": "starwatch",
+    "title": "Starwatch",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 6",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6",
+    "sources": [
+      "Magazine Strips p. 27",
+      "Magazine Strips p. 6"
+    ],
+    "programHashes": [
+      "105339d7910ab69c42c4b7f4426f259d0f5ae8e658da0bb61b5beb1a5f97faa6"
+    ],
+    "edition": "2240e7a372b0e15a26bbd52c186e7f9137cb6d1f2e34223e60d970b9f9446b95",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Follow Halley’s Comet through the constellations and test how many you can recognize.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "May 1986",
+        "page": "Clipping 6",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6"
+      },
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 27",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=27"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "UpTime copyright"
+    },
+    "dateNote": "The inCider insert credits the UpTime programs to Viking Technologies, 1985.",
+    "stripHeader": "0000000a0c3a53544152574181000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "B draws constellations. Press Return to step through them or Esc for the menu. Use C for the quiz or D to follow Halley’s Comet.",
+    "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path."
+  },
+  {
+    "id": "sunrise",
+    "title": "Sunrise",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 28",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28",
+    "sources": [
+      "Apple Sampler Library p. 28"
+    ],
+    "programHashes": [
+      "470361bbec80f906169800c2e15703fa9108abadcace956df5fb7e04cf78f0cf"
+    ],
+    "edition": "7732740bf601bfc2083ccb219c83fea13af804c75720fc63f0d25c6b03ff06de",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Choose a location and starting date to make a table of sunrise and sunset times.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "56",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28"
+      }
+    ],
+    "author": "Wayne Overbeck and James A. Steffen",
+    "dated": {
+      "year": 1984,
+      "label": "Source book"
+    },
+    "dateNote": "Computer Programs for Amateur Radio is the source credited in the sampler.",
+    "stripHeader": "00000030104f53554e52495301000000",
+    "hint": "Press Y for a paper copy or N for the screen. Give coordinates as degrees,minutes. Use minus signs for south and east.",
+    "player": "printer",
+    "trial": "We compared the five-day table on screen with the printer output. The program labels its own times. Treat the results as a historical demonstration."
+  },
+  {
+    "id": "surface-plane",
+    "title": "Surface Plane",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 13",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13",
+    "sources": [
+      "Apple Sampler Library p. 13"
+    ],
+    "programHashes": [
+      "3b2b8a3cef067ecdc94e360235bdfc701d14627b1474780cad4643e7a1d4d2bc"
+    ],
+    "edition": "c2404972b78e4c6d2a4ab540414247c186cc5d1e8b9c4ba9dfce61d21bda3d27",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "A flat vertical sheet slices through a curved surface in a three-dimensional drawing.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "26",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13"
+      }
+    ],
+    "author": "Roy E. Myers",
+    "dated": {
+      "year": 1982,
+      "label": "Source book"
+    },
+    "dateNote": "Microcomputer Graphics for the Apple Computer is the source credited in the sampler.",
+    "stripHeader": "0000001f081953555246414301000000",
+    "hint": "Press any key to begin. The picture builds slowly. Choose a faster speed to finish sooner.",
+    "player": "graphics",
+    "trial": "We let the program finish and compared its picture with an Apple II run."
+  },
+  {
+    "id": "switch",
+    "title": "Switch",
+    "platform": "Macintosh",
+    "category": "Utility",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n19/mode/1up",
+    "author": "Scott Gillespie",
+    "status": "archive",
+    "permission": "public-domain",
+    "notice": "The DA and source are public domain.",
+    "evidence": "https://usenet.trashworldnews.com/?thread=239485",
+    "sourceCode": "https://usenet.trashworldnews.com/?thread=239484",
+    "description": "On an early Macintosh, quitting a program usually brought back the Finder desktop. Switch let you pick another application to open instead.",
+    "trial": "The original accessory recognized applications on a simulated disk, changed the Finder name, and refused a 16-character name. Its 1,798-byte resource fork matches the author’s release. The source comes from a separate post.",
+    "programHashes": [
+      "b3111226c26937c48b8a695e9ad450289f644d99f97e59e44f9a1bb11edb8690"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 19",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n19/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Author release"
+    },
+    "dateNote": "Scott Gillespie posted the program and source on November 2, 1985.",
+    "engine": "mac68k",
+    "hint": "Choose a name in the Switch menu. The tiny window on the right shows what the Mac would open next."
+  },
+  {
+    "id": "telephone-suite",
+    "title": "Telephone suite",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 13",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=13",
+    "sources": [
+      "Magazine Strips p. 13"
+    ],
+    "programHashes": [
+      "12f521e03795398d0564e3846cdcc2ffc3a7ffc40c4f18f9e3b0f474942566d8",
+      "57a03ff190d0f056e68b89f8d67c0d2c5b5ac37f9c8ca273e25d6c20c763c725",
+      "620ff7ed04ec84b8c943bca9c92258ce02cf32c74f6fd82e378e8d141c601751",
+      "738d2b35850493376866731eb01055daaebcc750a8da90039b592965871d97b5",
+      "87b5129fdf9344342aaa9d51a00a1666bac0db351214fd3b6b2b1915241b7321",
+      "9a4a028d89e201cc5adfffe860034c52217031248e037d452f2738d1087b9763"
+    ],
+    "edition": "070b4d1871a3e131fd85deb5a944dcf014b4548ff41307e7f45fec15d81bc174",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Keep an address book, print a list and see how a modem would dial. Only fictional contacts are needed. Nothing calls out.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "February 1987",
+        "page": "121",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=13"
+      }
+    ],
+    "author": "Abdulreza Maleki",
+    "dateNote": "The six related files accompany The Automatic Dialer on printed page 62.",
+    "stripHeader": "0000004d092d46454154555281000000",
+    "player": "printer",
+    "hint": "Press Esc to accept the settings, then 2 to open the directory. Choose A–Z and tap 1 to add a fictional contact.",
+    "trial": "The six programs set up a directory, saved changes, searched, printed and removed contacts. The virtual modem only displays commands. The optional clock is unavailable."
+  },
+  {
+    "id": "telephones",
+    "title": "Telephones",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 36",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36",
+    "sources": [
+      "Apple Sampler Library p. 36"
+    ],
+    "programHashes": [
+      "f38bb6a141500c108ce5eba2f13b5d4ce9c4d3116a04e42cfa6fb0389eb77aed"
+    ],
+    "edition": "844efb10cb2e46e686af5be8a86504482b7d2d779cbe6eebbce337ff1f30d197",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Find words hidden in a seven-digit phone number or turn a word into a number.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "72",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36"
+      }
+    ],
+    "author": "George Stewart",
+    "dated": {
+      "year": 1984,
+      "label": "Source book"
+    },
+    "dateNote": "The Apple Program Factory by George Stewart is the source credited in the sampler.",
+    "stripHeader": "000000f407db54454c45504801000000",
+    "hint": "Enter 1 for names or 2 for numbers. Try a short number like 23. At the printer prompt, Return selects the screen.",
+    "player": "printer",
+    "trial": "A name produced a number. Going the other way, two digits gave nine letter pairs on paper. Only the screen and the paper preview are connected."
+  },
+  {
+    "id": "temperature",
+    "title": "Temperature",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 31",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+    "sources": [
+      "Apple Sampler Library p. 31"
+    ],
+    "programHashes": [
+      "4176429506ae772870e3de586667741fb488215dcf5a3869e9382f0d6ff332b7"
+    ],
+    "edition": "2000bee85d600912e8b209c790d84f0037cbf8d623f4e7e01afe81d1be7948d0",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Stephen J. Rogowski",
+    "credit": "Computers for Sea & Sky · Creative Computing Press",
+    "creditNote": "Apple Sampler Library, printed p. 62 and the program’s opening credit.",
+    "description": "Convert temperatures between four scales.",
+    "hint": "Press a number to choose a scale. Then enter a temperature without the degree sign and press Return.",
+    "trial": "The program converted 100 degrees Celsius to 212 degrees Fahrenheit.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+        "page": 31,
+        "area": [
+          [
+            0.057977,
+            0.264794,
+            0.077369,
+            0.321117
+          ]
+        ],
+        "caption": "One printed strip contains Temperature."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "62",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31"
+      }
+    ],
+    "dated": {
+      "year": 1982,
+      "label": "Source book"
+    },
+    "dateNote": "Computers for Sea & Sky by Stephen J. Rogowski is the source credited in the sampler.",
+    "stripHeader": "0000001c05ef54454d50455201000000"
+  },
+  {
+    "id": "the-monster-in-the-marsh",
+    "title": "The Monster in the Marsh",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 17",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=17",
+    "sources": [
+      "Apple Sampler Library p. 17"
+    ],
+    "programHashes": [
+      "c636653a8e1136fc98021ef7be2ec194729a9c8f820153305d1997014e26fb99"
+    ],
+    "edition": "c17dab6d388c543c8ec5c76a75e32dd70778183be05c0eda63cbf32f122595c4",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Joey Latimer",
+    "credit": "K-Power Collection · Scholastic · 1984",
+    "creditNote": "Apple Sampler Library, printed p. 34.",
+    "description": "Get out of the marsh before the monster catches you.",
+    "hint": "Press 1 to step, 2 to wait or 3 to toss a rock when offered. Direction keys also take effect immediately.",
+    "trial": "The opening led to the original three action choices.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=17",
+        "page": 17,
+        "area": [
+          [
+            0.073407,
+            0.271171,
+            0.077452,
+            0.565315
+          ]
+        ],
+        "caption": "One printed strip contains The Monster in the Marsh."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "34",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=17"
+      }
+    ],
+    "dated": {
+      "year": 1984,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the 1984 K-Power Collection.",
+    "stripHeader": "00000005071a4d415253482e01000000"
+  },
+  {
+    "id": "tiny-typer",
+    "title": "Tiny Typer",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 46",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=46",
+    "sources": [
+      "Magazine Strips p. 46"
+    ],
+    "programHashes": [
+      "157f918ace7e4c9bc48a5c032df5bd9f18340bb81301d570d994f2ff45fe43c6"
+    ],
+    "edition": "da68d7f2bf3fec17ae6d90ebff6378e10f2a4c9c64c43029183189f2f8dcdd74",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Write, edit and print a document with a compact text editor built around single-letter commands.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 46",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=46"
+      }
+    ],
+    "author": "Glenn Teman",
+    "dated": {
+      "year": 1983,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "0000005408a054494e592e5481000000",
+    "player": "printer",
+    "engine": "apple2",
+    "hint": "Type a line of text and press Return. A single letter is a command. F saves, L opens, T prints and ? lists commands. Each needs Return.",
+    "trial": "Wrote a letter, filed it on a virtual floppy and loaded and printed it after restarting."
+  },
+  {
+    "id": "tornado",
+    "title": "Tornado",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 28",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28",
+    "sources": [
+      "Apple Sampler Library p. 28"
+    ],
+    "programHashes": [
+      "c4c1268a3d12baed975eade0c45cf73fc5489f4aae058ed42da4aaa2b078b2aa"
+    ],
+    "edition": "f316be1e8b74a099b5245d67a02d9e8b7dcf7ed0e5ecc76fbc6d73cea1871028",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Catch three chickens in a basket and get them to the barn before the tornado arrives.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "57",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28"
+      }
+    ],
+    "author": "Brenda Artis, Ann Claire Johnson, Brack Dunn and Andy Dornbush",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "Apple Building Blocks by Fred D’Ignazio is the source credited in the sampler.",
+    "stripHeader": "000000d90c3e544f524e414401000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Use the arrows to steer the basket, or I for up, J left, K right and M down. Save the chickens and return to the barn. Esc ends play.",
+    "trial": "Moved the basket through the high-resolution shapes and tested the end of a round."
+  },
+  {
+    "id": "tower-puzzle",
+    "title": "Tower Puzzle",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Magazine Strips p. 7",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+    "sources": [
+      "Magazine Strips p. 25",
+      "Magazine Strips p. 7"
+    ],
+    "programHashes": [
+      "3a089cbb8b246edbe74532bab78cd3174cd5c79c65090e6dc32445bd2a13fec5"
+    ],
+    "edition": "2b6bc531f1abe3fa8deb17ab8f511244c0450b0d179189610f61bebfa44ee3bd",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Move a tower of rings between three posts without placing a larger ring on a smaller one.",
+    "printings": [
+      {
+        "publication": "A+",
+        "printed": "April 1986",
+        "page": "69",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7"
+      },
+      {
+        "publication": "inCider",
+        "printed": "May 1986",
+        "page": "Clipping 25",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=25"
+      }
+    ],
+    "author": "Chris Koeritz",
+    "dated": {
+      "year": 1985,
+      "label": "UpTime copyright"
+    },
+    "dateNote": "The program credits Chris Koeritz. The May inCider insert identifies UpTime and Viking Technologies, 1985.",
+    "stripHeader": "000000df0982544f5745522e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Y or N for instructions. Enter 1–10 rings and press Return. Tap a starting pole and a destination, each 1–3. Q at the first pole prompt quits.",
+    "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay."
+  },
+  {
+    "id": "triangle",
+    "title": "Triangle",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 6",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=6",
+    "sources": [
+      "Apple Sampler Library p. 6"
+    ],
+    "programHashes": [
+      "a3b302ab5ffb816753446f47942124725ba806bfa0267b1d62955a680c6f5c5a"
+    ],
+    "edition": "ea30192e0bfde926a5f80001cab334ca5720dad0b9c82f983a285f38fd63abb2",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Choose a color and decide how tightly each new triangle spirals inside the last.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "13",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=6"
+      }
+    ],
+    "author": "Gary Cornell and William Abikoff",
+    "dated": {
+      "year": 1985,
+      "label": "Source book"
+    },
+    "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+    "stripHeader": "000000ac0378545249414e4701000000",
+    "hint": "Choose spacing (try 0.15), a color code (2 is violet, 6 is blue) and a size above 10. Press Return after each.",
+    "player": "graphics",
+    "trial": "We tried .15, 2 and 25. All 7,680 bytes of the finished picture matched an Apple II run."
+  },
+  {
+    "id": "tv-plot",
+    "title": "TV Plot",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Apple Sampler Library p. 25",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+    "sources": [
+      "Apple Sampler Library p. 25"
+    ],
+    "programHashes": [
+      "d05f3088d8a0299fa0c322cca6d2db878be72b36e7f9190c489b43b575db90bb"
+    ],
+    "edition": "2fdea14d52b8f284021d475c1f2cafc9884e318670f1322777b793d8176c8cb5",
+    "permission": "catalog",
+    "status": "trial",
+    "player": "text",
+    "diskMatch": false,
+    "author": "Mary Cole",
+    "credit": "More BASIC Computer Games · edited by David H. Ahl",
+    "creditNote": "Apple Sampler Library, printed p. 50. Illustration by George Beker.",
+    "description": "Generate the premise for an improbable TV show.",
+    "hint": "Press Y for a new plot or N to end.",
+    "trial": "Asking for another show generated a different story.",
+    "pageRefs": [
+      {
+        "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+        "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+        "page": 25,
+        "area": [
+          [
+            0.068067,
+            0.223237,
+            0.07655,
+            0.709687
+          ]
+        ],
+        "caption": "One printed strip contains TV Plot."
+      }
+    ],
+    "barcodeCount": 1,
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "50",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25"
+      }
+    ],
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "More BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+    "stripHeader": "000000df08ce54562e504c4f01000000"
+  },
+  {
+    "id": "typeright",
+    "title": "Typeright",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Magazine Strips p. 31",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31",
+    "sources": [
+      "Magazine Strips p. 31"
+    ],
+    "programHashes": [
+      "f5bea14f93c2f8e018ae8510fa30a6937214cd6336c190249fb820410fb940c9"
+    ],
+    "edition": "314f2c98b6962b1eee19d1019ec6b4fc2eabd0fbb8ed67a102c03a0c9aa9d640",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Hit the matching key before each falling letter reaches the bottom of the screen.",
+    "printings": [
+      {
+        "publication": "II Computing",
+        "printed": "October–November 1986",
+        "page": "Clipping 31",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31"
+      }
+    ],
+    "author": "Bill Marquardt",
+    "dated": {
+      "year": 1986,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "stripHeader": "000000aa0a27424c4f434b2e81000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Pick speed 1–4, then level 1–4. Press Space. Type each letter before it reaches the bottom.",
+    "trial": "One correct key triggered the little ghost. The final tally showed nine misses out of ten."
+  },
+  {
+    "id": "typing-trainer",
+    "title": "Typing Trainer",
+    "platform": "Apple II",
+    "category": "Learning",
+    "source": "Apple Sampler Library p. 19",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+    "sources": [
+      "Apple Sampler Library p. 19"
+    ],
+    "programHashes": [
+      "ba63d6c76162bd2d606d10bd0f5b63d5643d115e982adc157a026aa23fa6a814"
+    ],
+    "edition": "e199966106f3fb11b52d2e62a5d656a3cabde703f573e6c53be561704168e1b8",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Type each letter to clear it from the screen before the line of letters grows.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "39",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19"
+      }
+    ],
+    "author": "Daniel E. Cohn",
+    "dated": {
+      "year": 1984,
+      "label": "Earlier publication"
+    },
+    "dateNote": "Credited to the October 1984 issue of Enter.",
+    "stripHeader": "000000d902eb545950494e4701000000",
+    "player": "text",
+    "hint": "Press 1, 2 or 3 for the difficulty, then type the letter on the left.",
+    "trial": "We timed all three levels against an Apple II emulator. A missed letter stayed in place. The line shortened after the correct key. Timing varies by device."
+  },
+  {
+    "id": "vortex",
+    "title": "Vortex",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Apple Sampler Library p. 22",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22",
+    "sources": [
+      "Apple Sampler Library p. 22"
+    ],
+    "programHashes": [
+      "7d4a108e50d1f13f6fcd1cc7b60a35847989cd1ccd4c12bd3b15fa79c4912fff"
+    ],
+    "edition": "3505075979716016dbd2596bbfc9d368d758ff80d00622cbd52b598d8294d95c",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "One shape turns, grows and shrinks to create the illusion of a swirling whirlpool.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "44",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22"
+      }
+    ],
+    "author": "Mitchell Waite",
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+    "stripHeader": "0000002e0388564f5254455801000000",
+    "hint": "Let the pattern build up. Press a key to clear the finished picture.",
+    "player": "graphics",
+    "trial": "The shape drawing reached its key prompt. We compared it with an Apple II rendering."
+  },
+  {
+    "id": "word-search",
+    "title": "Word Search",
+    "platform": "Apple II",
+    "category": "Game",
+    "source": "Apple Sampler Library p. 25",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+    "sources": [
+      "Apple Sampler Library p. 25"
+    ],
+    "programHashes": [
+      "94b64b748b361a1ef2fc593d9148dfb8c098f45bdcd1f4c6aa29b12aa1152fb7"
+    ],
+    "edition": "7531016010464f5ad993e7500d282f328370f59c613e0c7976f27c9b16f1beff",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Choose a grid size and supply a list of words to hide in a word-search puzzle.",
+    "printings": [
+      {
+        "publication": "Apple Sampler Library",
+        "printed": "1985",
+        "page": "51",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25"
+      }
+    ],
+    "author": "Leor Zolman",
+    "dated": {
+      "year": 1979,
+      "label": "Source book"
+    },
+    "dateNote": "More BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+    "stripHeader": "0000002d0fbb574f52442e5301000000",
+    "hint": "Try an 80-column printer, then enter width and length separately. A period ends the word list. Press a key per printout.",
+    "player": "printer",
+    "trial": "The program printed a puzzle, a word list and a separate answer key. We also tried a puzzle without an answer key."
+  }
+]

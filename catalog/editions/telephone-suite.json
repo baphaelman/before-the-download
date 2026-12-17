@@ -1,0 +1,38 @@
+{
+  "id": "telephone-suite",
+  "title": "Telephone suite",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 13",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=13",
+  "sources": [
+    "Magazine Strips p. 13"
+  ],
+  "programHashes": [
+    "12f521e03795398d0564e3846cdcc2ffc3a7ffc40c4f18f9e3b0f474942566d8",
+    "57a03ff190d0f056e68b89f8d67c0d2c5b5ac37f9c8ca273e25d6c20c763c725",
+    "620ff7ed04ec84b8c943bca9c92258ce02cf32c74f6fd82e378e8d141c601751",
+    "738d2b35850493376866731eb01055daaebcc750a8da90039b592965871d97b5",
+    "87b5129fdf9344342aaa9d51a00a1666bac0db351214fd3b6b2b1915241b7321",
+    "9a4a028d89e201cc5adfffe860034c52217031248e037d452f2738d1087b9763"
+  ],
+  "edition": "070b4d1871a3e131fd85deb5a944dcf014b4548ff41307e7f45fec15d81bc174",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Keep an address book, print a list and see how a modem would dial. Only fictional contacts are needed. Nothing calls out.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "February 1987",
+      "page": "121",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=13"
+    }
+  ],
+  "author": "Abdulreza Maleki",
+  "dateNote": "The six related files accompany The Automatic Dialer on printed page 62.",
+  "stripHeader": "0000004d092d46454154555281000000",
+  "player": "printer",
+  "hint": "Press Esc to accept the settings, then 2 to open the directory. Choose A–Z and tap 1 to add a fictional contact.",
+  "trial": "The six programs set up a directory, saved changes, searched, printed and removed contacts. The virtual modem only displays commands. The optional clock is unavailable."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bongo-bash",
+  "title": "Bongo Bash",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 26",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=26",
+  "sources": [
+    "Magazine Strips p. 26"
+  ],
+  "programHashes": [
+    "d7f94bacb332803c8833d23c2cad62aa303d89a86867c4c7e29fae3e232b5a9e"
+  ],
+  "edition": "2f8525e0f09841f7a4995515b7fc9c42d63b804cb472f2afd4a9daf435e8f1e0",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Guide Bongo the gorilla through a maze of flashing coconuts and patrolling robots.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 26",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=26"
+    }
+  ],
+  "author": "John and Ralph Romero",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000d006af424f4e474f2e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press a key at both titles. Space shows instructions, Return starts. Level 6 is easiest. Arrows move, Space drops a tree and Return retrieves it.",
+  "trial": "Moved in two directions, dropped a tree and quit through the original farewell."
+}

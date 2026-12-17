@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pyc
+.ruff_cache/
+out/
+*.bin
+*.raw
+*.dsk
+*.pdf

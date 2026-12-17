@@ -1,0 +1,75 @@
+{
+  "id": "algebra",
+  "title": "Algebra",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Apple Sampler Library p. 40",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40",
+  "sources": [
+    "Apple Sampler Library p. 40"
+  ],
+  "programHashes": [
+    "b3a3511bd1ee4dcf24491b7d29c329e4e418a87a34e0d0a120f39eefc81883aa",
+    "cd72beaab867a0753e633a3b3c98957d390e48d3462ebca62ea5317adf0b9831"
+  ],
+  "edition": "0235b51a9a1238a14c48cee48c13da522613c18f1072259fced941b4be7a2de1",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Don Ross",
+  "credit": "CBS Software · 1983",
+  "creditNote": "Name and copyright on the lesson’s own title screen. The 1985 printing is a sampler.",
+  "description": "Solve equations your own way with the original CBS lesson.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40",
+      "page": 40,
+      "area": [
+        [
+          0.175459,
+          0.190297,
+          0.080419,
+          0.736176
+        ],
+        [
+          0.07212,
+          0.190146,
+          0.080221,
+          0.736025
+        ],
+        [
+          0.7459,
+          0.188639,
+          0.082592,
+          0.735423
+        ],
+        [
+          0.849042,
+          0.188941,
+          0.081012,
+          0.543468
+        ]
+      ],
+      "caption": "Four strips carry two files, the CBS introduction and the lesson itself. The two on the left run upside down."
+    }
+  ],
+  "barcodeCount": 4,
+  "trial": "Two solution routes and all five equations worked. The lesson recorded both types of mistakes.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "80–81",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=40"
+    }
+  ],
+  "dated": {
+    "year": 1983,
+    "label": "Program copyright"
+  },
+  "dateNote": "The title screen of the lesson credits Don Ross and shows a 1983 copyright.",
+  "stripHeader": "0000004012d34c494e45415281000000",
+  "hint": "Enter any name. Choose Y for the lesson’s own example or N to try problems. Use the number keys for choices.",
+  "player": "text"
+}

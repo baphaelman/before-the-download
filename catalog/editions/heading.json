@@ -1,0 +1,38 @@
+{
+  "id": "heading",
+  "title": "Heading",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 27",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27",
+  "sources": [
+    "Apple Sampler Library p. 27"
+  ],
+  "programHashes": [
+    "2f0771cbbe253ee434aadbc249fd7e0ee63dc3059aa01e135669d2c8f2e8e80e"
+  ],
+  "edition": "02640052787f3cf721ba095bf1de3b80a24338afb2765ad6f64784272dd32c05",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Replace the standard Disk Volume heading in an Apple DOS disk catalog with your own.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "54",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=27"
+    }
+  ],
+  "author": "Jeanette Sullivan and Dave Sullivan",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Applesoft BASIC Subroutines & Secrets is the source credited in the sampler.",
+  "stripHeader": "000000b3024b48454144494e01000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Enter a heading and press Return. Try 11 characters or fewer. The printed program drops the first letter of a 12-character heading.",
+  "trial": "Replaced the heading above the directory in Apple DOS. At twelve characters the original shifts the heading by one."
+}

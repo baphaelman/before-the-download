@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+<rect width="48" height="48" rx="9" fill="#214bd6"/>
+<g fill="#fff9eb" transform="skewX(-9)"><path d="M14 9h7v30h-7zM24 9h3v30h-3zM30 9h4v30h-4zM36 9h6v30h-6z"/>
+<path fill="#214bd6" d="M12 15h9v4h-9zM18 26h13v4H18zM30 18h4v9h-4zM38 24h5v4h-5zM35 33h9v2h-9z"/></g></svg>

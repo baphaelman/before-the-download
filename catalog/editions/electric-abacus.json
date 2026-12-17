@@ -1,0 +1,37 @@
+{
+  "id": "electric-abacus",
+  "title": "Electric Abacus",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 47",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=47",
+  "sources": [
+    "Magazine Strips p. 47"
+  ],
+  "programHashes": [
+    "555588d5a022f3361c4898b3895d311a667ea6ed64711d3cdaa90874ad43a8ab"
+  ],
+  "edition": "2b8505fd6f192b4626616097a0147ce915a21d1c0615daae25e1ccdbbfc0d36d",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Watch beads move across an abacus as you add, subtract, multiply or divide.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 47",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=47"
+    }
+  ],
+  "author": "Paul Raymer",
+  "dated": {
+    "year": 1982,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000e20d54454c4543545201000000",
+  "hint": "Use a whole number up to nine digits. Choose an operation by letter. Press Return after each entry.",
+  "player": "graphics",
+  "trial": "We started at 12, added 3, subtracted 1, doubled the result and divided by 4. The abacus showed 7. Clear and quit also worked."
+}

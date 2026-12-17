@@ -1,0 +1,37 @@
+{
+  "id": "comet-quiz",
+  "title": "Comet Quiz",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 19",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=19",
+  "sources": [
+    "Magazine Strips p. 19"
+  ],
+  "programHashes": [
+    "8bffc75227d5101e19dc77ec54404ebb69b492ca959a1ee4141b5ebe9ecdef5b"
+  ],
+  "edition": "b518001e7b3a1469c41b6bfb5fbf84e2811cc4c9dca1dda23d7d5919138ed196",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Each correct answer about comets earns a chance to land a lunar module on the Moon.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "June 1986",
+      "page": "Clipping 19",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=19"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "UpTime copyright"
+  },
+  "dateNote": "The inCider insert credits the UpTime programs to Viking Technologies, 1985.",
+  "stripHeader": "0000005e09e2434f4d45542e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press Return. Answer with A–D. After a correct answer, press Return and use the arrows to land on the marker.",
+  "trial": "Answered one question wrong and one correctly, flew into junk on the landing stage and returned to the quiz with one correct. Questions may vary."
+}

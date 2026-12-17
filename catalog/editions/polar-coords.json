@@ -1,0 +1,37 @@
+{
+  "id": "polar-coords",
+  "title": "Polar Coords",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 7",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7",
+  "sources": [
+    "Apple Sampler Library p. 7"
+  ],
+  "programHashes": [
+    "5c34075c2599e11a87a506c2f9335807ee284f5a46976dfc299e7e093b4db537"
+  ],
+  "edition": "b45135060420b1d8a2ae60b7bedcde20cd61b623e3f86a77f81d7222b6700ac4",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Turn trigonometry into drawings of hearts, roses and four-leaf clovers.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "15",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7"
+    }
+  ],
+  "author": "Gary Cornell and William Abikoff",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+  "stripHeader": "0000001c064e504f4c41522e01000000",
+  "hint": "Press a key, then choose Y or N for complexity. Set the drawing speed from 0 (fast) to 9 (slow).",
+  "player": "graphics",
+  "trial": "We chose a pattern and followed the drawing to the next key prompt."
+}

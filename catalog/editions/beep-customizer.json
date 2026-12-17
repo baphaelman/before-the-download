@@ -1,0 +1,38 @@
+{
+  "id": "beep-customizer",
+  "title": "Beep Customizer",
+  "platform": "Apple II",
+  "category": "Sound",
+  "source": "Magazine Strips p. 43",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43",
+  "sources": [
+    "Magazine Strips p. 43"
+  ],
+  "programHashes": [
+    "960c1faf7fd533b8c18ed8e3e1d55e54ff3b05e17170baf12188029f5f24ec59"
+  ],
+  "edition": "01ec1209a749438c50c302357beafab08f04c3f1c41820a7f077e33733b9dc52",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Change the pitch and length of the Apple II beep, listen to it and save your favorite.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 43",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=43"
+    }
+  ],
+  "author": "John Baumbach",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000cd076c424545502e4301000000",
+  "player": "music",
+  "engine": "apple2",
+  "hint": "A changes length and pitch. Enter 1–255 with Return for each. B plays the beep, C saves and quits, D quits without saving.",
+  "trial": "Changed the beep length, saved the result, then checked the new system beep. The program rejects zero."
+}

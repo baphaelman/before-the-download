@@ -1,0 +1,37 @@
+{
+  "id": "polar-hex-sign",
+  "title": "Polar Hex Sign",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 13",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13",
+  "sources": [
+    "Apple Sampler Library p. 13"
+  ],
+  "programHashes": [
+    "6fedcc9a54aff42475fd0663db0d4238baeefec8b3a24cbfe1fe3cf9023d6a41"
+  ],
+  "edition": "af417fb3a1eaca42f5ec77844887d179fc1a4948868af5283e8f26470700f10a",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Circles and looping figure eights form a pattern inspired by Pennsylvania Dutch hex signs.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "27",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=13"
+    }
+  ],
+  "author": "Roy E. Myers",
+  "dated": {
+    "year": 1982,
+    "label": "Source book"
+  },
+  "dateNote": "Microcomputer Graphics for the Apple Computer is the source credited in the sampler.",
+  "stripHeader": "000000a80222504f4c41522e01000000",
+  "hint": "Press any key to begin drawing.",
+  "player": "graphics",
+  "trial": "The finished picture matched the Apple II display data after we corrected the precision of a loop counter."
+}

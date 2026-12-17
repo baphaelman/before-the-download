@@ -1,0 +1,44 @@
+{
+  "id": "poster-printer",
+  "title": "Poster Printer",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 6",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6",
+  "sources": [
+    "Magazine Strips p. 25",
+    "Magazine Strips p. 6"
+  ],
+  "programHashes": [
+    "3e142da3f39402e604bcae01a5e3953a20fc61f822c7b86de3b0954829bd29eb"
+  ],
+  "edition": "6c793e538b1b6f21b97175032ca09a9f50ce6de086e9c0de64e1b3c59b55ec62",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Turn a short message into a poster by stretching the letters taller or wider.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "May 1986",
+      "page": "Clipping 6",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=6"
+    },
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 25",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=25"
+    }
+  ],
+  "author": "Jeffery Mills and John Fedak",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program carries a 1984 inCider copyright. The 1986 ad gives a separate 1985 reprint credit.",
+  "stripHeader": "000000ae0787504f5354455281000000",
+  "hint": "Choose a printer slot, height and width. All slots lead to the paper preview. Type your message and press Return.",
+  "player": "printer",
+  "trial": "The two printed editions produced the same program. We made a normal poster and a wider inverse poster on different virtual printers."
+}

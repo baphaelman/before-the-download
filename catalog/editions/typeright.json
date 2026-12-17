@@ -1,0 +1,38 @@
+{
+  "id": "typeright",
+  "title": "Typeright",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 31",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31",
+  "sources": [
+    "Magazine Strips p. 31"
+  ],
+  "programHashes": [
+    "f5bea14f93c2f8e018ae8510fa30a6937214cd6336c190249fb820410fb940c9"
+  ],
+  "edition": "314f2c98b6962b1eee19d1019ec6b4fc2eabd0fbb8ed67a102c03a0c9aa9d640",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Hit the matching key before each falling letter reaches the bottom of the screen.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "October–November 1986",
+      "page": "Clipping 31",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31"
+    }
+  ],
+  "author": "Bill Marquardt",
+  "dated": {
+    "year": 1986,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000aa0a27424c4f434b2e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Pick speed 1–4, then level 1–4. Press Space. Type each letter before it reaches the bottom.",
+  "trial": "One correct key triggered the little ghost. The final tally showed nine misses out of ten."
+}

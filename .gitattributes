@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.mp3 binary
+*.png binary
+archive/Switch.ras -text
+docs/index.html linguist-generated=true
+docs/catalog.json linguist-generated=true
+vendor/** linguist-vendored=true
+reader/paperreader/vendor/** linguist-vendored=true
+*.webp binary
+*.gif binary
+*.flac binary
+*.gz binary
+*.jpg binary

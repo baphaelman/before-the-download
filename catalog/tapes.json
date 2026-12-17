@@ -1,0 +1,75 @@
+{
+  "brians-theme": {
+    "number": "600-2027-00",
+    "photo": "https://www.brutaldeluxe.fr/projects/cassettes/apple/k7_apple_600202700_brianstheme.jpeg",
+    "recording": "https://www.brutaldeluxe.fr/projects/cassettes/apple/k7_apple_600202700_brianstheme.wav.zip",
+    "zipHash": "c77b65d5e5c340f2c8d40a3245af9b7cad0d8c9f79257c7531f0d0c4bcb45ed7",
+    "compressed": 1304382,
+    "waveHash": "96912c6a9b2679cd26b4ae978b29bf1ecf4d0a7b79150c063022060e5f1050d3",
+    "waveSize": 6746156,
+    "bytes": 1163,
+    "sectors": [
+      110080,
+      109824,
+      109568,
+      109312,
+      109056
+    ],
+    "first": [
+      10,
+      11,
+      11,
+      21,
+      22,
+      22,
+      22,
+      21
+    ],
+    "starts": [
+      557980,
+      1189482
+    ],
+    "ends": [
+      695371,
+      1326843
+    ]
+  },
+  "color-demosoft": {
+    "number": "600-2023-00",
+    "photo": "https://www.brutaldeluxe.fr/projects/cassettes/apple/k7_apple_600202300_colordemosoft.jpeg",
+    "recording": "https://www.brutaldeluxe.fr/projects/cassettes/apple/k7_apple_600202300_colordemosoft.wav.zip",
+    "zipHash": "130d1d07461737fe3141ffec3157a0c0ddd6afd4540ba8ef43ae4a0158a8db29",
+    "compressed": 846374,
+    "waveHash": "48831a67aa8376f2b62abf3d918965aafdf673fa71956ea07ec6e7fdd5455416",
+    "waveSize": 1824812,
+    "bytes": 1823,
+    "sectors": [
+      122368,
+      122112,
+      121856,
+      121600,
+      121344,
+      121088,
+      120832,
+      120576
+    ],
+    "first": [
+      11,
+      10,
+      21,
+      22,
+      10,
+      22,
+      21,
+      21
+    ],
+    "starts": [
+      379150,
+      1077979
+    ],
+    "ends": [
+      594861,
+      1293910
+    ]
+  }
+}

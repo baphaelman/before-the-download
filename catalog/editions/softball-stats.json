@@ -1,0 +1,38 @@
+{
+  "id": "softball-stats",
+  "title": "Softball Stats",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 23",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=23",
+  "sources": [
+    "Magazine Strips p. 23"
+  ],
+  "programHashes": [
+    "a16469794d8a063b670df045eecafd6a917527c63f4eedb1f5f810ed7dec9d51"
+  ],
+  "edition": "ed24e405c704f661b4d21f404ffb04fe290051d2e4f7f607cf128856d9048810",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Enter a team’s results after each game and print batting and fielding averages.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 23",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=23"
+    }
+  ],
+  "author": "Bob Ryan",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "00000049077f534f4654424181000000",
+  "player": "printer",
+  "engine": "apple2",
+  "hint": "Tap 4 to create a team. Type a team name and player names with Return. Confirm with Y. A blank name ends the roster. Use printer slot 1.",
+  "trial": "Created a team, restarted, added a game and printed batting and fielding statistics."
+}

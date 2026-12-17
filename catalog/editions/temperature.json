@@ -1,0 +1,56 @@
+{
+  "id": "temperature",
+  "title": "Temperature",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 31",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+  "sources": [
+    "Apple Sampler Library p. 31"
+  ],
+  "programHashes": [
+    "4176429506ae772870e3de586667741fb488215dcf5a3869e9382f0d6ff332b7"
+  ],
+  "edition": "2000bee85d600912e8b209c790d84f0037cbf8d623f4e7e01afe81d1be7948d0",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Stephen J. Rogowski",
+  "credit": "Computers for Sea & Sky · Creative Computing Press",
+  "creditNote": "Apple Sampler Library, printed p. 62 and the program’s opening credit.",
+  "description": "Convert temperatures between four scales.",
+  "hint": "Press a number to choose a scale. Then enter a temperature without the degree sign and press Return.",
+  "trial": "The program converted 100 degrees Celsius to 212 degrees Fahrenheit.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31",
+      "page": 31,
+      "area": [
+        [
+          0.057977,
+          0.264794,
+          0.077369,
+          0.321117
+        ]
+      ],
+      "caption": "One printed strip contains Temperature."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "62",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=31"
+    }
+  ],
+  "dated": {
+    "year": 1982,
+    "label": "Source book"
+  },
+  "dateNote": "Computers for Sea & Sky by Stephen J. Rogowski is the source credited in the sampler.",
+  "stripHeader": "0000001c05ef54454d50455201000000"
+}

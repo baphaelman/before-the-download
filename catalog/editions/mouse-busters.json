@@ -1,0 +1,38 @@
+{
+  "id": "mouse-busters",
+  "title": "Mouse Busters",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 36",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36",
+  "sources": [
+    "Apple Sampler Library p. 36"
+  ],
+  "programHashes": [
+    "1b9ea3fc6299f5e648ed41a88c11e4a6dedd992f3c92d7157d2a1429b0295715"
+  ],
+  "edition": "f87b19e3fb6bcc3baf2f49930f81b2e8e7678bb6e9bfedbab06926de220654e3",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Steer a snake to catch ten mice in one game and dodge mousetraps in another.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "73",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=36"
+    }
+  ],
+  "author": "Clifford M. Wilcox",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program credits Apple Fun and Games by Clifford M. Wilcox.",
+  "stripHeader": "000000040df44d4f5553452e01000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "M starts Mouse Buster, T starts Trap Attack. Use the arrows to steer or A for up and Z for down. A new direction replaces the previous one.",
+  "trial": "Steered the snake in two directions, saw the clock change and tested the second game."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "amazing",
+  "title": "Amazing",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 24",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+  "sources": [
+    "Apple Sampler Library p. 24"
+  ],
+  "programHashes": [
+    "82ab1d2f01bb15b8f921de38a7c20c1e8f1280ed29d20752a598352e178f2fbb"
+  ],
+  "edition": "fa00bf9ecbbb17b20f678b36238daeda18b5e00e2eb7cec1e244768ff6a3099b",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Jack Hauber",
+  "credit": "BASIC Computer Games · edited by David H. Ahl",
+  "creditNote": "Apple Sampler Library, printed p. 48. The printed page distinguishes the program author from the book editor.",
+  "description": "Generate a different maze from two dimensions.",
+  "hint": "Enter two small dimensions such as 7,5 and press Return. Use Restart to make another maze.",
+  "trial": "The program drew a maze and returned to the Apple prompt.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24",
+      "page": 24,
+      "area": [
+        [
+          0.064822,
+          0.263513,
+          0.082593,
+          0.515047
+        ]
+      ],
+      "caption": "One printed strip contains Amazing."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "48",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=24"
+    }
+  ],
+  "dated": {
+    "year": 1978,
+    "label": "Source book"
+  },
+  "dateNote": "The 1978 edition of BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+  "stripHeader": "0000005409f6414d415a494e01000000"
+}

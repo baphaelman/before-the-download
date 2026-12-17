@@ -1,0 +1,56 @@
+{
+  "id": "tv-plot",
+  "title": "TV Plot",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 25",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+  "sources": [
+    "Apple Sampler Library p. 25"
+  ],
+  "programHashes": [
+    "d05f3088d8a0299fa0c322cca6d2db878be72b36e7f9190c489b43b575db90bb"
+  ],
+  "edition": "2fdea14d52b8f284021d475c1f2cafc9884e318670f1322777b793d8176c8cb5",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Mary Cole",
+  "credit": "More BASIC Computer Games · edited by David H. Ahl",
+  "creditNote": "Apple Sampler Library, printed p. 50. Illustration by George Beker.",
+  "description": "Generate the premise for an improbable TV show.",
+  "hint": "Press Y for a new plot or N to end.",
+  "trial": "Asking for another show generated a different story.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+      "page": 25,
+      "area": [
+        [
+          0.068067,
+          0.223237,
+          0.07655,
+          0.709687
+        ]
+      ],
+      "caption": "One printed strip contains TV Plot."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "50",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25"
+    }
+  ],
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "More BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+  "stripHeader": "000000df08ce54562e504c4f01000000"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "color-demosoft",
+  "title": "Color Demosoft",
+  "platform": "Apple II",
+  "category": "Art",
+  "medium": "cassette",
+  "source": "The Apple Tapes · Apple II Plus",
+  "url": "https://www.brutaldeluxe.fr/projects/cassettes/apple/apple_theappletapes_appleiiplus_manual.pdf#page=4",
+  "author": "Jef Raskin and Rod Holt",
+  "dated": {
+    "label": "Cassette",
+    "year": 1979
+  },
+  "dateNote": "The label carries a 1979 copyright. The Apple II Plus manual credits Jef Raskin and Rod Holt.",
+  "programHashes": [
+    "62b0b6cebfc4db728593e5ed600a1277896f0e488bf34eb49be5a55e4abdd9f3"
+  ],
+  "edition": "905a413e13aa3162b6cbb9781277e7fd7dbcdb802863603e076f345c424c9e2f",
+  "diskMatch": true,
+  "permission": "catalog",
+  "status": "trial",
+  "player": "graphics",
+  "description": "Try Apple’s original color bars, a kaleidoscope and a drawing pad controlled by two paddles.",
+  "hint": "Enter 1–4 and press Return. Press Return again to go back to the menu.",
+  "trial": "Both copies on the cassette passed their checksums. All 1,821 program bytes and the length matched the August 1980 DOS 3.3 System Master."
+}

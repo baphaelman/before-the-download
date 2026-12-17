@@ -1,0 +1,130 @@
+.archiveLine{font:450 13px/1.5 var(--sans);margin:0 0 20px;color:#575145}
+.archiveLine a,.findingSource a,.storyWords a,.flexSource a:not(.flexFlip),.sourceRows a,.recordStory p a{color:#9d301d;text-underline-offset:.17em}
+.cardOrigin{color:#675e51;font:500 12px/1.4 var(--sans);display:block;margin:5px 0}
+.cardFace img:not([src]),.ic-thumb img:not([src]){visibility:hidden}
+.cardLink p{min-height:0}
+#record .exhibition{--blue:#a53019;--dark:#7a2516}
+#record .flexDrawing img{width:100%;height:100%;object-fit:contain;background:#161616}
+#record .patternListing img{inset:0;object-fit:contain;width:100%;height:100%}
+#record .flexWindow:has(.patternListing:not([hidden])){background:#d6cdb9}
+.printLeaves{display:flex;gap:6px;margin-bottom:8px}
+.printLeaves button{flex:1;border:1px solid #9a9280;font-size:14px;min-height:36px;border-radius:2px}
+.printLeaves [aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.otherWay{font:560 15px var(--sans);margin:16px 0 0}
+.flexActions .flexGet:not(:first-child){margin-top:7px;padding-top:8px}
+#record .flexActions button{white-space:normal}
+#record .flexLabel{font-size:12px}
+#record .flexStart .over{color:#a72f1b}
+#record .flexSource button,#record .flexDesk button,#record .cta{border-radius:2px}
+#record .flexSource .cta{background:#9e301b;color:#fff}
+#record .flexSource .note{font-size:14px}
+#record .flexSource .flexFlip{font-size:15px}
+#record .flexSource .flexWave .symbol{color:white}
+#record .flexDesk .letterPage pre{font-family:var(--mono)}
+.cardFace.showRecord img{object-fit:contain}
+#cassetteList .discPicture img{width:100%;object-fit:contain}
+#cassetteList .discPicture{aspect-ratio:1.56}
+#cassetteList .cardOrigin{font-size:13px;margin-top:12px}
+.cassetteBook{aspect-ratio:1.54;top:19%;width:57%}
+.cassetteBook img{width:100%;margin:0}
+.recordShow .mediumArt{background:#141514}
+#incider .ic-display img:not([src]){aspect-ratio:3 / 4;background:#e8dfc9}
+#incider .ic-printed{background:#e8dfc9}
+#incider .ic-screen img{height:auto}
+#incider .ic-thumb{background:#e0d9c8}
+#incider .ic-thumb img{object-fit:contain}
+.scanUnavailable{background:var(--stock);color:#4c4534;font-size:14px}
+@media(max-width:500px){.archiveLine{font-size:12px}.cardOrigin{font-size:11.5px}}
+.objects img,.book img,.spool img,.mediumArt img{position:relative;z-index:1}
+.issueBlue:after,.issueRed:after,.book:after,.spool:after{z-index:2}
+.objects .issueRed,.objects .issueBlue,.tapeLaunch .paperTape{background:#be3225}
+.objects .issueBlue{background:#1687b2}
+.tapeLaunch .paperTape{background:#aea796}
+.objects img:not([src]),.objects img.scanUnavailable,.book img:not([src]),.mediumArt img:not([src]){opacity:0}
+.objects .physical,.mediumArt .book,.spool{isolation:isolate}
+.fromPress .cardOrigin{min-height:2.9em;margin:6px 0}
+.fromPress .flipper{margin-top:7px}
+@media(max-width:560px){.fromPress .cardOrigin{min-height:4.3em}}
+
+/* Originals replace local artwork only after decoding. Both fill the same frame. */
+#imageGuide{font-size:14px;line-height:1.45;min-height:2.9em;margin:0 0 16px;max-width:68ch;color:#504938}
+#library .shelfInfo{margin-bottom:10px}
+#library .viewOptions button{min-width:94px}
+.cardFace img,.ic-thumb img,.objects img{font-size:0}
+#incider .ic-printed img{display:block;aspect-ratio:2293/3280;object-fit:fill}
+#incider .ic-cover{aspect-ratio:1000/1351;object-fit:cover}
+#about .wholePlate,#about .wholePlate img{aspect-ratio:4626/6485;object-fit:contain}
+.wanted section img{aspect-ratio:1/1;object-fit:contain}
+.wanted section:nth-child(2) img{aspect-ratio:4626/6485}
+#cassetteList img{aspect-ratio:1.58}
+
+@media(max-width:700px){
+ #library .viewOptions button{min-width:0;font-size:13px;padding:7px 9px}
+ #imageGuide{min-height:4.35em}
+}
+@media(max-width:398px){#imageGuide{min-height:5.8em}}
+
+/* A curator's note, set in a wide margin like an opening editorial. */
+.curatorLetter,.workCredits,.correspondence{display:grid;grid-template-columns:minmax(228px,.68fr) minmax(0,1.45fr);column-gap:clamp(36px,5vw,84px);align-items:start;border-top:3px double var(--ink);padding:clamp(31px,3.4vw,56px) 0}
+#about .byline h2{font-size:clamp(32px,3.5vw,52px);margin:13px 0 18px;line-height:1.05}
+.letterAddress{font:610 clamp(15px,1.2vw,18px)/1.42 var(--sans);color:var(--rubric);letter-spacing:-.015em;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#about .letterBody p{font:400 clamp(22px,2.06vw,32px)/1.31 var(--serif);letter-spacing:-.021em;color:var(--ink);text-wrap:pretty;max-width:56ch}
+.letterBody p+p{margin-top:.76em}
+.letterBody p:last-child{padding-top:.35em}
+.letterBody em{color:#a5321c}
+.workCredits{border-top:1px solid var(--line);padding-block:clamp(20px,2.6vw,36px)}
+.workCredits .objectLabel{margin-top:5px}
+#about .workCredits p{max-width:72ch;line-height:1.52;font-size:clamp(15px,1.2vw,18px)}
+.correspondence{grid-template-columns:minmax(0,1fr) minmax(285px,.67fr);position:relative;align-items:center}
+#contribute .correspondence h2{font-size:clamp(33px,3.22vw,49px);margin:0 0 13px;letter-spacing:-.045em}
+.correspondence p{max-width:52ch}
+.addressBlock{border-left:1px solid var(--line);padding-left:clamp(20px,3vw,44px);display:grid;align-items:start;gap:12px}
+.addressBlock a{font-size:clamp(17px,1.6vw,24px);line-height:1.25;letter-spacing:-.035em}
+#copyMuseum{font-weight:580;font-size:14px;width:132px;min-height:40px;display:inline-grid;place-content:center;border:1px solid currentColor;border-radius:2px;color:var(--ink);padding:8px}
+#copyMuseum:hover{color:var(--rubric)}
+#contribute .leadIntro{font-size:16px;margin:0 0 22px;max-width:55ch}
+#leadForm .publicOption{font-size:15px;border-top:1px solid var(--line);margin-top:14px;padding-top:16px}
+#leadForm .publicOption p{font-size:14px;line-height:1.5;max-width:65ch;margin:0 0 12px}
+#leadForm #leadStatus{min-height:4.55em;overflow-wrap:anywhere}
+#leadForm .entryBtns{flex-wrap:wrap}
+#leadForm #draft textarea{width:100%}
+#leadForm #sendLead{font-size:15px}
+#leadForm #sendLead:disabled{color:var(--muted);text-decoration:none;opacity:.75}
+.endcap>div{flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:840px){
+ .curatorLetter,.workCredits,.correspondence{grid-template-columns:minmax(0,1fr);gap:21px}
+ #about .letterBody p{font-size:clamp(21px,3.7vw,27px)}
+ #about .byline h2{font-size:30px;margin:8px 0 7px}
+ #about .workCredits{gap:9px}
+ #about .byline{padding-bottom:4px}
+ .addressBlock{border-left:0;padding:0;display:flex;flex-wrap:wrap;gap:15px;align-items:center}
+ .addressBlock .letterAddress{font-size:clamp(17px,4.7vw,22px)}
+ .endcap>div{justify-content:flex-start}
+ .endcap .mastName{margin-right:12px}
+}
+@media(max-width:420px){#leadForm .entryBtns{gap:15px}#leadForm .solid{font-size:14px;padding-inline:12px}#leadForm #copyLead{font-size:14px}}
+.makerLink{margin:15px 0 26px;border-top:1px solid var(--line);padding-top:18px;color:var(--ink);font-size:16px}
+.makerLink a,.macImport .note a{color:var(--rubric);text-underline-offset:3px}
+#finds [hidden]{display:none!important}
+#finds #rowRun{top:45.88%;height:4.55%;left:8%;width:82%}
+#finds .tvKeys button{min-height:48px}
+.bylines a:first-child img{background:#000;object-fit:contain}
+.bylines a:last-child img{object-position:center}
+.pickCanvas .windowImage{background:#f2eedf}
+.cardFace.showOut:not(.windowImage) small,.ic-thumb small{display:none}
+.cardFace.showOut:not(.whiteSheet):not(.windowImage) img{width:87%;height:92%;max-width:87%;object-fit:fill}
+#incider .ic-thumb img{background:#111;object-fit:contain}
+#incider .ic-printed img{object-fit:fill}
+#incider .ic-screen img{width:100%;height:auto}
+
+/* Let a short introduction share the opening spread with the title. */
+#record .exhibitHead{column-gap:clamp(24px,4vw,64px)}
+#record .exhibitHead>p.programIntro{width:52%;max-width:62ch;font:450 clamp(16px,1.27vw,19px)/1.46 var(--sans);color:#413b32;letter-spacing:-.009em;text-wrap:pretty}
+#record .exhibitHead h1{text-wrap:balance;overflow-wrap:anywhere}
+.plate .paperPlaceholder.withPage{display:grid;grid-template-rows:minmax(0,1fr) auto auto auto;align-items:center;justify-items:center;max-width:none;width:100%;height:100%;background:transparent;box-shadow:none;padding:0}
+.paperPlaceholder.withPage img{width:100%;height:100%;object-fit:contain;min-height:0}
+.paperPlaceholder.withPage .pullSheet{margin-top:9px}
+@media(max-width:760px){
+ #record .exhibitHead>p.programIntro{width:auto;font-size:16px;margin-top:12px;max-width:60ch}
+ #record .exhibitHead .factsLine{line-height:1.5}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "tower-puzzle",
+  "title": "Tower Puzzle",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 7",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7",
+  "sources": [
+    "Magazine Strips p. 25",
+    "Magazine Strips p. 7"
+  ],
+  "programHashes": [
+    "3a089cbb8b246edbe74532bab78cd3174cd5c79c65090e6dc32445bd2a13fec5"
+  ],
+  "edition": "2b6bc531f1abe3fa8deb17ab8f511244c0450b0d179189610f61bebfa44ee3bd",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Move a tower of rings between three posts without placing a larger ring on a smaller one.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "April 1986",
+      "page": "69",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=7"
+    },
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 25",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=25"
+    }
+  ],
+  "author": "Chris Koeritz",
+  "dated": {
+    "year": 1985,
+    "label": "UpTime copyright"
+  },
+  "dateNote": "The program credits Chris Koeritz. The May inCider insert identifies UpTime and Viking Technologies, 1985.",
+  "stripHeader": "000000df0982544f5745522e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Y or N for instructions. Enter 1–10 rings and press Return. Tap a starting pole and a destination, each 1–3. Q at the first pole prompt quits.",
+  "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay."
+}

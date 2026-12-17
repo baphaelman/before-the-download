@@ -1,0 +1,37 @@
+{
+  "id": "loan-reduction",
+  "title": "Loan Reduction",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 39",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39",
+  "sources": [
+    "Magazine Strips p. 39"
+  ],
+  "programHashes": [
+    "52985596db2f2739ab32dc7494be2077c3f750a41aa9a6db46fc9fe1b9673933"
+  ],
+  "edition": "78d8dfe9152fb5b234b53a1a75db124f98d8afd55a2944ad8ae8e8a7dfea0941",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Compare monthly payments for five loan amounts at a range of interest rates.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "June 1986",
+      "page": "Clipping 39",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39"
+    }
+  ],
+  "author": "Larry Abrams",
+  "dated": {
+    "year": 1980,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000007106304c4f414e2e5281000000",
+  "player": "text",
+  "hint": "For the example, enter 3000, 250, 12, .25 and 36 on separate lines. Enter N for the table.",
+  "trial": "We checked the companion text and compared two example tables against an Apple II emulator. All 90 payment figures agreed. This is a historical demonstration."
+}

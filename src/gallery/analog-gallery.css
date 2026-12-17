@@ -1,0 +1,62 @@
+/* The earlier reading room, with the magazine masthead and one feature from the newsstand. */
+:root{--stock:#f8f3e7;--ink:#241f19;--pageTxt:var(--ink);--rubric:#b9311c;--darkInk:#201c17;--board:#dbd1b7;--field:#e7ad32;--halftone:#c6781b;--label:var(--serif);--coverHead:var(--serif);--bodyface:var(--serif)}
+body:before{opacity:.065;mix-blend-mode:multiply}
+#content:focus{outline:none}
+[data-room]{scroll-margin-top:135px}
+.topMuseum .mastName{width:clamp(244px,23.2vw,360px);flex-shrink:0}
+.topMuseum .retroLogo{display:block;width:100%;height:auto;overflow:visible}
+.topMuseum .mainNav{position:relative;border-bottom:3px double var(--ink)}
+.introCopy .objectLabel{color:#a9301d}
+.introCopy .signal{width:45px;height:10px;transform:none;background:linear-gradient(90deg,#198399 0 25%,#c43825 25% 50%,#e5a424 50% 75%,var(--ink) 75%)}
+.introCopy .solid,.ask .solid,.room .solid{border-radius:2px;box-shadow:2px 2px 0 #d39c39}
+.displayCase,.cardFace,.pickCanvas{border-radius:2px}
+.exNo{font:700 13px/1 var(--mono);border-radius:50%;border:1px solid #48332260;color:var(--ink);background:#fbf3df}
+.mediaRow .displayCase:before{content:"";position:absolute;inset:0;background:radial-gradient(#4522002b .68px,transparent .9px) 0 0/3px 3px;pointer-events:none}
+.solid:active{box-shadow:1px 1px 0 #d39c39}
+.wings,.editor,.fromPress{border-top:3px double var(--ink)}
+.fromPress{padding-block:clamp(26px,3.7vw,60px)}
+.frontStory{display:grid;grid-template-columns:minmax(0,49fr) minmax(0,51fr);gap:5%;align-items:center;container-type:inline-size}
+.frontStory .featureActions,.frontStory .runCover,.frontStory .listenCover,.flipper,.dateline{display:flex;align-items:center}
+.dateline{gap:8px;color:var(--rubric)}
+.albumWindow{width:100%;overflow:hidden;position:relative;display:block;aspect-ratio:1.29;container-type:inline-size;isolation:isolate;background:var(--field);border:1.5px solid var(--pageTxt)}
+.coverPhoto{position:absolute;inset:0;isolation:isolate;display:block;overflow:hidden;text-decoration:none}
+.coverPhoto:focus-visible{outline-offset:-5px}
+.coverPhoto:before{position:absolute;content:"";inset:0;z-index:-1;background:radial-gradient(var(--halftone) 19%,transparent 21%) 0 0/4px 4px;opacity:.51;transform:rotate(-10deg) scale(1.4)}
+.coverPhoto .jacketBands{position:absolute;left:0;top:8%;width:100%;height:90%;transform:skewY(-23deg);background:linear-gradient(#da5125 0 9%,#a51e1b 9% 19%,#31201b 19% 28%,#f6e9c9 28% 83%,#211d19 83% 91%,#d3481d 91%)}
+.coverPhoto img{width:100%;height:100%;object-fit:cover;display:block;mix-blend-mode:multiply}
+.sheetBehind,.frontPage,.grooveArt{position:absolute;display:block;box-shadow:.42cqw .63cqw .35cqw #2f130d55,1.13cqw 1.75cqw 2.1cqw #23170d55;background:#f6eed9}
+.sheetBehind{width:44%;left:5.8%;top:11%;aspect-ratio:.755;transform:rotate(-12deg)}
+.frontPage{width:46.8%;left:20%;top:7%;aspect-ratio:.756;transform:rotate(3.5deg)}
+.frontPage:after,.sheetBehind:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#270c091c,transparent .75%,#fff3 1.2%,#28140522 1.8%,transparent 3%,transparent 96%,#342a0e0f);pointer-events:none}
+.grooveArt{width:54%;left:44%;top:22%;aspect-ratio:1.05;transform:rotate(9deg);background:#100e0b;isolation:isolate}
+.grooveArt img{mix-blend-mode:normal;filter:brightness(1.48) sepia(.14)}
+.grooveArt:after{content:'';position:absolute;inset:0;background:conic-gradient(from 44deg at 50% 50%,transparent, #d8c39508 7%,transparent 16% 34%,#f7e1bf20 39%,transparent 45% 81%,#f2e3b818 90%,transparent 96%)}
+.ticket{position:absolute;display:grid;place-content:center;justify-items:center;transform:rotate(-13deg);width:21cqw;aspect-ratio:1;top:1.5%;right:2%;background:#b02315;color:#fff0be;font-family:'anton';line-height:1;clip-path:polygon(@@STAR@@)}
+.ticket b{font-size:6.4cqw;font-weight:400;letter-spacing:-.04em;margin-bottom:.4cqw}
+.ticket b span{font:700 4.8cqw Georgia,serif;vertical-align:.15em}
+.ticket i{font:850 2.1cqw/1 var(--sans);letter-spacing:.04em}
+.keyTag{display:none}
+.leadArticle{min-width:0;padding-right:.3cqw}
+.dateline{font:800 clamp(10px,1.1cqw,16px) var(--sans);letter-spacing:.075em;text-transform:uppercase;gap:8px;color:var(--rubric)}
+.dateline:before{content:'';width:1.8em;height:.86em;background:repeating-linear-gradient(90deg,currentColor 0 4px,transparent 4px 6px);transform:skew(-20deg)}
+.coverType{margin:.27em 0 .28em -.03em;letter-spacing:-.022em;font:400 4.7cqw/.99 var(--coverHead);height:2em;text-wrap:nowrap;white-space:nowrap}
+.coverType em{font-family:inherit;font-style:normal;color:var(--rubric);font-weight:inherit}
+.coverType .leadB em{font-size:.90em;letter-spacing:-.042em}
+.deckText{max-width:98%;margin:0 0 1.6cqw;min-height:5.65cqw}
+.deckText p{font:500 clamp(16px,1.54cqw,22px)/1.32 var(--bodyface);letter-spacing:0;max-width:44ch;text-wrap:pretty;margin:0}
+.featureActions{gap:1.6cqw}
+.runCover,.listenCover{font:700 clamp(15px,1.42cqw,19px) var(--sans);padding:.77em .95em;gap:.7em;text-decoration:none;justify-content:center;min-height:3.05em}
+.runCover{background:var(--rubric);color:var(--stock);border:1px solid var(--pageTxt);box-shadow:2px 2px 0 var(--pageTxt);border-radius:0}
+.runCover:is(:focus-visible,:hover){background:var(--pageTxt);color:var(--stock);border-color:var(--pageTxt)}
+.listenCover{padding-inline:.1em;text-align:left;gap:.5em}
+.listenCover span{width:1.93em;height:1.93em;background:currentColor;color:var(--pageTxt);display:grid;place-items:center;border-radius:50%}
+.listenCover svg{width:1.1em;height:1.1em;color:var(--stock)}
+.listenCover b{font-weight:680;min-width:7em}
+.listenCover small{font:500 .8em var(--mono)}
+.listenCover:hover,.listenCover[aria-pressed=true]{color:var(--rubric)}
+.flipper{margin-top:1.85cqw;border-block:1px solid;gap:1.55cqw;min-height:3.45cqw;padding-block:.34em;font-size:clamp(13px,1.08cqw,16px)}
+.flipper button{display:flex;gap:.5em;align-items:center;font-weight:600}
+.flipper button span{display:inline-grid;place-items:center;height:1.6em;width:1.6em;border:1px solid;border-radius:50%;font:700 1em/1 var(--mono)}
+.flipper button[aria-pressed=true] span{background:var(--pageTxt);color:var(--stock);border-color:var(--pageTxt)}
+.flipper button:hover,.flipper button:focus-visible{color:var(--rubric)}
+.flipper>span{font:700 .86em var(--mono);text-transform:uppercase;margin-left:auto}

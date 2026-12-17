@@ -1,0 +1,38 @@
+{
+  "id": "marble-mania",
+  "title": "Marble Mania",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 35",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+  "sources": [
+    "Magazine Strips p. 35"
+  ],
+  "programHashes": [
+    "6299f8629cf67c68736272d839a6a3f5258db5279b1429c0820bab94ba7e011a"
+  ],
+  "edition": "897980d16027c9e58cf31e2cd68a3d1af53efcee34968fc9e952d8f7c7fe0bfa",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Jump marbles over one another until a single marble remains in the center.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "April–May 1986",
+      "page": "Clipping 35",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+    }
+  ],
+  "author": "Bill Marquardt",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "0000006a0ae54d4152424c4581000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Move with I up, J left, K right and M down. Space selects a marble. Choose the jump direction with the same keys. Escape restarts.",
+  "trial": "Made a legal jump into the empty center, saw the jumped marble disappear, and reset to the original board."
+}

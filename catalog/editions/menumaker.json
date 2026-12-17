@@ -1,0 +1,38 @@
+{
+  "id": "menumaker",
+  "title": "Menumaker",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 14",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=14",
+  "sources": [
+    "Magazine Strips p. 14"
+  ],
+  "programHashes": [
+    "57be60f9ac7e33a57cca2072f2b990e323ea958dc96be5c71305eb897be85de1"
+  ],
+  "edition": "64c60e0154524a5f2aaa7c328e99a7d230137bc07ff57e65c2fe3ab966568357",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Turn titles on a floppy disk into a menu and launch them by letter.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "October 1986",
+      "page": "Clipping 14",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=14"
+    }
+  ],
+  "author": "Ken Watters",
+  "dated": {
+    "year": 1985,
+    "label": "Reprint credit"
+  },
+  "dateNote": "The page credits the Apple Puget Sound Program Library Exchange, 1985.",
+  "stripHeader": "000000a505dd4d454e554d4181000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Press Return. For this disk, enter 1 and then MENUMAKER, each with Return. At the ] prompt, type RUN MENU and press Return.",
+  "trial": "Created a one-item menu on the virtual disk. A launched the original program from the new menu."
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "incider-may-1986",
+  "proposedPath": "/paper/incider-may-1986/",
+  "title": "Before Doom, you could scan a John Romero game from a magazine",
+  "description": "Play Bongo’s Bash by John and Ralph Romero, printed in a Cauzin Softstrip ad in the May 1986 issue of inCider, plus eight more Apple II programs.",
+  "programId": "bongo-bash",
+  "aliases": [
+    "Bongo’s Bash",
+    "Bongo's Bash",
+    "Bongo Bash"
+  ],
+  "publication": "inCider",
+  "printed": "May 1986",
+  "platform": "Apple II",
+  "credits": {
+    "John Romero": "Programmed the game in Applesoft BASIC and 6502 assembly.",
+    "Ralph Romero": "Came up with the gorilla, the robot chase and the idea of dropping trees to block the robots."
+  },
+  "searchTerms": [
+    "Cauzin",
+    "Softstrip",
+    "Cauzin Softstrip reader",
+    "inCider",
+    "May 1986",
+    "Apple II",
+    "Apple 2",
+    "John Romero",
+    "Ralph Romero",
+    "Doom",
+    "maze game",
+    "printed software",
+    "magazine barcodes"
+  ],
+  "alternateNote": "Bubble Sort, Poster Printer, Starwatch and Tower Puzzle also appeared in A+. Their players open the A+ printing. Each has a separate link to its inCider scan.",
+  "sources": {
+    "adIndex": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=24",
+    "gameStrips": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=26",
+    "johnRomero": "https://rome.ro/bongosbash",
+    "doom": "https://www.theguardian.com/games/2019/nov/12/doom-creator-john-romero-shooter-games-id-software"
+  },
+  "editorNote": "The ad lists Bongo’s Bash as F. The program title and John’s account use that spelling too. Bongo Bash is the gallery label. May 1986 dates this printing. The anthology numbers 24 and 26 identify scans, not original magazine page numbers."
+}

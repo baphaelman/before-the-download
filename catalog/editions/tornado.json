@@ -1,0 +1,38 @@
+{
+  "id": "tornado",
+  "title": "Tornado",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 28",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28",
+  "sources": [
+    "Apple Sampler Library p. 28"
+  ],
+  "programHashes": [
+    "c4c1268a3d12baed975eade0c45cf73fc5489f4aae058ed42da4aaa2b078b2aa"
+  ],
+  "edition": "f316be1e8b74a099b5245d67a02d9e8b7dcf7ed0e5ecc76fbc6d73cea1871028",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Catch three chickens in a basket and get them to the barn before the tornado arrives.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "57",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=28"
+    }
+  ],
+  "author": "Brenda Artis, Ann Claire Johnson, Brack Dunn and Andy Dornbush",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Apple Building Blocks by Fred D’Ignazio is the source credited in the sampler.",
+  "stripHeader": "000000d90c3e544f524e414401000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Use the arrows to steer the basket, or I for up, J left, K right and M down. Save the chickens and return to the barn. Esc ends play.",
+  "trial": "Moved the basket through the high-resolution shapes and tested the end of a round."
+}

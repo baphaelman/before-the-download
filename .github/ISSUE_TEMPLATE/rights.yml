@@ -1,0 +1,37 @@
+name: Ask about rights or credit
+description: Flag a public attribution, permission statement or item that needs review.
+title: "[Rights or credit] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everything you submit here is public.** Use this form only for information safe to share publicly. Do not attach licenses, identification, contact details or private correspondence.
+
+        For a formal copyright request, see [GitHub’s copyright policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
+  - type: input
+    id: entry
+    attributes:
+      label: Affected item or link
+      description: Please specify the program, image, recording, catalog entry or source file.
+      placeholder: "Switch, catalog entry and author credit"
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: What needs attention?
+      options:
+        - Missing or incorrect credit
+        - Permission or license evidence
+        - Review of an item for removal
+        - Other rights question
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: What should be reviewed?
+      description: Describe the concern and the change you are requesting. A public source link or citation is helpful when available.
+      placeholder: "The notice covers the program. Please check whether it also covers the accompanying article."
+    validations:
+      required: true

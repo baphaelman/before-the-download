@@ -1,0 +1,56 @@
+{
+  "id": "bar-graph",
+  "title": "Bar Graph",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "The Basic Apple IIc p. 5",
+  "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+  "sources": [
+    "The Basic Apple IIc p. 5"
+  ],
+  "programHashes": [
+    "40865cfb1b0601ab2094d8e8041f290ff77f73f01e7929fd7c92e944fceead50"
+  ],
+  "edition": "3262455904e323ac6909580d90ac38b03272b3262462b40d0d1d710cd1b0c9f0",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Gary Cornell and William Abikoff",
+  "credit": "The BASIC Apple IIc · John Wiley & Sons",
+  "creditNote": "Bar Graph credits in the recovered program and PDF p. 6, with both full names on PDF p. 4. The program points to p. 175 in the accompanying book.",
+  "description": "Draw a bar chart for three months.",
+  "pageRefs": [
+    {
+      "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+      "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=5",
+      "page": 5,
+      "area": [
+        [
+          0.83137,
+          0.380429,
+          0.074009,
+          0.362
+        ]
+      ],
+      "caption": "One printed strip contains Bar Graph."
+    }
+  ],
+  "barcodeCount": 1,
+  "trial": "The graph passed checks at all 40 input levels.",
+  "printings": [
+    {
+      "publication": "The BASIC Apple IIc",
+      "printed": "1985",
+      "page": "PDF 5",
+      "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+  "stripHeader": "000000a804174241522e475201000000",
+  "hint": "Enter three whole numbers from 0 to 39 separated by commas, then press Return.",
+  "player": "graphics"
+}

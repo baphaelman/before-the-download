@@ -1,0 +1,44 @@
+{
+  "id": "fastermind",
+  "title": "Fastermind",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 3",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=3",
+  "sources": [
+    "Apple Sampler Library p. 10",
+    "Magazine Strips p. 3"
+  ],
+  "programHashes": [
+    "16fb1acbf7116a9d0748dcd313cb66625e14555177df65d78ef60eef72893bef"
+  ],
+  "edition": "7bb2280c4198234476eb9ebb04025cf5f455296cd40ab938bdffd53ee0a8c04b",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Crack a four-digit code in eight guesses, keeping an eye out for repeated digits.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "September 1986",
+      "page": "Clipping 3",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=3"
+    },
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "20",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10"
+    }
+  ],
+  "author": "Tim Hartnell",
+  "dated": {
+    "year": 1983,
+    "label": "Source book"
+  },
+  "dateNote": "Tim Hartnell’s Giant Book of Computer Games, first published in Britain in 1983 is the source credited in the sampler.",
+  "stripHeader": "0000003a05e746415354455201000000",
+  "hint": "Press a key, then guess four digits from 1 to 9. Repeats are allowed. Press Return for each of eight guesses.",
+  "player": "text",
+  "trial": "The introduction promises nine tries. The actual loop ends at eight. We checked an incomplete guess and played to the end."
+}

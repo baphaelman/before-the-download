@@ -1,0 +1,37 @@
+{
+  "id": "home-on-range",
+  "title": "Home on the Range",
+  "platform": "Apple II",
+  "category": "Sound",
+  "source": "Apple Sampler Library p. 16",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16",
+  "sources": [
+    "Apple Sampler Library p. 16"
+  ],
+  "programHashes": [
+    "cc017e6eff4adfa40d02c989804eb74cee25f240a8c6eca9f9e9864c0a52327d"
+  ],
+  "edition": "90fe3ebe39d0f3ad81367e9ece8b0f1ae9101950308eead34842a8d3d442603f",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Hear the Apple II play Home on the Range, one note at a time.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "32",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=16"
+    }
+  ],
+  "author": "Michael Howard and Alan Arthur",
+  "dated": {
+    "year": 1984,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to Family Computing, December 1984.",
+  "stripHeader": "000000c80357484f4d452e4f01000000",
+  "player": "music",
+  "hint": "Press Play to hear the tune. Choose a point on the note display to listen from there.",
+  "trial": "All 74 notes matched a separate Apple II emulation, including the spacing of 32,511 speaker changes within the notes. The pauses between notes are approximate."
+}

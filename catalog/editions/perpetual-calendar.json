@@ -1,0 +1,56 @@
+{
+  "id": "perpetual-calendar",
+  "title": "Perpetual Calendar",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 15",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15",
+  "sources": [
+    "Apple Sampler Library p. 15"
+  ],
+  "programHashes": [
+    "47c58b38baa3e4409532adf128cfff6b76fe7cac3337ea64eb4cb504ca9af514"
+  ],
+  "edition": "671d08e0886393ca35aa9cbd81c078f6fd25094e57040ec21dc9d4ed29d1eb6b",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Joey Latimer",
+  "credit": "Family Computing · January 1985",
+  "creditNote": "Apple Sampler Library, printed p. 31.",
+  "description": "See the weekday and calendar for a date.",
+  "hint": "Type month, day and year separated by commas, then press Return. Use a year from 1801 through 2399.",
+  "trial": "The calendar correctly placed December 25, 1985 on a Wednesday.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15",
+      "page": 15,
+      "area": [
+        [
+          0.866343,
+          0.274516,
+          0.076954,
+          0.569155
+        ]
+      ],
+      "caption": "One printed strip contains Perpetual Calendar."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "31",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=15"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to Family Computing, January 1985.",
+  "stripHeader": "0000001d07fd50455250455401000000"
+}

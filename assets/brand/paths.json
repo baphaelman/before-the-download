@@ -1,0 +1,954 @@
+[
+  {
+    "path": "/",
+    "route": "home",
+    "head": "metadata/shelf-home.html",
+    "headline": "Software you could hold.",
+    "description": "Run early computer programs from real magazine pages, cassette tapes and records. See how the software got into the machine.",
+    "card": "share/shelf-home-fa881d08d7fc.png"
+  },
+  {
+    "path": "/library/",
+    "route": "library",
+    "head": "metadata/shelf-library.html",
+    "headline": "The library",
+    "description": "Browse 101 programs by title, computer and medium, from a letter writer on a record to a game printed in a magazine.",
+    "card": "share/shelf-library-8cb1d3c170cb.png"
+  },
+  {
+    "path": "/paper/",
+    "route": "paper",
+    "head": "metadata/shelf-paper.html",
+    "headline": "Paper Programs",
+    "description": "Three games share two strips of ink in the May 1986 issue of inCider. See how the Cauzin Softstrip scanner worked, then take a lap in Grand Prix.",
+    "card": "share/shelf-paper-e0fca1e277b6.png"
+  },
+  {
+    "path": "/tapes/",
+    "route": "tapes",
+    "head": "metadata/shelf-tapes.html",
+    "headline": "Cassette Tapes",
+    "description": "Try two Apple II programs from 1979 and explore the pulses that once carried them into a computer.",
+    "card": "share/shelf-tapes-dabf8b74abc8.png"
+  },
+  {
+    "path": "/records/",
+    "route": "flexi",
+    "head": "metadata/shelf-records.html",
+    "headline": "Flexi Discs",
+    "description": "A dress pattern on one side, a letter writer on the other. Explore the record that came with the September 1978 issue of Interface Age.",
+    "card": "share/shelf-records-f302090b22f7.png"
+  },
+  {
+    "path": "/about/",
+    "route": "about",
+    "head": "metadata/shelf-about.html",
+    "headline": "About the museum",
+    "description": "How a misprinted page led to the recovery of two pieces of Macintosh music.",
+    "card": "share/shelf-about-7d2cf4ad1ed0.png"
+  },
+  {
+    "path": "/sources/",
+    "route": "sources",
+    "head": "metadata/shelf-sources.html",
+    "headline": "Sources and credits",
+    "description": "Trace the programs back to the pages, tapes and discs that carried them.",
+    "card": "share/shelf-sources-d9d1bd5698a4.png"
+  },
+  {
+    "path": "/contribute/",
+    "route": "contribute",
+    "head": "metadata/shelf-contribute.html",
+    "headline": "Share a lead",
+    "description": "Help identify a program, a missing recording or another printing. A page number can be enough.",
+    "card": "share/shelf-contribute-89e740dcba24.png"
+  },
+  {
+    "path": "/how-it-works/",
+    "route": "how",
+    "head": "metadata/shelf-how-it-works.html",
+    "headline": "How it works",
+    "description": "Find out why red lettering on a page of Nibble Mac was invisible to the Cauzin Softstrip reader.",
+    "card": "share/shelf-how-it-works-2d405a8d517c.png"
+  },
+  {
+    "path": "/picks/",
+    "route": "library/picks",
+    "head": "metadata/shelf-picks.html",
+    "headline": "Curator’s picks",
+    "description": "Try seven early programs, from a keyboard organ printed in Nibble to a letter writer that came on a magazine record.",
+    "card": "share/shelf-picks-b3bab4b2f0d6.png"
+  },
+  {
+    "path": "/paper/incider-may-1986/",
+    "route": "incider",
+    "head": "metadata/incider-may-1986.html",
+    "headline": "Before Doom, you could scan a John Romero game from a magazine",
+    "description": "Play Bongo’s Bash by John and Ralph Romero, printed in a Cauzin Softstrip ad in the May 1986 issue of inCider, plus eight more Apple II programs.",
+    "card": "share/incider-may-1986-b06a52ec8de9.png"
+  },
+  {
+    "path": "/finds/",
+    "route": "finds",
+    "head": "metadata/shelf-finds.html",
+    "headline": "New finds",
+    "description": "What could you save on a TV recording without knowing it? Three stories about Ceefax, a Dutch audio CD and a knitting machine.",
+    "card": "share/shelf-finds-3223265f59b1.png"
+  },
+  {
+    "path": "/finds/bubbles/",
+    "route": "finds/bubbles",
+    "head": "metadata/shelf-finds-bubbles.html",
+    "headline": "Bubbles on BBC1",
+    "description": "A Christmas toast for the BBC Micro was hiding on Ceefax page 710. See the original pages and watch the recovered greeting.",
+    "card": "share/shelf-finds-bubbles-c421d0ac8b29.png"
+  },
+  {
+    "path": "/finds/stereo/",
+    "route": "finds/stereo",
+    "head": "metadata/shelf-finds-stereo.html",
+    "headline": "A program in each ear",
+    "description": "Hear two introductions at once on a Dutch CD from 1988. Separate the channels, then run the maths lesson on the left or bingo on the right.",
+    "card": "share/shelf-finds-stereo-2b8621bcbb0b.png"
+  },
+  {
+    "path": "/finds/flower/",
+    "route": "finds/flower",
+    "head": "metadata/shelf-finds-flower.html",
+    "headline": "Who told the flower to turn red?",
+    "description": "The 373 holes in a Brother knitting card tell the machine which needles to use. One star in the margin is a message for the person knitting.",
+    "card": "share/shelf-finds-flower-01f14a86e555.png"
+  },
+  {
+    "path": "/programs/add-in-out/",
+    "route": "item/add-in-out",
+    "head": "metadata/add-in-out.html",
+    "headline": "Add In Out",
+    "description": "An update lets BASIC programs call the In & Out extension with a single ampersand.",
+    "card": "share/add-in-out-4e540269c40f.png"
+  },
+  {
+    "path": "/programs/addition/",
+    "route": "item/addition",
+    "head": "metadata/addition.html",
+    "headline": "Addition",
+    "description": "Practice adding columns of digits, including the tricky business of carrying a one.",
+    "card": "share/addition-3a0eb6d576e6.png"
+  },
+  {
+    "path": "/programs/albers/",
+    "route": "item/albers",
+    "head": "metadata/albers.html",
+    "headline": "Albers",
+    "description": "Watch a changing composition of nested colors.",
+    "card": "share/albers-1f17fac6fa10.png"
+  },
+  {
+    "path": "/programs/algebra/",
+    "route": "item/algebra",
+    "head": "metadata/algebra.html",
+    "headline": "Algebra",
+    "description": "Solve equations your own way with the original CBS lesson.",
+    "card": "share/algebra-82d2c627a20d.png"
+  },
+  {
+    "path": "/programs/amazing/",
+    "route": "item/amazing",
+    "head": "metadata/amazing.html",
+    "headline": "Amazing",
+    "description": "Generate a different maze from two dimensions.",
+    "card": "share/amazing-a1e4207a97a6.png"
+  },
+  {
+    "path": "/programs/ant-race/",
+    "route": "item/ant-race",
+    "head": "metadata/ant-race.html",
+    "headline": "Ant Race",
+    "description": "Check the odds in the Antville Times, pick an ant and watch the race across the screen.",
+    "card": "share/ant-race-e791ccecae9c.png"
+  },
+  {
+    "path": "/programs/apple-badminton/",
+    "route": "item/apple-badminton",
+    "head": "metadata/apple-badminton.html",
+    "headline": "Apple Badminton",
+    "description": "Two players use paddle controllers to rally in the finals of the Nibbleton Tournament.",
+    "card": "share/apple-badminton-d2612992a0ec.png"
+  },
+  {
+    "path": "/programs/bar-graph/",
+    "route": "item/bar-graph",
+    "head": "metadata/bar-graph.html",
+    "headline": "Bar Graph",
+    "description": "Draw a bar chart for three months.",
+    "card": "share/bar-graph-a4acaa91e667.png"
+  },
+  {
+    "path": "/programs/beep-customizer/",
+    "route": "item/beep-customizer",
+    "head": "metadata/beep-customizer.html",
+    "headline": "Beep Customizer",
+    "description": "Change the pitch and length of the Apple II beep, listen to it and save your favorite.",
+    "card": "share/beep-customizer-1106b892a2dd.png"
+  },
+  {
+    "path": "/programs/big-zeez/",
+    "route": "item/big-zeez",
+    "head": "metadata/big-zeez.html",
+    "headline": "Big Zeez",
+    "description": "One repeated shape creates the illusion of lines and flat surfaces floating in space.",
+    "card": "share/big-zeez-53f6d5313e10.png"
+  },
+  {
+    "path": "/programs/black-mask/",
+    "route": "item/black-mask",
+    "head": "metadata/black-mask.html",
+    "headline": "Black Mask",
+    "description": "A black mask fills the screen with eyes that dart back and forth and sometimes cross.",
+    "card": "share/black-mask-09325f0ab074.png"
+  },
+  {
+    "path": "/programs/bongo-bash/",
+    "route": "item/bongo-bash",
+    "head": "metadata/bongo-bash.html",
+    "headline": "Bongo Bash",
+    "description": "Guide a gorilla past robots in Bongo’s Bash by John and Ralph Romero. A Cauzin Softstrip ad in inCider carried the game in May 1986.",
+    "card": "share/bongo-bash-bd042933c946.png"
+  },
+  {
+    "path": "/programs/brians-theme/",
+    "route": "item/brians-theme",
+    "head": "metadata/brians-theme.html",
+    "headline": "Brian’s Theme",
+    "description": "A 1979 cassette carried an Apple II light show. Press Return to let the computer draw a new pattern.",
+    "card": "share/brians-theme-92a8821fc460.png"
+  },
+  {
+    "path": "/programs/bubble-sort/",
+    "route": "item/bubble-sort",
+    "head": "metadata/bubble-sort.html",
+    "headline": "Bubble Sort",
+    "description": "Watch an Apple II arrange colors or numbers in order.",
+    "card": "share/bubble-sort-683a5693d798.png"
+  },
+  {
+    "path": "/programs/car-cost/",
+    "route": "item/car-cost",
+    "head": "metadata/car-cost.html",
+    "headline": "Car Cost",
+    "description": "Estimate the cost of running a car.",
+    "card": "share/car-cost-2cd03a5a5903.png"
+  },
+  {
+    "path": "/programs/cash-budget/",
+    "route": "item/cash-budget",
+    "head": "metadata/cash-budget.html",
+    "headline": "Cash Budget",
+    "description": "Plan a small business budget and spot cash shortages across as many as 20 periods.",
+    "card": "share/cash-budget-554499181430.png"
+  },
+  {
+    "path": "/programs/castle-game/",
+    "route": "item/castle-game",
+    "head": "metadata/castle-game.html",
+    "headline": "Castle Game",
+    "description": "Build a castle by identifying shapes or choosing the right formula for each area.",
+    "card": "share/castle-game-29e2ac802c5f.png"
+  },
+  {
+    "path": "/programs/cauzin-demo/",
+    "route": "item/cauzin-demo",
+    "head": "metadata/cauzin-demo.html",
+    "headline": "Cauzin Demo",
+    "description": "Cauzin’s store demo includes eight tiny programs, from a timer to the game Space Pilot.",
+    "card": "share/cauzin-demo-d318658e1536.png"
+  },
+  {
+    "path": "/programs/cider-zap/",
+    "route": "item/cider-zap",
+    "head": "metadata/cider-zap.html",
+    "headline": "Cider Zap",
+    "description": "Inspect a floppy disk one sector at a time, check for damage or recover deleted files.",
+    "card": "share/cider-zap-baf3e9edd4d6.png"
+  },
+  {
+    "path": "/programs/circle/",
+    "route": "item/circle",
+    "head": "metadata/circle.html",
+    "headline": "Circle",
+    "description": "Watch straight lines connecting points around a circle build a string-art pattern.",
+    "card": "share/circle-58ecd194ceb4.png"
+  },
+  {
+    "path": "/programs/codes-master/",
+    "route": "item/codes-master",
+    "head": "metadata/codes-master.html",
+    "headline": "Codes Master",
+    "description": "Shift letters by a number to disguise a message.",
+    "card": "share/codes-master-553c612d8105.png"
+  },
+  {
+    "path": "/programs/color-demosoft/",
+    "route": "item/color-demosoft",
+    "head": "metadata/color-demosoft.html",
+    "headline": "Color Demosoft",
+    "description": "Try Apple’s original color bars, a kaleidoscope and a drawing pad controlled by two paddles.",
+    "card": "share/color-demosoft-af6c6cf64e41.png"
+  },
+  {
+    "path": "/programs/comet-halley/",
+    "route": "item/comet-halley",
+    "head": "metadata/comet-halley.html",
+    "headline": "Comet Halley",
+    "description": "Trace Halley’s orbit and record a 1986 sighting, from sky conditions to brightness.",
+    "card": "share/comet-halley-595b99ec92af.png"
+  },
+  {
+    "path": "/programs/comet-quiz/",
+    "route": "item/comet-quiz",
+    "head": "metadata/comet-quiz.html",
+    "headline": "Comet Quiz",
+    "description": "Each correct answer about comets earns a chance to land a lunar module on the Moon.",
+    "card": "share/comet-quiz-d494666c7297.png"
+  },
+  {
+    "path": "/programs/compuglory/",
+    "route": "item/compuglory",
+    "head": "metadata/compuglory.html",
+    "headline": "Compuglory",
+    "description": "A field of stars and rows of stripes turn into a waving American flag.",
+    "card": "share/compuglory-41b7459dc09c.png"
+  },
+  {
+    "path": "/programs/concentration/",
+    "route": "item/concentration",
+    "head": "metadata/concentration.html",
+    "headline": "Concentration",
+    "description": "Two players match hidden pairs, then solve a math problem to earn full credit.",
+    "card": "share/concentration-a8a15dc3d9bc.png"
+  },
+  {
+    "path": "/programs/hi-res-packer/",
+    "route": "item/demo",
+    "head": "metadata/demo.html",
+    "headline": "Hi-res Packer",
+    "description": "The strip holds the controls for Hi-res Packer. The compressor itself was printed as 780 digits in another magazine. Read both and try a picture.",
+    "card": "share/demo-201101dfebe7.png"
+  },
+  {
+    "path": "/programs/digital-diamond/",
+    "route": "item/digital-diamond",
+    "head": "metadata/digital-diamond.html",
+    "headline": "Digital Diamond",
+    "description": "Pick the next batter in a baseball game.",
+    "card": "share/digital-diamond-cdfe670f85e6.png"
+  },
+  {
+    "path": "/programs/dino-math/",
+    "route": "item/dino-math",
+    "head": "metadata/dino-math.html",
+    "headline": "Dino Math",
+    "description": "Count dinosaurs or use them to practice addition and subtraction.",
+    "card": "share/dino-math-e77bee555bd2.png"
+  },
+  {
+    "path": "/programs/disk-doctor/",
+    "route": "item/disk-doctor",
+    "head": "metadata/disk-doctor.html",
+    "headline": "Disk Doctor",
+    "description": "Examine the contents of a floppy disk and try to recover deleted files.",
+    "card": "share/disk-doctor-07d347f9e2e0.png"
+  },
+  {
+    "path": "/programs/ecto-blaster/",
+    "route": "item/ecto-blaster",
+    "head": "metadata/ecto-blaster.html",
+    "headline": "Ecto Blaster",
+    "description": "Drive off the ghosts invading your home with the keyboard or a joystick.",
+    "card": "share/ecto-blaster-b9bf20748a55.png"
+  },
+  {
+    "path": "/programs/electric-abacus/",
+    "route": "item/electric-abacus",
+    "head": "metadata/electric-abacus.html",
+    "headline": "Electric Abacus",
+    "description": "Watch beads move across an abacus as you add, subtract, multiply or divide.",
+    "card": "share/electric-abacus-47d07fa5fcae.png"
+  },
+  {
+    "path": "/programs/fastermind/",
+    "route": "item/fastermind",
+    "head": "metadata/fastermind.html",
+    "headline": "Fastermind",
+    "description": "Crack a four-digit code in eight guesses, keeping an eye out for repeated digits.",
+    "card": "share/fastermind-11f10f293810.png"
+  },
+  {
+    "path": "/programs/flash-math/",
+    "route": "item/flash-math",
+    "head": "metadata/flash-math.html",
+    "headline": "Flash Math",
+    "description": "Choose a number range and a time limit, then practice with flashcards or take a quiz.",
+    "card": "share/flash-math-71325ad7ff31.png"
+  },
+  {
+    "path": "/programs/automated-dress-pattern/",
+    "route": "item/floppy-dress",
+    "head": "metadata/floppy-dress.html",
+    "headline": "The Automated Dress Pattern",
+    "description": "Read the magazine pages and load Apple Integer BASIC to print a dress pattern made of letters and punctuation.",
+    "card": "share/floppy-dress-77e1cd640bac.png"
+  },
+  {
+    "path": "/programs/writing-letters/",
+    "route": "item/floppy-letters",
+    "head": "metadata/floppy-letters.html",
+    "headline": "A Program for Writing Letters",
+    "description": "Change a name and watch a Z80 write a greeting. The 669 bytes on page 94 of Interface Age match the program on side two of the record.",
+    "card": "share/floppy-letters-dfc14c76b259.png"
+  },
+  {
+    "path": "/programs/golden-days/",
+    "route": "item/golden-days",
+    "head": "metadata/golden-days.html",
+    "headline": "Golden Days",
+    "description": "Enter a birthday to chart a month of supposed physical, emotional and mental cycles.",
+    "card": "share/golden-days-da8e2d6780af.png"
+  },
+  {
+    "path": "/programs/grand-prix/",
+    "route": "item/grand-prix",
+    "head": "metadata/grand-prix.html",
+    "headline": "Grand Prix",
+    "description": "Change gears and brake for the bends in an Apple II race hidden across two printed barcodes.",
+    "card": "share/grand-prix-8c4fbcfd1f63.png"
+  },
+  {
+    "path": "/programs/hammurabi/",
+    "route": "item/hammurabi",
+    "head": "metadata/hammurabi.html",
+    "headline": "Hammurabi",
+    "description": "Buy land and grow enough grain to feed a city.",
+    "card": "share/hammurabi-a999f9d1341b.png"
+  },
+  {
+    "path": "/programs/happy-birthday/",
+    "route": "item/happy-birthday",
+    "head": "metadata/happy-birthday.html",
+    "headline": "Happy Birthday",
+    "description": "Set a name to the tune of Happy Birthday and choose how the letters appear.",
+    "card": "share/happy-birthday-483a58425edf.png"
+  },
+  {
+    "path": "/programs/heading/",
+    "route": "item/heading",
+    "head": "metadata/heading.html",
+    "headline": "Heading",
+    "description": "Replace the standard Disk Volume heading in an Apple DOS disk catalog with your own.",
+    "card": "share/heading-1793a9c84f5a.png"
+  },
+  {
+    "path": "/programs/home-on-the-range/",
+    "route": "item/home-on-range",
+    "head": "metadata/home-on-range.html",
+    "headline": "Home on the Range",
+    "description": "Hear the Apple II play Home on the Range, one note at a time.",
+    "card": "share/home-on-range-eb7c3853c7c4.png"
+  },
+  {
+    "path": "/programs/hour-glass/",
+    "route": "item/hour-glass",
+    "head": "metadata/hour-glass.html",
+    "headline": "Hour Glass",
+    "description": "Choose a desert and start a sand timer.",
+    "card": "share/hour-glass-a03f760fc7ce.png"
+  },
+  {
+    "path": "/programs/i-ching/",
+    "route": "item/i-ching",
+    "head": "metadata/i-ching.html",
+    "headline": "I Ching",
+    "description": "Each keypress simulates six coin tosses and displays the results as colored bars.",
+    "card": "share/i-ching-6a2f1c2cffdd.png"
+  },
+  {
+    "path": "/programs/jumble/",
+    "route": "item/jumble",
+    "head": "metadata/jumble.html",
+    "headline": "Jumble",
+    "description": "Unscramble a word while the clock runs.",
+    "card": "share/jumble-93f90b6beccf.png"
+  },
+  {
+    "path": "/programs/jumping-fallout/",
+    "route": "item/jumping-fallout",
+    "head": "metadata/jumping-fallout.html",
+    "headline": "Jumping Fallout",
+    "description": "Shift a row to move through the numbered levels.",
+    "card": "share/jumping-fallout-a6be96355440.png"
+  },
+  {
+    "path": "/programs/kaleidoscope/",
+    "route": "item/kaleidoscope",
+    "head": "metadata/kaleidoscope.html",
+    "headline": "Kaleidoscope",
+    "description": "A tiny program that draws an ever-changing quilt.",
+    "card": "share/kaleidoscope-c74d698d6bb4.png"
+  },
+  {
+    "path": "/programs/kentucky-derby/",
+    "route": "item/kentucky-derby",
+    "head": "metadata/kentucky-derby.html",
+    "headline": "Kentucky Derby",
+    "description": "Take turns picking horses at a text-based race meeting.",
+    "card": "share/kentucky-derby-cf930be442ac.png"
+  },
+  {
+    "path": "/programs/ladybug/",
+    "route": "item/ladybug",
+    "head": "metadata/ladybug.html",
+    "headline": "Ladybug",
+    "description": "Steer a ladybug with the keyboard or joystick to draw a trail of color.",
+    "card": "share/ladybug-cf3072fd02f8.png"
+  },
+  {
+    "path": "/programs/loan-reduction/",
+    "route": "item/loan-reduction",
+    "head": "metadata/loan-reduction.html",
+    "headline": "Loan Reduction",
+    "description": "Compare monthly payments for five loan amounts at a range of interest rates.",
+    "card": "share/loan-reduction-5f69c49c5ee6.png"
+  },
+  {
+    "path": "/programs/love/",
+    "route": "item/love",
+    "head": "metadata/love.html",
+    "headline": "Love",
+    "description": "Your message repeats across the paper. The gaps spell out Robert Indiana’s LOVE.",
+    "card": "share/love-92335819bb05.png"
+  },
+  {
+    "path": "/programs/lunatic/",
+    "route": "item/lunatic",
+    "head": "metadata/lunatic.html",
+    "headline": "Lunatic",
+    "description": "Use a joystick to bring a lunar lander down gently in the middle of a landing pad.",
+    "card": "share/lunatic-76d0899b56f9.png"
+  },
+  {
+    "path": "/programs/modem-battleship/",
+    "route": "item/m-battleship",
+    "head": "metadata/m-battleship.html",
+    "headline": "Modem Battleship",
+    "description": "In Modem Battleship, two Apple IIs exchange shots over a phone line. Here the link stays inside this tab. Two players take turns on one screen.",
+    "card": "share/m-battleship-60e1cd31a164.png"
+  },
+  {
+    "path": "/programs/mailing-list/",
+    "route": "item/mailing-list",
+    "head": "metadata/mailing-list.html",
+    "headline": "Mailing List",
+    "description": "Keep an address book on disk, update entries and print addresses on envelopes.",
+    "card": "share/mailing-list-8a423940b758.png"
+  },
+  {
+    "path": "/programs/marble-mania/",
+    "route": "item/marble-mania",
+    "head": "metadata/marble-mania.html",
+    "headline": "Marble Mania",
+    "description": "Jump marbles over one another until a single marble remains in the center.",
+    "card": "share/marble-mania-d78604f0f42f.png"
+  },
+  {
+    "path": "/programs/masterguess/",
+    "route": "item/masterguess",
+    "head": "metadata/masterguess.html",
+    "headline": "MasterGuess",
+    "description": "Crack a hidden pattern of five pegs, or set a pattern and let the Macintosh try to guess it.",
+    "card": "share/masterguess-606bfaead39c.png"
+  },
+  {
+    "path": "/programs/menumaker/",
+    "route": "item/menumaker",
+    "head": "metadata/menumaker.html",
+    "headline": "Menumaker",
+    "description": "Turn titles on a floppy disk into a menu and launch them by letter.",
+    "card": "share/menumaker-2379e44faa96.png"
+  },
+  {
+    "path": "/programs/moire/",
+    "route": "item/moire",
+    "head": "metadata/moire.html",
+    "headline": "Moire",
+    "description": "Fans of colored lines overlap to create rippling patterns like watered silk.",
+    "card": "share/moire-c623a40264a4.png"
+  },
+  {
+    "path": "/programs/mouse-busters/",
+    "route": "item/mouse-busters",
+    "head": "metadata/mouse-busters.html",
+    "headline": "Mouse Busters",
+    "description": "Steer a snake to catch ten mice in one game and dodge mousetraps in another.",
+    "card": "share/mouse-busters-b07ac2ef4917.png"
+  },
+  {
+    "path": "/programs/mugwump/",
+    "route": "item/mugwump",
+    "head": "metadata/mugwump.html",
+    "headline": "Mugwump",
+    "description": "Find four creatures hidden on a ten-by-ten grid.",
+    "card": "share/mugwump-cdf47d8aa0dd.png"
+  },
+  {
+    "path": "/programs/music-composer/",
+    "route": "item/music-composer",
+    "head": "metadata/music-composer.html",
+    "headline": "Music Composer",
+    "description": "Play three octaves of music on three rows of the Apple II keyboard.",
+    "card": "share/music-composer-1bda47a9a974.png"
+  },
+  {
+    "path": "/programs/one-liners/",
+    "route": "item/one-liners",
+    "head": "metadata/one-liners.html",
+    "headline": "One Liners",
+    "description": "Eight contest winners each fit a program on one line, from an alarm timer to a game.",
+    "card": "share/one-liners-b6b52f55cdc6.png"
+  },
+  {
+    "path": "/programs/organ-apple/",
+    "route": "item/organ-apple",
+    "head": "metadata/organ-apple.html",
+    "headline": "Organ Apple",
+    "description": "Play a two-row organ on your keyboard. The program came from a barcode in the May 1986 issue of Nibble.",
+    "card": "share/organ-apple-cbf2d6266b68.png"
+  },
+  {
+    "path": "/programs/orrery/",
+    "route": "item/orrery",
+    "head": "metadata/orrery.html",
+    "headline": "Orrery",
+    "description": "Choose a date and a range of planets to see how their positions change over time.",
+    "card": "share/orrery-1fb4150cb4a3.png"
+  },
+  {
+    "path": "/programs/paint-brush/",
+    "route": "item/paint-brush",
+    "head": "metadata/paint-brush.html",
+    "headline": "Paint Brush",
+    "description": "Move a brush around a 40 × 40 grid and paint with 16 colors.",
+    "card": "share/paint-brush-937d2bb9339e.png"
+  },
+  {
+    "path": "/programs/perpetual-calendar/",
+    "route": "item/perpetual-calendar",
+    "head": "metadata/perpetual-calendar.html",
+    "headline": "Perpetual Calendar",
+    "description": "See the weekday and calendar for a date.",
+    "card": "share/perpetual-calendar-113860d2c513.png"
+  },
+  {
+    "path": "/programs/polar-coords/",
+    "route": "item/polar-coords",
+    "head": "metadata/polar-coords.html",
+    "headline": "Polar Coords",
+    "description": "Turn trigonometry into drawings of hearts, roses and four-leaf clovers.",
+    "card": "share/polar-coords-3ceb9ef76379.png"
+  },
+  {
+    "path": "/programs/polar-hex-sign/",
+    "route": "item/polar-hex-sign",
+    "head": "metadata/polar-hex-sign.html",
+    "headline": "Polar Hex Sign",
+    "description": "Circles and looping figure eights form a pattern inspired by Pennsylvania Dutch hex signs.",
+    "card": "share/polar-hex-sign-212a67b16808.png"
+  },
+  {
+    "path": "/programs/poster-printer/",
+    "route": "item/poster-printer",
+    "head": "metadata/poster-printer.html",
+    "headline": "Poster Printer",
+    "description": "Turn a short message into a poster by stretching the letters taller or wider.",
+    "card": "share/poster-printer-455c0bc73bea.png"
+  },
+  {
+    "path": "/programs/pyramid/",
+    "route": "item/pyramid",
+    "head": "metadata/pyramid.html",
+    "headline": "Pyramid",
+    "description": "Watch a pyramid turn in three dimensions as the computer hides the edges at the back.",
+    "card": "share/pyramid-80a94993b59c.png"
+  },
+  {
+    "path": "/programs/r-for-red/",
+    "route": "item/r-for-red",
+    "head": "metadata/r-for-red.html",
+    "headline": "R For Red",
+    "description": "Repeat a growing sequence of colored flashes, each paired with its own musical note.",
+    "card": "share/r-for-red-faf07fdd19d6.png"
+  },
+  {
+    "path": "/programs/red-to-blue/",
+    "route": "item/red2blue",
+    "head": "metadata/red2blue.html",
+    "headline": "Red to Blue",
+    "description": "An Apple text file could arrive on a PC as one long line. This 562-byte utility fixed the missing line breaks.",
+    "card": "share/red2blue-3b521a25406e.png"
+  },
+  {
+    "path": "/programs/robot-minefield/",
+    "route": "item/robot-minefield",
+    "head": "metadata/robot-minefield.html",
+    "headline": "Robot Minefield",
+    "description": "Move through a minefield while evading robots.",
+    "card": "share/robot-minefield-b96ceae1e70c.png"
+  },
+  {
+    "path": "/programs/rotating-fan/",
+    "route": "item/rotating-fan",
+    "head": "metadata/rotating-fan.html",
+    "headline": "Rotating Fan",
+    "description": "Lines sweep across the screen in a fan of randomly sized and colored segments.",
+    "card": "share/rotating-fan-5a88490664a7.png"
+  },
+  {
+    "path": "/programs/scramble/",
+    "route": "item/scramble",
+    "head": "metadata/scramble.html",
+    "headline": "Scramble",
+    "description": "Slide fifteen numbered tiles back into order and see how many moves it takes.",
+    "card": "share/scramble-8ee321be47dd.png"
+  },
+  {
+    "path": "/programs/scroll-demo/",
+    "route": "item/scroll-demo",
+    "head": "metadata/scroll-demo.html",
+    "headline": "Scroll Demo",
+    "description": "See how the Apple II can slide a whole screen of text down, left or right.",
+    "card": "share/scroll-demo-482542bfbca6.png"
+  },
+  {
+    "path": "/programs/sheep-station/",
+    "route": "item/sheep-station",
+    "head": "metadata/sheep-station.html",
+    "headline": "Sheep Station",
+    "description": "Manage a farm’s land, sheep, grain and cash.",
+    "card": "share/sheep-station-6bb6afd92026.png"
+  },
+  {
+    "path": "/programs/slinky/",
+    "route": "item/slinky",
+    "head": "metadata/slinky.html",
+    "headline": "Slinky",
+    "description": "Lines join random dots, then pull them toward one point in a spring-like animation.",
+    "card": "share/slinky-21f75bd80734.png"
+  },
+  {
+    "path": "/programs/snowflake/",
+    "route": "item/snowflake",
+    "head": "metadata/snowflake.html",
+    "headline": "Snowflake",
+    "description": "A single square spun at different sizes creates four colorful snowflake designs.",
+    "card": "share/snowflake-d6bbd3dc1b55.png"
+  },
+  {
+    "path": "/programs/softball-stats/",
+    "route": "item/softball-stats",
+    "head": "metadata/softball-stats.html",
+    "headline": "Softball Stats",
+    "description": "Enter a team’s results after each game and print batting and fielding averages.",
+    "card": "share/softball-stats-f58f1a495693.png"
+  },
+  {
+    "path": "/programs/sound-of-pascal/",
+    "route": "item/sound-of-pascal",
+    "head": "metadata/sound-of-pascal.html",
+    "headline": "The Sound of Pascal",
+    "description": "Hear two pieces of music recovered from four strips of ink in MacUser, including Bach’s Crab Canon.",
+    "card": "share/sound-of-pascal-ff3da83166a7.png"
+  },
+  {
+    "path": "/programs/speed-drills/",
+    "route": "item/speed-drills",
+    "head": "metadata/speed-drills.html",
+    "headline": "Speed Drills",
+    "description": "Set a time limit for each math problem and decide how close an estimate must be.",
+    "card": "share/speed-drills-91c0ef39a6a0.png"
+  },
+  {
+    "path": "/programs/spinner-demo-1/",
+    "route": "item/spinner-demo1",
+    "head": "metadata/spinner-demo1.html",
+    "headline": "Spinner Demo1",
+    "description": "Send a message spinning around the edges of the screen like a theater marquee.",
+    "card": "share/spinner-demo1-6c798aade014.png"
+  },
+  {
+    "path": "/programs/stack-attack/",
+    "route": "item/stack-attack",
+    "head": "metadata/stack-attack.html",
+    "headline": "Stack Attack",
+    "description": "Beat the computer to four in a row on a stack of four game boards.",
+    "card": "share/stack-attack-a1a7509d8880.png"
+  },
+  {
+    "path": "/programs/starwatch/",
+    "route": "item/starwatch",
+    "head": "metadata/starwatch.html",
+    "headline": "Starwatch",
+    "description": "Follow Halley’s Comet through the constellations and test how many you can recognize.",
+    "card": "share/starwatch-3cd102ae1798.png"
+  },
+  {
+    "path": "/programs/sunrise/",
+    "route": "item/sunrise",
+    "head": "metadata/sunrise.html",
+    "headline": "Sunrise",
+    "description": "Choose a location and starting date to make a table of sunrise and sunset times.",
+    "card": "share/sunrise-99ba106c85f0.png"
+  },
+  {
+    "path": "/programs/surface-plane/",
+    "route": "item/surface-plane",
+    "head": "metadata/surface-plane.html",
+    "headline": "Surface Plane",
+    "description": "A flat vertical sheet slices through a curved surface in a three-dimensional drawing.",
+    "card": "share/surface-plane-d939d342dd37.png"
+  },
+  {
+    "path": "/programs/switch/",
+    "route": "item/switch",
+    "head": "metadata/switch.html",
+    "headline": "Switch",
+    "description": "On an early Macintosh, quitting a program usually brought back the Finder desktop. Switch let you pick another application to open instead.",
+    "card": "share/switch-09828b969467.png"
+  },
+  {
+    "path": "/programs/telephone-suite/",
+    "route": "item/telephone-suite",
+    "head": "metadata/telephone-suite.html",
+    "headline": "Telephone suite",
+    "description": "Keep an address book, print a list and see how a modem would dial. Only fictional contacts are needed. Nothing calls out.",
+    "card": "share/telephone-suite-101b82f96f37.png"
+  },
+  {
+    "path": "/programs/telephones/",
+    "route": "item/telephones",
+    "head": "metadata/telephones.html",
+    "headline": "Telephones",
+    "description": "Find words hidden in a seven-digit phone number or turn a word into a number.",
+    "card": "share/telephones-396675e0954b.png"
+  },
+  {
+    "path": "/programs/temperature/",
+    "route": "item/temperature",
+    "head": "metadata/temperature.html",
+    "headline": "Temperature",
+    "description": "Convert temperatures between four scales.",
+    "card": "share/temperature-7d8558ae8af4.png"
+  },
+  {
+    "path": "/programs/the-monster-in-the-marsh/",
+    "route": "item/the-monster-in-the-marsh",
+    "head": "metadata/the-monster-in-the-marsh.html",
+    "headline": "The Monster in the Marsh",
+    "description": "Get out of the marsh before the monster catches you.",
+    "card": "share/the-monster-in-the-marsh-b0da4ae00ed6.png"
+  },
+  {
+    "path": "/programs/tiny-typer/",
+    "route": "item/tiny-typer",
+    "head": "metadata/tiny-typer.html",
+    "headline": "Tiny Typer",
+    "description": "Write, edit and print a document with a compact text editor built around single-letter commands.",
+    "card": "share/tiny-typer-d626a610cc42.png"
+  },
+  {
+    "path": "/programs/tornado/",
+    "route": "item/tornado",
+    "head": "metadata/tornado.html",
+    "headline": "Tornado",
+    "description": "Catch three chickens in a basket and get them to the barn before the tornado arrives.",
+    "card": "share/tornado-e9a51418418e.png"
+  },
+  {
+    "path": "/programs/tower-puzzle/",
+    "route": "item/tower-puzzle",
+    "head": "metadata/tower-puzzle.html",
+    "headline": "Tower Puzzle",
+    "description": "Move a tower of rings between three posts without placing a larger ring on a smaller one.",
+    "card": "share/tower-puzzle-562179f61ba5.png"
+  },
+  {
+    "path": "/programs/triangle/",
+    "route": "item/triangle",
+    "head": "metadata/triangle.html",
+    "headline": "Triangle",
+    "description": "Choose a color and decide how tightly each new triangle spirals inside the last.",
+    "card": "share/triangle-f9d0b099f182.png"
+  },
+  {
+    "path": "/programs/tv-plot/",
+    "route": "item/tv-plot",
+    "head": "metadata/tv-plot.html",
+    "headline": "TV Plot",
+    "description": "Generate the premise for an improbable TV show.",
+    "card": "share/tv-plot-a54314d27e22.png"
+  },
+  {
+    "path": "/programs/typeright/",
+    "route": "item/typeright",
+    "head": "metadata/typeright.html",
+    "headline": "Typeright",
+    "description": "Hit the matching key before each falling letter reaches the bottom of the screen.",
+    "card": "share/typeright-633349d9f4e6.png"
+  },
+  {
+    "path": "/programs/typing-trainer/",
+    "route": "item/typing-trainer",
+    "head": "metadata/typing-trainer.html",
+    "headline": "Typing Trainer",
+    "description": "Type each letter to clear it from the screen before the line of letters grows.",
+    "card": "share/typing-trainer-f278b051bc9a.png"
+  },
+  {
+    "path": "/programs/vortex/",
+    "route": "item/vortex",
+    "head": "metadata/vortex.html",
+    "headline": "Vortex",
+    "description": "One shape turns, grows and shrinks to create the illusion of a swirling whirlpool.",
+    "card": "share/vortex-de83a6e26250.png"
+  },
+  {
+    "path": "/programs/word-search/",
+    "route": "item/word-search",
+    "head": "metadata/word-search.html",
+    "headline": "Word Search",
+    "description": "Choose a grid size and supply a list of words to hide in a word-search puzzle.",
+    "card": "share/word-search-d7f1b2e603a3.png"
+  },
+  {
+    "path": "/programs/sound-of-pascal/december-1986/",
+    "route": "item/sound-of-pascal/reprint",
+    "head": "metadata/sound-of-pascal-reprint.html",
+    "headline": "The Sound of Pascal",
+    "description": "See the upside-down December reprint and hear the music recovered using both issues of MacUser.",
+    "card": "share/sound-of-pascal-reprint-ad73098213cf.png"
+  },
+  {
+    "path": "/programs/red-to-blue/august-1986/",
+    "route": "item/red2blue/reprint",
+    "head": "metadata/red2blue-reprint.html",
+    "headline": "Red to Blue",
+    "description": "The August 1986 issue of BYTE reprinted the same 562-byte utility for restoring line breaks in Apple II text on a PC.",
+    "card": "share/red2blue-reprint-403062878172.png"
+  },
+  {
+    "path": "/programs/grand-prix/strip-2/",
+    "route": "item/grand-prix/2",
+    "head": "metadata/grand-prix-strip-2.html",
+    "headline": "Grand Prix",
+    "description": "The word OVER starts on one barcode and ends on another. Open Grand Prix at the second strip.",
+    "card": "share/grand-prix-strip-2-c7d944576ab5.png"
+  }
+]

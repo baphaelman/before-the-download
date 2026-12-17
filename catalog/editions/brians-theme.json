@@ -1,0 +1,26 @@
+{
+  "id": "brians-theme",
+  "title": "Brian’s Theme",
+  "platform": "Apple II",
+  "category": "Art",
+  "medium": "cassette",
+  "source": "The Apple Tapes · Apple II Plus",
+  "url": "https://www.brutaldeluxe.fr/projects/cassettes/apple/apple_theappletapes_appleiiplus_manual.pdf#page=6",
+  "author": "Brian Howard",
+  "dated": {
+    "label": "Cassette",
+    "year": 1979
+  },
+  "dateNote": "The label carries a 1979 copyright. The Apple II Plus manual credits Brian Howard.",
+  "programHashes": [
+    "20de7ab2a1e03d5eb894f62d08b7e143ee997096557370c8e10a1cd412650bbd"
+  ],
+  "edition": "701c4eb873f199f2fc0a23e0fb46cfbf67a1dc2514b50b0a7984b0d346168eab",
+  "diskMatch": true,
+  "permission": "catalog",
+  "status": "trial",
+  "player": "graphics",
+  "description": "Watch fine lines cross and form patterns of color. The Apple II picks a new center for each drawing.",
+  "hint": "Press Return to draw. Esc stops the demonstration.",
+  "trial": "Both copies on the cassette passed their checksums. All 1,161 program bytes and the length matched the August 1980 DOS 3.3 System Master."
+}

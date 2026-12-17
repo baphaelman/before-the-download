@@ -1,0 +1,45 @@
+name: Share a printed program
+description: Point to a barcode, another printing or an independent copy of a program.
+title: "[Find] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [collection](https://baphaelman.github.io/paper-programs/#collection) first. A reprint may be just as useful as a new find. A different copy can fill in a damaged section.
+
+        This report is public. Link to a public source or describe the printed copy. Leave out personal information, access tokens and file attachments.
+  - type: input
+    id: program
+    attributes:
+      label: Program or page title
+      description: A heading above the barcode is enough if you cannot identify the program.
+      placeholder: "The Sound of Pascal"
+    validations:
+      required: true
+  - type: input
+    id: publication
+    attributes:
+      label: Publication and date or issue
+      placeholder: "MacUser, October 1986"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where on the page?
+      description: The printed page and PDF page may differ. Give either, both or the name of a disk or folder.
+      placeholder: "Printed page 163, PDF page 171, four tall strips on the right"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public archive or publisher link
+      description: A direct link to the issue or page is ideal. Leave this blank if your only copy is on paper.
+      placeholder: "https://vintageapple.org/macuser/pdf/MacUser_8610_October_1986.pdf#page=171"
+  - type: textarea
+    id: clues
+    attributes:
+      label: What stands out?
+      description: A computer model, author’s name, missing edge or reference to a reprint can help.
+      placeholder: "The December issue mentions a printing problem. Its strips run upside down."

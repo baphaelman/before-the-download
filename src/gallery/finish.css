@@ -1,0 +1,133 @@
+.typeInSample{display:none}
+.fromPress .dateline{font:600 clamp(11px,1.1cqw,15px)/1.2 var(--mono);height:auto}
+.fromPress .coverType{font:400 6.62cqw/.925 var(--serif);letter-spacing:-.057em;margin:.23em 0 .18em -.04em;height:auto}
+.fromPress .coverType em,.fromPress .coverType .leadB em{font:italic 1em/.925 var(--serif);letter-spacing:-.05em}
+.fromPress .deckText{display:grid;margin:0 0 1.35cqw;min-height:0}
+.fromPress .deckText p{font:450 clamp(16px,1.38vw,21px)/1.43 var(--sans);letter-spacing:-.014em;grid-area:1/1;max-width:47ch}
+.fromPress .deckText p[hidden]{display:block!important;visibility:hidden}
+.fromPress .featureActions{justify-content:start;gap:2cqw}
+.fromPress .featureActions a,.fromPress .featureActions button{font-size:clamp(14px,1.29cqw,18px);min-height:47px;white-space:nowrap}
+.fromPress .listenCover{padding:0}
+.fromPress .listenCover b{min-width:7.6em;font-weight:640}
+.fromPress .listenCover span{width:2.1em;height:2.1em;flex:none}
+.fromPress .runCover{color:#fffbec;background:#b33018;border:1px solid #752616;box-shadow:2px 2px #e5a333;border-radius:2px}
+.fromPress .runCover:hover{background:var(--ink)}
+.fromPress .flipper{padding:0;min-height:43px;margin-top:1.5cqw}
+.fromPress .flipper button{height:42px;white-space:nowrap}
+.fromPress .flipper button span{padding-top:1px}
+.fromPress .flipper button[aria-pressed=true]{color:var(--rubric)}
+.fromPress .flipper button[aria-pressed=true] span{background:var(--rubric);border-color:var(--rubric)}
+.listenCover[aria-pressed=true] span{background:var(--rust)}
+.fromPress .ticket b span{font-family:Georgia,serif}
+.fromPress .ticket{font-family:anton,Impact,sans-serif}
+.fromPress .coverPhoto .grooveArt{left:42%;width:53.8%;top:24%}
+.fromPress .coverPhoto .sheetBehind{left:6.4%}
+.fromPress .coverPhoto .ticket{top:1%;right:2.1%}
+.grooveTitle .dateline,.grooveTitle .dateline b{font:600 clamp(11px,1.13vw,15px)/1.2 var(--mono)}
+.grooveTitle h1,.room .discEntry h2,.quoteIntro h2{font-family:var(--serif);letter-spacing:-.045em}
+.grooveTitle h1{font-size:clamp(33px,4vw,61px)}
+#groove .discSource button,#groove .drs button,.sideRack,.sideRack a,.basicDesk button{border-radius:1px}
+#groove .plateHead b,#groove .recordPlace,#groove .recordTime{font-weight:500}
+.solid:hover,.runCover:hover{color:#fff}
+#groove .selectors button{white-space:nowrap}
+#groove .fieldNotes p,#groove .pulseStudy p,.room .discEntry p{font:450 clamp(15px,1.22vw,19px)/1.48 var(--sans);color:#44413b;letter-spacing:-.01em}
+#groove .fieldNotes .creditLine{font:500 13px/1.4 var(--mono)}
+#groove .fieldNotes h2,#groove .pulseStudy h2{font-size:clamp(28px,2.6vw,41px);letter-spacing:-.043em}
+#groove .drs .drsChoose select{appearance:auto;padding-right:3px;background-image:none}
+#groove .drs .drsTip{font:470 15px/1.37 var(--sans)}
+#groove .recordSound select,#groove .cmd,#groove .addressNo{appearance:auto;background-image:none;min-width:0}
+#groove select:disabled{background-image:none}
+#groove .recordSound select:disabled{appearance:none}
+#groove .ruExamples button,#groove .ruButtons button{padding-inline:6px}
+#groove .sideRack a{white-space:nowrap}
+#groove .sideRack a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:3px}
+#groove .mailInputs,#groove .mailChoice{grid-template-columns:repeat(2,minmax(0,1fr))}
+#groove .typed{white-space:pre-wrap}
+#groove .caseHead button{flex:none}
+#groove .plateHead b,.grooveTitle>div,#groove .recordPlace,.discEntry>*{min-width:0}
+#groove .workstation .mailDesk textarea{height:8.1em}
+#groove .mailDesk{font-family:var(--sans)}
+#groove .mailInputs textarea{font-family:var(--mono);font-weight:400}
+#groove .ruExamples button{white-space:normal}
+#groove .drsBar .drsProgress{letter-spacing:0}
+#groove .fieldNotes a{font-weight:590}
+#groove .selectors button,#groove .plateHead button{font-size:13px}
+#groove .recordSound label,#groove .caseHead strong{text-align:left}
+#groove .pulseStudy .scanQuote{font-weight:590}
+.showRecord{background:#e2b762}.showRecord img{width:auto;transform:rotate(-6deg);filter:brightness(1.6)}
+.fromPress .leadArticle .coverType span[hidden]{display:none!important}
+#groove .vinylSpread .drs .drsStage{border-radius:1px}
+#groove .mailDesk .stamp,#groove .mailDesk .saveMail{letter-spacing:0}
+#groove .vinylSpread .caseHead strong{font-weight:500}
+#groove .caseHead button,.discSource .plateHead button,#groove .recordSound button{font-size:13px}
+#groove .dateline{letter-spacing:.02em}
+@media(max-width:1100px){
+ .fromPress .featureActions .runCover{padding-inline:10px}
+ .fromPress .flipper>span{display:none}
+ .fromPress .flipper{gap:20px}
+ .fromPress .leadArticle .deckText p{font-size:15px}
+ .fromPress .featureActions{gap:15px}
+ .fromPress .dateline{letter-spacing:0}
+ .topMuseum .mastName{width:clamp(200px,24.6vw,272px)}
+ .sideRack a{min-width:96px;padding:7px;font-size:13px}
+ #groove .ruExamples{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr)}
+}
+@media(min-width:701px) and (max-width:867px){
+ .topMuseum .mastName{width:24vw}
+ .fromPress .featureActions .listenCover small{display:none}
+ .fromPress .featureActions .runCover,.fromPress .featureActions .listenCover{font-size:13px;gap:5px}
+ .fromPress .featureActions .listenCover b{min-width:7.3em}
+ .fromPress .featureActions{gap:10px}
+ .fromPress .flipper{justify-content:space-between;gap:4px}
+ .fromPress .dateline{font-size:10px}
+}
+@media(max-width:750px){
+ .sideRack a{font-size:clamp(11px,3.2vw,14px);min-width:0;padding:3px}
+ .grooveTitle .dateline{font-size:10.5px}
+ .grooveTitle h1{font-size:clamp(30px,8.4vw,41px)}
+ #groove .vinylSpread{grid-template-columns:minmax(0,1fr)}
+ .discEntry h2{overflow-wrap:anywhere}
+ #groove .vinylSpread .recordSound label{font-weight:500}
+ #groove .selectors button{font-size:12px;padding:7px}
+ .topMuseum .mastName{width:min(63vw,300px)}
+}
+@media(min-width:701px) and (max-width:750px){.topMuseum .mastName{width:24vw}}
+@media(max-width:700px){
+ .frontStory{grid-template-columns:1fr;gap:21px}
+ .fromPress .leadArticle{padding-right:0}
+ .fromPress .dateline{font-size:clamp(10px,3cqw,13px)}
+ .fromPress .coverType{font-size:13.6cqw}
+ .fromPress .leadArticle .deckText p{font-size:clamp(16px,4cqw,18px)}
+ .fromPress .leadArticle .deckText{margin:0 0 18px}
+ .fromPress .featureActions{justify-content:space-between;gap:6px}
+ .fromPress .flipper{margin-top:18px;justify-content:space-around;gap:7px}
+ .fromPress .featureActions a,.fromPress .featureActions button{font-size:clamp(13px,3.85cqw,16px)}
+ .fromPress .flipper button{font-size:clamp(13px,3.8cqw,16px)}
+ .fromPress .featureActions .runCover{min-width:43%;gap:6px}
+ #groove .grooveTitle{padding-top:4px}
+ #groove .fieldNotes h2,#groove .pulseStudy h2{font-size:30px}
+ #groove .drs .drsTip{min-height:5.5em}
+ .introCopy .entryBtns .solid{white-space:nowrap}
+ .sift select, #leadForm select{appearance:auto;background-image:none;padding-inline:6px}
+}
+@media(max-width:430px){
+ .fromPress .featureActions .listenCover small{display:none}
+ .fromPress .featureActions .listenCover span{height:1.95em;width:1.95em}
+ .fromPress .featureActions .runCover{padding-inline:7px}
+ .introCopy .entryBtns{gap:14px}
+ .introCopy .entryBtns .solid{padding-inline:10px}
+ #groove .plateHead b{font-size:10px;letter-spacing:.01em}
+ .plateHead .openScan{padding:5px}
+ .sideRack a{letter-spacing:-.03em}
+}
+@media(max-width:370px){
+ #groove .mailInputs,#groove .mailChoice{grid-template-columns:minmax(0,1fr)}
+ #groove .grooveTitle .dateline{font-size:9px}
+ #groove .sideRack a{font-size:10.5px}
+ .fromPress .featureActions .listenCover{gap:.35em}
+ .fromPress .featureActions .listenCover b{min-width:7.38em}
+ .introCopy .entryBtns{gap:9px}
+ .introCopy .entryBtns .solid{gap:5px}
+ .introCopy .entryBtns .shuffle{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){.frontStory *{transition:none!important;animation:none!important}}

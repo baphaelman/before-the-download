@@ -1,0 +1,62 @@
+{
+  "id": "grand-prix",
+  "title": "Grand Prix",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 28",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+  "sources": [
+    "Magazine Strips p. 28"
+  ],
+  "programHashes": [
+    "ff48cca39727808ba064e6ead4d9724ccdc94b3c4b93ac6100a3c36fb9ceb1de"
+  ],
+  "edition": "a2b1b2f45bd174566fb8009fc481f3e3c1a5fbbf64aa2a80303f9fa95d5f686a",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": null,
+  "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+  "creditNote": "The program names a book and publisher, without identifying an individual game author.",
+  "description": "Race a car by choosing gears, acceleration and braking.",
+  "hint": "Start in gear 1. Try 40 for acceleration and 0 for brakes. Press Return after each number.",
+  "trial": "We checked a rejected gear change, a stall, a crash and the next turn.",
+  "pageRefs": [
+    {
+      "publication": "inCider · May 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28",
+      "page": 28,
+      "area": [
+        [
+          0.737921,
+          0.114964,
+          0.083909,
+          0.808242
+        ],
+        [
+          0.850733,
+          0.114811,
+          0.08283,
+          0.807026
+        ]
+      ],
+      "caption": "Grand Prix begins in the first strip and ends in the second. It shares this pair with two other games."
+    }
+  ],
+  "barcodeCount": 2,
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "May 1986",
+      "page": "Clipping 28",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=28"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The insert credits Tim Hartnell’s Second Giant Book of Computer Games, published in 1985.",
+  "stripHeader": "0000009c0c26524f424f542e81000000"
+}

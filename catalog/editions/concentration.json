@@ -1,0 +1,45 @@
+{
+  "id": "concentration",
+  "title": "Concentration",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 49",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=49",
+  "sources": [
+    "Apple Sampler Library p. 4",
+    "Magazine Strips p. 49"
+  ],
+  "programHashes": [
+    "5216988783021b9e7e169b28dc8168d2ac57a74053ba6a29081926e762e7a043"
+  ],
+  "edition": "e69c641eb0f6ad40939d3a5f1ce74275bcca37814b320befa29819abda8447ef",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Two players match hidden pairs, then solve a math problem to earn full credit.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "April 1986",
+      "page": "Clipping 49",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=49"
+    },
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "9",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=4"
+    }
+  ],
+  "author": "Steven Wong",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The sampler cites the December 1984 issue of Nibble.",
+  "stripHeader": "000000a30d11434f4e43454e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press a key. Enter two different names and a level from 1–3, each with Return. Choose squares like A1 and B2, pressing Return after each.",
+  "trial": "Loaded M.SHAPES, entered two names, revealed two cards and saw the game score a mismatch."
+}

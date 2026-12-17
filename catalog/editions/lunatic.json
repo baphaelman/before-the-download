@@ -1,0 +1,38 @@
+{
+  "id": "lunatic",
+  "title": "Lunatic",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 37",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=37",
+  "sources": [
+    "Apple Sampler Library p. 37"
+  ],
+  "programHashes": [
+    "3f7013acdf2c80652fbb954879b9f6df2f3914222d4a5c2b7283df785a80ea9e"
+  ],
+  "edition": "fed98691b8ee1bf3ef96d30fb1944b29498c60d497ca01bc4c6d3c3c32665455",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Use a joystick to bring a lunar lander down gently in the middle of a landing pad.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "74",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=37"
+    }
+  ],
+  "author": "Clifford M. Wilcox",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The program credits Apple Fun and Games by Clifford M. Wilcox.",
+  "stripHeader": "000000bb10f14c554e41544901000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press a key to launch. Use left and right to steer, up and down to adjust thrust. Aim for the flat landing pad and watch your fuel.",
+  "trial": "Changing both paddles in flight changed the reported speed, direction and fuel."
+}

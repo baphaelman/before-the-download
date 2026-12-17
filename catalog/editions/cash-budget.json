@@ -1,0 +1,46 @@
+{
+  "id": "cash-budget",
+  "title": "Cash Budget",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 9",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9",
+  "sources": [
+    "Magazine Strips p. 10",
+    "Magazine Strips p. 36",
+    "Magazine Strips p. 9"
+  ],
+  "programHashes": [
+    "4e62109093d07ab3301c92eb9130deb4a80fa2462e3d73ff8db4af1117134f3f"
+  ],
+  "edition": "8dc2509621638d1d394cab2ee2ed754e96b89f470e4d44ae4e22ea7813d7b098",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Plan a small business budget and spot cash shortages across as many as 20 periods.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "February 1986",
+      "page": "9",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9"
+    },
+    {
+      "publication": "II Computing",
+      "printed": "February–March 1986",
+      "page": "Clipping 36",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=36"
+    }
+  ],
+  "author": "Michael Kilpatrick",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The ad credits Michael Kilpatrick’s 1985 Essential Programs for Small Business Planning. The A+ clippings duplicate the same page.",
+  "stripHeader": "000000750c75434153482e4281000000",
+  "player": "printer",
+  "engine": "apple2",
+  "hint": "Tap 1 to make a budget, then enter 1–20 periods. Press Return after each amount. Use slot 6 and drive 1 to save or reopen a file.",
+  "trial": "Made a two-period budget, saved it, restarted and read it back. The printout matched, and a missing file returned to the menu."
+}

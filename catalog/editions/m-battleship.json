@@ -1,0 +1,38 @@
+{
+  "id": "m-battleship",
+  "title": "M Battleship",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 30",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=30",
+  "sources": [
+    "Magazine Strips p. 30"
+  ],
+  "programHashes": [
+    "e09537f290be4c28ffff714e6b83e18b926511c2bd23a976886682e726eb9d52"
+  ],
+  "edition": "84484c8213b9fda1428704c70dc0e530caacb2530f133a4e07356d70f5f64b63",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "In Modem Battleship, two Apple IIs exchange shots over a phone line. Here the link stays inside this tab. Two players take turns on one screen.",
+  "printings": [
+    {
+      "publication": "inCider",
+      "printed": "March 1986",
+      "page": "Clipping 30",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=30"
+    }
+  ],
+  "author": "Kerry J. Lanz and Robert M. Ryan",
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "The page cites the May 1985 issue of inCider.",
+  "stripHeader": "0000000c0c854d2e4241545481000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Two people share this device. Use the arrows to aim, K to mark each end of a ship or fire. Pass the screen when prompted.",
+  "trial": "Two copies exchanged shots through a simulated modem. Both agreed on the winner and exchanged rematch messages. No phone call or network connection is made."
+}

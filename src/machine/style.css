@@ -1,0 +1,65 @@
+.machine{width:100%;min-width:0}
+.machine .appleDisplay{background:black}
+.machine .startDrive,.machine #passCover{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:#0b1722;color:#f0f8e7;text-align:center;padding:12px}
+.machine .startDrive{pointer-events:none}
+.machine #passCover p{margin:0;font-weight:600;font-size:clamp(15px,3.5cqw,22px)}
+.machine .machineStatus,.machine .guestKeys,.machine .guestPad{display:flex;align-items:center;gap:7px}
+.machine .machineStatus{justify-content:space-between;color:var(--muted);min-height:38px}
+.machine .driveStatus{font:500 12px/1.25 var(--mono);text-transform:uppercase;letter-spacing:.065em}
+.machine #toneSwitch{min-width:86px;padding:5px 0;text-align:right;color:var(--blue);font-size:14px}
+.machine #toneSwitch[aria-pressed=true]{font-weight:700}
+.machine #keyMode.controlsHelp{display:block;min-height:4.5em;margin:0 0 10px;font-size:15px;line-height:1.45;color:var(--ink)}
+.machine .guestKeys,.machine .guestPad{flex-wrap:wrap;margin:8px 0}
+.machine .guestKeys .typeHere{margin-right:auto}
+.machine .guestPad button,.machine .guestKeys button{justify-content:center;min-width:37px;min-height:40px;padding:5px 10px;font-size:15px;letter-spacing:0;touch-action:none;user-select:none;-webkit-user-select:none}
+.machine .guestPad button{flex:1}
+.machine .guestPad button:active,.machine .guestKeys button:active{background:var(--blue);color:white}
+.machine .guestPad [data-key="←"],.machine .guestPad [data-key="↑"],.machine .guestPad [data-key="↓"],.machine .guestPad [data-key="→"]{font:600 20px/1 system-ui}
+.machine button:disabled{opacity:.5;cursor:default}
+.machine .drawActions{margin-top:8px}
+.machine .drawActions select{max-width:80px}
+.machine .drawActions button{min-width:0}
+.machine .diskNote{margin:14px 0 6px}
+.machine #wrapDemo{margin-top:10px}
+.machine .transcript{font-size:14px;margin-top:14px;color:var(--muted)}
+.machine .transcript summary{cursor:pointer}
+.machine .transcript pre{line-height:1.3;overflow:auto;max-width:100%;font-family:var(--mono);white-space:pre}
+.machine .afterScreen button{font-size:14px}
+.machine .printerTools{margin-top:6px;margin-bottom:12px}
+@media(max-width:510px),(min-width:761px) and (max-width:1000px){
+ .machine .guestKeys,.machine .guestPad,.machine .drawActions{gap:5px}
+ .machine .guestKeys .typeHere{width:100%;margin-bottom:3px}
+ .machine .guestKeys button{flex:1}
+ .machine #keyMode.controlsHelp{font-size:14px;min-height:5.85em}
+ .machine .drawActions #freeze{min-width:69px}
+ .machine .drawActions button,.machine .drawActions label,.machine .drawActions select{font-size:13px;padding:6px 7px}
+ .machine .drawActions select{width:59px;background-position:calc(100% - 6px) center}
+ .machine .drawActions button .symbol{display:none}
+ .machine .drawActions label{gap:5px;padding:0}
+}
+.hexStory{margin-top:18px}
+.hexStory h3{font:600 22px/1.12 var(--serif);margin:0 0 6px}
+.hexStory p{font-size:14px;margin:0 0 8px}
+.hexStory>div{display:flex;gap:12px}
+.hexStory button{width:30%;padding:0;border:0;color:var(--blue);background:none;font-size:13px}
+.hexStory img{display:block;width:100%;aspect-ratio:255/330;object-fit:contain;margin-bottom:3px}
+dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hidden;padding:0;background:var(--paper);border:0;border-radius:10px}
+.hexPage::backdrop{background:rgba(14,23,36,.76)}
+.hexPage .listBar{display:flex;align-items:center;gap:8px;padding:10px;font-size:14px}
+.hexPage .listBar .symbol{width:18px;height:18px}
+.hexPage .listBar button,.hexPage .listBar a{display:inline-flex;justify-content:center;align-items:center;height:36px;min-width:33px;background:none;color:var(--blue);border:1px solid var(--line);border-radius:6px;font:inherit}
+.hexPage .listBar a{margin-left:auto;border:0;gap:4px}
+.hexPage .listScroll{height:calc(92vh - 60px);overflow:auto}
+.hexPage .listScroll img{display:block;width:1600px;max-width:none;height:auto}
+.machine.directory .guestPad{display:grid;grid-template-columns:repeat(4,1fr) repeat(3,1.45fr)}
+.machine.directory .guestPad button{min-width:0;padding:4px 0;white-space:nowrap}
+.machine.directory [data-key^="Ctrl"]{font-size:13px}
+.machine.directory .guestKeys button{min-width:0}
+.machine.directory .machineStatus{gap:5px}
+.machine.directory #modem{max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:510px),(min-width:761px) and (max-width:1000px){
+ .machine.directory .guestKeys button{padding:5px 2px;font-size:13px}
+ .machine.directory .guestKeys .symbol{display:none}
+ .machine.directory .driveStatus,.machine.directory #modem{font-size:11px;letter-spacing:0}
+ .machine.directory [data-key^="Ctrl"]{font-size:12px}
+}

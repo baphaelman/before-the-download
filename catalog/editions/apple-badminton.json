@@ -1,0 +1,38 @@
+{
+  "id": "apple-badminton",
+  "title": "Apple Badminton",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 45",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+  "sources": [
+    "Magazine Strips p. 45"
+  ],
+  "programHashes": [
+    "ba9f25c013b37c4c948fcf9f2e35366e0988836d810d99bc851ef039e1bf5dd3"
+  ],
+  "edition": "c79b209b3f806374829f5a028fc21f1f763ef83f62afa219eb4c4bf689b50da0",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Two players use paddle controllers to rally in the finals of the Nibbleton Tournament.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 45",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+    }
+  ],
+  "author": "Steven Wong",
+  "dated": {
+    "year": 1983,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000650d544150504c452e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press a key. Enter two names and a four-digit year, each with Return. H or T calls the toss. The blinking player serves.",
+  "trial": "Entered two names and the year, tossed a coin, served, moved both paddles and used both buttons through the next serve."
+}

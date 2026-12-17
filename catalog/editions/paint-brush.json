@@ -1,0 +1,56 @@
+{
+  "id": "paint-brush",
+  "title": "Paint Brush",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "The Basic Apple IIc p. 8",
+  "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+  "sources": [
+    "The Basic Apple IIc p. 8"
+  ],
+  "programHashes": [
+    "c9d18fce2fa57e9af32cd552cca05b891b8fd9ae08bbe540b8a98cf45090125f"
+  ],
+  "edition": "ae27df7c7284009d91b8feaee53dceed5e09829a9f7844a44932185941e78c63",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Gary Cornell and William Abikoff",
+  "credit": "The BASIC Apple IIc · John Wiley & Sons",
+  "creditNote": "Program credits and PDF pp. 4, 8. The program points to p. 183 in the accompanying book.",
+  "description": "Move a brush around a 40 × 40 grid and paint with 16 colors.",
+  "pageRefs": [
+    {
+      "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+      "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=8",
+      "page": 8,
+      "area": [
+        [
+          0.03671,
+          0.395857,
+          0.072634,
+          0.380286
+        ]
+      ],
+      "caption": "One printed strip contains Paint Brush."
+    }
+  ],
+  "barcodeCount": 1,
+  "trial": "The sample drawing matched all 1,600 expected pixels.",
+  "printings": [
+    {
+      "publication": "The BASIC Apple IIc",
+      "printed": "1985",
+      "page": "PDF 8",
+      "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+  "stripHeader": "0000008a06835041494e544201000000",
+  "hint": "Type S and press Return to start. P asks for a color. Pick a swatch or enter 0–15 and press Return. 1 is crimson.",
+  "player": "graphics"
+}

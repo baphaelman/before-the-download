@@ -1,0 +1,47 @@
+name: Report a test or a problem
+description: Share what happened when you tried a program, the site or the reader.
+title: "[Test] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A working example matters as much as an error. Describe what you tried so someone else can repeat it. Please use invented names and sample text. This report is public. Leave out private data, full terminal logs and third-party files.
+  - type: input
+    id: entry
+    attributes:
+      label: Title, feature or link
+      placeholder: "Pyramid"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened?
+      options:
+        - Worked as expected
+        - Could not open or start
+        - Started but behaved unexpectedly
+        - Something was hard to see, hear or control
+        - Different results on two editions
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you try, and what did you see?
+      description: Mention the keys, moves or values you used. If something seemed wrong, include what you expected instead.
+      placeholder: "I opened Pyramid, pressed Return at READY and paused the rotation. At 200% zoom I could see the whole drawing."
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Device and software
+      description: Browser and operating system, reader version or vintage computer. Include keyboard, touch or assistive technology if relevant.
+      placeholder: "Firefox on Windows, keyboard only"
+  - type: textarea
+    id: source
+    attributes:
+      label: Which copy did you use?
+      description: For a recovery test, give a public page link, page number and the file’s SHA-256 fingerprint if available. Remove any personal paths or identifiers.

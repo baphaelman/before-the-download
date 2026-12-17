@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Explore computer programs printed as barcodes in 1980s books and magazines. See the pages and run recovered software in your browser.">
+<meta name="theme-color" content="#f8f6ed">
+<title>Paper Programs · The printed software archive</title>
+<link rel="canonical" href="https://baphaelman.github.io/paper-programs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Paper Programs">
+<meta property="og:title" content="Paper Programs · Software in print">
+<meta property="og:url" content="https://baphaelman.github.io/paper-programs/">
+<meta property="og:description" content="Browse a gallery of software printed in the 1980s, from Apple II drawing programs to magazine utilities. Explore the pages and try the original programs.">
+<meta property="og:image" content="https://baphaelman.github.io/paper-programs/share.png?v=gallery">
+<meta property="og:image:alt" content="A gallery of Apple II program output alongside the reconstructed barcode for a 1986 utility">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="@@MARK@@">
+@@POLICY@@
+<style>@@CSS@@</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast"><div class="wrap bar"><a class="brand" href="#home"><img src="@@MARK@@" width="34" height="34" alt="">Paper Programs</a>
+<nav aria-label="Main"><a href="#collection">Collection</a><a href="#how">How it works</a><a href="#help">Contribute</a>
+<a class="git" href="https://github.com/baphaelman/paper-programs" aria-label="Paper Programs on GitHub" target="_blank" rel="noreferrer">GitHub <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav></div></header>
+<main class="wrap" tabindex="-1" id="content">
+<section id="home" class="page">
+<header class="galleryOpening">
+ <div class="welcome">
+  <div class="over"><i></i> The printed software archive</div>
+  <h1>Software <em>in print.</em></h1>
+  <p>In the 1980s, magazines printed whole computer programs as barcodes. Readers laid a scanner on the page. Today you can browse the original pages and run dozens of those programs in your browser.</p>
+  <div class="actions"><a class="cta" id="browseCollection" href="#collection/all">Browse <span id="count"></span> programs</a><a class="link" id="browsePicks" href="#collection/picks">Curator’s picks</a></div>
+ </div>
+ <div id="stripFeature" aria-label="Featured magazine pages"></div>
+</header>
+<section id="issueFeature" aria-labelledby="issueTitle"></section>
+<section aria-labelledby="frontTitle" class="frontGallery">
+ <div class="frontHeading"><h2 id="frontTitle">Try an original</h2><a class="link" id="runAll" href="#collection/play"></a></div>
+ <div class="highlights" id="highlights"></div>
+</section>
+<section id="returnVisit" hidden></section>
+<div id="tapeFeature"></div>
+<div id="recordFeature"></div>
+<div class="invitation"><div><h2>Seen a strip in the wild?</h2><p>A magazine title and page number can be enough to help us find it.</p></div><a href="#help" class="cta dark">Contribute <svg class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+</section>
+<section class="page inner" id="collection" hidden>
+  <div class="galleryLead">
+    <div><div class="over"><i></i> Paper Programs</div><h1>The collection</h1>
+     <p class="lede" id="collectionIntro"></p></div>
+    <div id="curated"></div>
+  </div>
+  <div id="visitsBar">
+    <div class="visitProgress"><span id="seenCount"></span><progress id="seenMeter" value="0" max="101" aria-label="Programs opened"></progress></div>
+    <button id="picks" aria-pressed="false" type="button"></button>
+    <button id="favorites" aria-pressed="false" type="button"></button>
+    <select id="historyFilter" aria-label="Your visits and notes"></select>
+  </div>
+  <aside id="pickTools" hidden>
+   <p id="picksInfo" role="status"></p>
+   <div><a id="publishPicks" class="cta" hidden>Publish picks</a><button type="button" id="savePicks" class="quiet">Save picks</button><button type="button" id="loadPicks" class="quiet">Import picks</button>
+   <input type="file" id="picksFile" accept="application/json,.json" hidden></div>
+  </aside>
+  <div class="search"><input type="search" id="search" placeholder="Search the collection" aria-label="Search by title, author, year or publication"><button type="button" id="extraFilters" aria-expanded="false" aria-controls="filterMenu">Filters</button><div id="filterMenu"><select id="system" aria-label="Filter by computer"><option value="">All computers</option><option>Apple II</option><option>Macintosh</option><option>IBM PC</option><option>IMSAI</option></select><select id="genre" aria-label="Filter by category"><option value="">All categories</option></select></div></div>
+  <div class="tabs" id="filters"></div>
+  <div id="cardDisplay" class="previewBar"></div>
+  <div class="shelfNav"><div class="resultMeta"><span id="total" role="status"></span><button class="quiet" id="clear">Clear filters</button></div>
+  <div id="pages"></div></div><div id="shelf"></div>
+  <div id="shelfEmpty" hidden></div>
+  <div id="returnPages" hidden></div><p id="shelfPrivacy" class="note"></p>
+</section>
+<section id="record" class="page exhibitPage" hidden>
+  <div id="programHeader"></div>
+  <div class="exhibition">
+    <div class="sourceColumn"><aside id="printView" class="plate" aria-label="Printed source and barcode"></aside><div id="issueLinks"></div></div>
+    <section class="instrument" aria-label="Program">
+      <div id="work"></div>
+      <div id="play" hidden><div id="panel"></div></div>
+    </section>
+  </div>
+  <div id="moreFrom"></div>
+  <div id="facts"></div>
+</section>
+<section id="extras" class="page inner" hidden>
+ <div class="over">Made for Paper Programs</div><h1>Modern examples</h1>
+ <p class="lede">These experiments use the ideas behind the printed programs. We made them for this site. They sit outside the historical collection.</p>
+ <div class="examples">
+  <section class="newGame">
+   <h2>Star Catch</h2>
+   <p>A small game written in 2026 to show how a program fits into a single strip. Read it from the dots, move the ship and catch eight stars.</p>
+   <div class="actions"><a class="cta" href="#game">Play Star Catch</a><button type="button" class="secondary" data-action="inspect">Inspect the insert</button></div>
+ <div id="paperStage" class="stage">
+   <div class="sheet" id="sheet">
+     <div class="pageTop"><b>Paper Programs</b><span>PLAYABLE INSERT &nbsp; 01</span><span>6502</span></div>
+     <div class="printGrid">
+       <div class="printArt">@@ART@@<div class="coverTitle">STAR CATCH</div><div class="coverSub">A ONE-STRIP ARCADE GAME</div></div>
+       <div class="printCode"><i></i><img id="stripPNG" src="@@STRIP@@" alt="The full 160-byte Star Catch game encoded as a vertical Cauzin Softstrip"><i></i><span>CATCH1</span></div>
+     </div>
+     <div class="printFooter"><span><strong>01</strong> Catch eight stars. Miss fewer than three.</span><b>160 BYTES</b></div>
+     <div class="sweep"></div>
+   </div>
+   <button class="zoomButton" data-action="inspect" aria-label="Inspect the printed game" title="Inspect the printed game"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21M10 7V13M7 10H13"/></svg></button>
+ </div>
+  </section>
+  <div class="otherExamples">
+   <section>
+    <h2>Paper Pennants</h2><p>Type a word to make a string of flags in this short example of Applesoft BASIC.</p>
+    <a class="link" href="#pennants">Try Paper Pennants</a>
+   </section>
+   <section>
+    <h2>Bach’s Crab Canon</h2>
+    <p>We made this performance from Bach’s score. It runs for 30 seconds. The 1986 Macintosh program has its own <a href="#item/sound-of-pascal">archive entry</a>.</p>
+    <div id="modernRecording"></div>
+   </section>
+  </div>
+ </div>
+</section>
+<section id="game" class="page exhibitPage" hidden>
+  <div id="gameHeader"></div>
+  <div class="exhibition">
+   <aside id="gamePaper" class="plate" aria-label="Printed Star Catch game and barcode"></aside>
+   <section class="instrument">
+    <div class="display darkDisplay"><canvas id="field" tabindex="0" width="240" height="160" aria-label="Star Catch. Move your ship horizontally with the arrow keys or pointer."></canvas><div id="gameBanner" hidden></div></div>
+    <div class="hud"><b id="stars">Stars 0 / 8</b><span id="life">Misses 0 / 3</span><button id="pauseGame" class="quiet">Pause</button></div>
+    <div class="directions"><button id="left" aria-label="Fly left"><svg aria-hidden="true" focusable="false" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg> Left</button><button id="right" aria-label="Fly right">Right <svg aria-hidden="true" focusable="false" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+    <div class="gameInfo"><span id="result" role="status">Use the arrow keys or drag the ship to begin.</span><label class="check"><input id="relax" type="checkbox"> Half speed</label></div>
+   </section>
+  </div>
+  <div class="footnotes"><div><h2>How the page runs</h2><p>The 160 bytes of game instructions are stored in the printed strip. They control the ship, the falling stars and the score. Your browser reads the strip, checks the result and runs those instructions on a simulated 6502 processor.</p>
+  <p>The website supplies the graphics and controls. Press P to pause. Half speed gives you more time to line up each catch.</p>
+  <p><a data-repo="blob/main/demo/star.py">Game source <svg aria-hidden="true" focusable="false" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a> &nbsp; · &nbsp; <a href="#how">How to read a strip</a></p></div>
+  <div><h2>Take a copy</h2><p>We made this game for the archive in 2026 using the 1980s format. You can save the strip or print the whole insert.</p>
+   <div class="actions"><button class="secondary" data-action="inspect">Inspect &amp; print</button><a class="secondary" href="@@STRIP@@" download="Star-Catch.png">Save strip <svg aria-hidden="true" focusable="false" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a></div></div>
+  </div>
+</section>
+<section id="how" class="page inner" hidden>
+  <div class="over">How it works</div><h1>From ink to instructions</h1>
+  <p class="lede">In 1985, Cauzin sold a scanner that plugged into a home computer. You lined it up with a strip in a magazine. Each pair of little squares represented a zero or a one.</p>
+  <section class="howgrid" aria-labelledby="inkTitle">
+   <div class="inkStory">
+    <h2 id="inkTitle">What if the ink overlaps?</h2>
+    <p>In 1986, <em>Nibble Mac</em> printed red titles across the barcodes. We needed all five strips to recover each page’s software. A red filter makes the letters fade while the black dots stay dark.</p>
+    <div class="inkResults" aria-live="polite" aria-atomic="true">
+     <p><strong id="inkName"></strong> · Strips that passed the check</p>
+     <div id="inkGray"></div><div id="inkRed"></div>
+    </div>
+    <p class="note" id="inkTest"></p>
+   </div>
+   <div class="viewer">
+    <p id="inkSource" class="note"></p>
+    <div class="inkPages" role="group" aria-label="Choose a magazine page" aria-describedby="inkSource">
+     <button data-ink-page="0" aria-describedby="inkSource">MacSPRINT <span>p. 25</span></button>
+     <button data-ink-page="1" aria-describedby="inkSource">Cursor Editor <span>p. 38</span></button>
+    </div>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+     <filter id="redLight" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 1 0"/>
+     </filter>
+    </defs></svg>
+    <div id="ink">
+     <div id="inkImages" hidden>
+      <div class="inkLayer" id="inkOriginal"></div>
+      <div class="inkLayer" id="inkFiltered" aria-hidden="true"></div>
+      <div id="inkDivider" aria-hidden="true"></div>
+      <input type="range" min="0" max="100" value="50" id="inkbar" aria-label="Slide to reveal more of the original scan" aria-describedby="inkHint">
+     </div>
+     <div id="inkRequest">
+      <span id="inkNotice" role="status">Nibble Mac · May/June 1986</span>
+      <button id="inkLoad" hidden class="cta" aria-describedby="inkSource">Retry scan</button>
+     </div>
+    </div>
+    <div class="inkTools">
+     <div role="group" aria-label="Compare printing">
+      <button data-ink-split="100">Original</button><button data-ink-split="50">Split</button><button data-ink-split="0">Red filter</button>
+     </div>
+     <button id="inkDetail" aria-pressed="false">Close-up</button>
+    </div>
+    <p class="note" id="inkHint">Drag the divider or use the arrow keys to compare the same dots.</p>
+   </div>
+  </section>
+  <div class="essays">
+   <article><b class="num">01</b><h3>Keep the original</h3><p>We record where the page came from and keep its margins and marks. A cleaned view can make the dots easier to see. It never replaces the source.</p></article>
+   <article><b class="num">02</b><h3>Read one row at a time</h3><p>The reader follows each strip as the page bends. When a file spans several strips, their sequence numbers tell us how to join it.</p></article>
+   <article><b class="num">03</b><h3>Look for mistakes</h3><p>Two wrong numbers can cancel out in the strip’s own check. A separate disk, a second printing or an author’s release helps establish what survived.</p></article>
+  </div>
+  <div class="essay"><h2>Why did it disappear?</h2><p>A reader cost about $200. A strip could take half a minute to read, and bigger programs needed several strips. As floppy disks got cheaper, publishers and readers moved on.</p>
+   <p>Our reader builds on earlier work. Explore the <a href="https://www.atarimagazines.com/compute/issue73/ibm_computing.php">1986 review</a>, <a href="https://patents.google.com/patent/US4692603A/en">Cauzin patent</a>, <a href="https://link.springer.com/article/10.1007/s10502-021-09358-z">2021 recovery study</a> and <a href="https://github.com/Lumenman/stripgen">stripgen decoder</a>.</p>
+   <h2>Read a page yourself</h2><p>Our <a data-repo="tree/main/reader">free reader</a> works on local image files and PDF scans. You can test it with the <a id="getStrip" download="Red-to-Blue-reconstructed.png">reconstructed strip from BYTE</a>. Your files stay on this device.</p>
+   <div class="actions"><a class="cta" href="#collection/play">Explore working programs</a></div>
+  </div>
+</section>
+<section id="help" class="page inner" hidden></section>
+</main>
+<footer class="wrap bottom"><a href="#home" class="brand"><img width="25" height="25" alt="" src="@@MARK@@">Paper Programs</a><p>An independent archive of software printed on paper.</p><a href="#about">About &amp; credits</a><a href="#extras">Modern examples</a><a data-repo="">GitHub <svg aria-hidden="true" focusable="false" class="symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+<dialog id="visitorNote" aria-labelledby="noteHeading">
+ <div class="toolbar"><h2 id="noteHeading">Your note</h2><button type="button" class="secondary" id="cancelNote">Close</button></div>
+ <p class="note" id="noteStorage"></p>
+ <form id="visitorForm"><label for="privateText">What would you like to remember?</label>
+ <textarea id="privateText" rows="5" maxlength="600"></textarea>
+ <div class="actions"><button type="submit" class="cta">Save note</button><span class="note">Save an empty note to remove it.</span></div>
+ </form></dialog>
+<dialog id="zoom" aria-labelledby="zoomName"><div class="toolbar"><h2 id="zoomName">Printed page</h2><button class="secondary" id="closeZoom">Close <svg class="symbol" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+<div id="zoomControls"></div><p id="zoomNote"></p><div id="zoomView"></div><div id="zoomEnd"></div></dialog>
+<script type="application/json" id="data">@@DATA@@</script><script>@@APP@@</script>
+</body></html>

@@ -1,0 +1,56 @@
+{
+  "id": "car-cost",
+  "title": "Car Cost",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Apple Sampler Library p. 33",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33",
+  "sources": [
+    "Apple Sampler Library p. 33"
+  ],
+  "programHashes": [
+    "62a503cdddfc7eb1461dd3cf9ba3d8dd20a33c547f985ed89f0846836c66007f"
+  ],
+  "edition": "ee894c666c1506173c5a353e40fa2eedd1d86e254f5c25d356dcf39e663bc01a",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": null,
+  "credit": "Home Applications and Games for the Apple II Computers · Timothy P. Banse",
+  "creditNote": "Apple Sampler Library, printed p. 66. The credit identifies the source book’s author. The program calls itself Car Cost Calculator.",
+  "description": "Estimate the cost of running a car.",
+  "hint": "Enter a yearly mileage without thousands separators. Use Return after each amount.",
+  "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33",
+      "page": 33,
+      "area": [
+        [
+          0.070372,
+          0.269751,
+          0.076369,
+          0.591619
+        ]
+      ],
+      "caption": "One printed strip contains Car Cost."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "66",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=33"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+  "stripHeader": "0000005907ed4341522e434f01000000"
+}

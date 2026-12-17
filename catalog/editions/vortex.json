@@ -1,0 +1,37 @@
+{
+  "id": "vortex",
+  "title": "Vortex",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 22",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22",
+  "sources": [
+    "Apple Sampler Library p. 22"
+  ],
+  "programHashes": [
+    "7d4a108e50d1f13f6fcd1cc7b60a35847989cd1ccd4c12bd3b15fa79c4912fff"
+  ],
+  "edition": "3505075979716016dbd2596bbfc9d368d758ff80d00622cbd52b598d8294d95c",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "One shape turns, grows and shrinks to create the illusion of a swirling whirlpool.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "44",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22"
+    }
+  ],
+  "author": "Mitchell Waite",
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+  "stripHeader": "0000002e0388564f5254455801000000",
+  "hint": "Let the pattern build up. Press a key to clear the finished picture.",
+  "player": "graphics",
+  "trial": "The shape drawing reached its key prompt. We compared it with an Apple II rendering."
+}

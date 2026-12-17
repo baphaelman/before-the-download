@@ -1,0 +1,37 @@
+{
+  "id": "rotating-fan",
+  "title": "Rotating Fan",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 21",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=21",
+  "sources": [
+    "Apple Sampler Library p. 21"
+  ],
+  "programHashes": [
+    "e31f1bbd06589a03cbe3881d75a319e4d46675250d91deb2be4d02ea1f0ea605"
+  ],
+  "edition": "97c3f0bbd99718796179ccc676ba75973254d25d8f6ff94e639acb21dbf31837",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Lines sweep across the screen in a fan of randomly sized and colored segments.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "43",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=21"
+    }
+  ],
+  "author": "Mitchell Waite",
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+  "stripHeader": "000000890278524f5441544901000000",
+  "hint": "Watch the fan draw itself. Pause to hold a pattern.",
+  "player": "graphics",
+  "trial": "We compared the low-resolution colors with an Apple II run while the fan was drawing."
+}

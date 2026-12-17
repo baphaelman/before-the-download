@@ -1,0 +1,37 @@
+{
+  "id": "word-search",
+  "title": "Word Search",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 25",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25",
+  "sources": [
+    "Apple Sampler Library p. 25"
+  ],
+  "programHashes": [
+    "94b64b748b361a1ef2fc593d9148dfb8c098f45bdcd1f4c6aa29b12aa1152fb7"
+  ],
+  "edition": "7531016010464f5ad993e7500d282f328370f59c613e0c7976f27c9b16f1beff",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Choose a grid size and supply a list of words to hide in a word-search puzzle.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "51",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=25"
+    }
+  ],
+  "author": "Leor Zolman",
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "More BASIC Computer Games, edited by David H. Ahl is the source credited in the sampler.",
+  "stripHeader": "0000002d0fbb574f52442e5301000000",
+  "hint": "Try an 80-column printer, then enter width and length separately. A period ends the word list. Press a key per printout.",
+  "player": "printer",
+  "trial": "The program printed a puzzle, a word list and a separate answer key. We also tried a puzzle without an answer key."
+}

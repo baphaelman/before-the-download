@@ -1,0 +1,37 @@
+{
+  "id": "compuglory",
+  "title": "Compuglory",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 8",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=8",
+  "sources": [
+    "Apple Sampler Library p. 8"
+  ],
+  "programHashes": [
+    "814bcd3153e2d9f53f501baddeff0b7bd1d20e068464ac14f49f493d53a95de1"
+  ],
+  "edition": "d4102a5ef43a37bae255704d8b1e03698dc3ed6231f0d25dc090252113a72e5c",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "A field of stars and rows of stripes turn into a waving American flag.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "16",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=8"
+    }
+  ],
+  "author": "William H. DeWitt",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Art and Graphics on the Apple II/IIe is the source credited in the sampler.",
+  "stripHeader": "000000240476434f4d50554701000000",
+  "hint": "Watch the changing shapes. Pause to stop on a pattern.",
+  "player": "graphics",
+  "trial": "We checked the changing shapes and compared the drawing with an Apple II rendering."
+}

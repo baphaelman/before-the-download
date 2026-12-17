@@ -1,0 +1,56 @@
+{
+  "id": "jumble",
+  "title": "Jumble",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "The Basic Apple IIc p. 9",
+  "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare",
+  "sources": [
+    "The Basic Apple IIc p. 9"
+  ],
+  "programHashes": [
+    "a65825682d8b53c8ef3ca0f9d455829d40a5f9d8f821fee711a46ed183505032"
+  ],
+  "edition": "51cf35ad45159cf3a17f24d966d6fe1f4eb6bd284a8e2ceca6c36ad939c2a399",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Gary Cornell and William Abikoff",
+  "credit": "The BASIC Apple IIc · John Wiley & Sons",
+  "creditNote": "Program credits and PDF pp. 4, 10. The program points to p. 326 in the accompanying book.",
+  "description": "Unscramble a word while the clock runs.",
+  "hint": "Start with any nonzero whole number and Return. Wait for the letters to disappear before typing your guess.",
+  "trial": "The game showed a scrambled word, took a guess and offered another round.",
+  "pageRefs": [
+    {
+      "publication": "The Basic Apple IIc · Cauzin Systems · 1985",
+      "link": "https://archive.org/download/Cauzin_SoftStrip_StripWare/stripware_the_basic_apple_IIc.pdf#page=9",
+      "page": 9,
+      "area": [
+        [
+          0.79839,
+          0.264429,
+          0.073027,
+          0.460857
+        ]
+      ],
+      "caption": "One printed strip contains Jumble."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "The BASIC Apple IIc",
+      "printed": "1985",
+      "page": "PDF 9",
+      "url": "https://archive.org/details/Cauzin_SoftStrip_StripWare"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "The BASIC Apple IIc, by Gary Cornell and William Abikoff is the source credited in the sampler.",
+  "stripHeader": "000000fd07fd4a554d424c4501000000"
+}

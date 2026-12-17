@@ -1,0 +1,56 @@
+{
+  "id": "jumping-fallout",
+  "title": "Jumping Fallout",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Apple Sampler Library p. 10",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10",
+  "sources": [
+    "Apple Sampler Library p. 10"
+  ],
+  "programHashes": [
+    "ce3de2ed2e6536998969b5b99dd468fb9f780456ad907f9b7852b5ab61cdcfd1"
+  ],
+  "edition": "d72e367cf63ca56a62a6ca1699f3485e1641e1595d455d25f717dcdd4f1bfe37",
+  "permission": "catalog",
+  "status": "trial",
+  "player": "text",
+  "diskMatch": false,
+  "author": "Neal Cavalier-Smith",
+  "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
+  "creditNote": "Apple Sampler Library, printed p. 21.",
+  "description": "Shift a row to move through the numbered levels.",
+  "hint": "Press a row number from 1 to 8, then a single digit to shift left. Both take effect immediately.",
+  "trial": "Choosing level 2 produced a new prompt for the move.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10",
+      "page": 10,
+      "area": [
+        [
+          0.868968,
+          0.266717,
+          0.082172,
+          0.361295
+        ]
+      ],
+      "caption": "One printed strip contains Jumping Fallout."
+    }
+  ],
+  "barcodeCount": 1,
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "21",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=10"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Tim Hartnell’s Second Giant Book of Computer Games is the source credited in the sampler.",
+  "stripHeader": "0000006a06e04a554d50494e01000000"
+}

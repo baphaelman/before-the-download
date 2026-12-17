@@ -1,0 +1,37 @@
+{
+  "id": "slinky",
+  "title": "Slinky",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 23",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=23",
+  "sources": [
+    "Apple Sampler Library p. 23"
+  ],
+  "programHashes": [
+    "f0bb5effe5354af37fcc665084a1c90f3d7db0d65d3394396e4b103ae346791c"
+  ],
+  "edition": "44660102c40b0301a3b7187cb70e18538816112f4683f9a1d3058d7e22af637e",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Lines join random dots, then pull them toward one point in a spring-like animation.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "46",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=23"
+    }
+  ],
+  "author": "Mitchell Waite",
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+  "stripHeader": "000000ba02b4534c494e4b5901000000",
+  "hint": "Watch the lines pull together. Pause on any frame.",
+  "player": "graphics",
+  "trial": "The program repeatedly drew and moved its lines. The starting points can vary."
+}

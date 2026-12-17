@@ -1,0 +1,38 @@
+{
+  "id": "orrery",
+  "title": "Orrery",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 32",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32",
+  "sources": [
+    "Magazine Strips p. 32"
+  ],
+  "programHashes": [
+    "e529f4ae49dc5db8d08c4a7f90dbb28aeb6938dae368765520acce36d753a367"
+  ],
+  "edition": "bf343a700b8436192c2cb6851a64fe882fad8119f4c55ecbbcefd19a08cf18b9",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Choose a date and a range of planets to see how their positions change over time.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "August–September 1986",
+      "page": "Clipping 32",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=32"
+    }
+  ],
+  "author": "Donald Tattersfield",
+  "dated": {
+    "year": 1986,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000eb09ef434153544c4581000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Enter two planets from 1–9, pressing Return after each. Try a date like 1986,5,12, then 365 days in steps of 7. A key stops the motion.",
+  "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture."
+}

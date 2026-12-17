@@ -1,0 +1,41 @@
+{
+  "id": "cauzin-demo",
+  "title": "Cauzin Demo",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 9",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9",
+  "sources": [
+    "Magazine Strips p. 10",
+    "Magazine Strips p. 36",
+    "Magazine Strips p. 9"
+  ],
+  "programHashes": [
+    "d8395fb7d0fc627a0bc6828f192b6db305bf96348dcf5ffa8485b3435b780d9d"
+  ],
+  "edition": "32d6229f774c82d9775e6d99a501ced5fc758d22e578732ed80b103112bc245e",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Cauzin’s store demo includes eight tiny programs, from a timer to the game Space Pilot.",
+  "printings": [
+    {
+      "publication": "A+",
+      "printed": "February 1986",
+      "page": "9",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=9"
+    },
+    {
+      "publication": "II Computing",
+      "printed": "February–March 1986",
+      "page": "Clipping 36",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=36"
+    }
+  ],
+  "dateNote": "The demo collects several short programs. The two February A+ clippings come from the same issue.",
+  "stripHeader": "000000890bf64341555a494e01000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press a key on each of the two welcome pages. Tap 1–8 to run a one-line program. Try 4 for the apple or 2 for sound.",
+  "trial": "Passed both introductory pages and used the original menu to draw an apple and play the flying saucer sound."
+}

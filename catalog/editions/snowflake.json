@@ -1,0 +1,37 @@
+{
+  "id": "snowflake",
+  "title": "Snowflake",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 22",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22",
+  "sources": [
+    "Apple Sampler Library p. 22"
+  ],
+  "programHashes": [
+    "d8e84b59919eadb615c57e49007f670640bad500c6087440faea68b313b81011"
+  ],
+  "edition": "ce13884b83eee4a11134439d28cab2f6e7fc2872a40d7668ba5c408ce8f7439f",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "A single square spun at different sizes creates four colorful snowflake designs.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "45",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=22"
+    }
+  ],
+  "author": "Mitchell Waite",
+  "dated": {
+    "year": 1979,
+    "label": "Source book"
+  },
+  "dateNote": "Computer Graphics Primer by Mitchell Waite is the source credited in the sampler.",
+  "stripHeader": "0000002303fd534e4f57464c01000000",
+  "hint": "Let the shapes build up. Press a key to clear the finished picture.",
+  "player": "graphics",
+  "trial": "The shape drawing reached its key prompt. We compared it with an Apple II rendering."
+}

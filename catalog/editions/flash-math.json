@@ -1,0 +1,38 @@
+{
+  "id": "flash-math",
+  "title": "Flash Math",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Magazine Strips p. 31",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31",
+  "sources": [
+    "Magazine Strips p. 31"
+  ],
+  "programHashes": [
+    "1644144ffd79fd0bdbef234adbf0de85b4f43635e27032d0cec09041e3905be1"
+  ],
+  "edition": "613b4f9366748c1faec48f4575cd942d9d20bb62be7f0e75df0b7e219eddd64c",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Choose a number range and a time limit, then practice with flashcards or take a quiz.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "October–November 1986",
+      "page": "Clipping 31",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=31"
+    }
+  ],
+  "author": "Michael J. Biancalana",
+  "dated": {
+    "year": 1986,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "stripHeader": "000000aa0a27424c4f434b2e81000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Tap 1 or 2 for the display. Pick an operation, then enter each limit with Return. Timer 0 gives you unlimited time.",
+  "trial": "Tried ten addition problems, missed one and received a score of 90 percent. Returned to the menu and quit."
+}

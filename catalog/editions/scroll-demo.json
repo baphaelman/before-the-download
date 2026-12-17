@@ -1,0 +1,38 @@
+{
+  "id": "scroll-demo",
+  "title": "Scroll Demo",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 39",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39",
+  "sources": [
+    "Magazine Strips p. 39"
+  ],
+  "programHashes": [
+    "1895d2e330032e1c12417bdd47909a109ba60ca33532165952ff7d844dfbd4d7"
+  ],
+  "edition": "08d0af1116a9160d40d5ec70971fb17768ea9f5737cc96697fc7989014285149",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "See how the Apple II can slide a whole screen of text down, left or right.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "June 1986",
+      "page": "Clipping 39",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=39"
+    }
+  ],
+  "author": "Bill Fortenberry",
+  "dated": {
+    "year": 1982,
+    "label": "Program copyright"
+  },
+  "dateNote": "The instruction file credits Apple Scroller in Nibble, volume 3, number 7.",
+  "stripHeader": "000000850a345343524f4c4c81000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Watch the text slide. At the first flashing prompt, press any key for the moving exit and the original program listing.",
+  "trial": "Watched text move in multiple directions and continued to the original listing."
+}

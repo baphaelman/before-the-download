@@ -1,0 +1,83 @@
+{
+  "id": "hour-glass",
+  "title": "Hour Glass",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 37",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37",
+  "sources": [
+    "Magazine Strips p. 37",
+    "Magazine Strips p. 48"
+  ],
+  "programHashes": [
+    "15c6d18bf023b50830ae0f43628ea52ef3b953642eab549b699ec0ab9eecb362"
+  ],
+  "edition": "c678fa48f0ce2fa6d63e1b32932249925cd6f66f28b036ba2f43c527461f3e58",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Paul Raymer",
+  "credit": "Micro-Sparc · 1982",
+  "creditNote": "Program credit and copyright. The scan anthology labels its two reprints as Nibble in 1986. Pages 43–48 form a May insert, and page 37 begins a June insert.",
+  "description": "Choose a desert and start a sand timer.",
+  "pageRefs": [
+    {
+      "publication": "Nibble · 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=48",
+      "page": 48,
+      "area": [
+        [
+          0.762226,
+          0.124072,
+          0.086503,
+          0.805181
+        ]
+      ],
+      "caption": "The whole timer fits on a single strip here."
+    },
+    {
+      "publication": "Nibble · June 1986",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37",
+      "page": 37,
+      "area": [
+        [
+          0.579581,
+          0.204508,
+          0.089199,
+          0.554077
+        ],
+        [
+          0.467343,
+          0.2036,
+          0.087719,
+          0.554379
+        ]
+      ],
+      "caption": "The timer is in the first two strips of the upside-down sequence, on the right. The set also contains instructions."
+    }
+  ],
+  "barcodeCount": 1,
+  "trial": "All four sands moved 97 grains in a one-minute run. A two-minute test moved 194. The browser speed control also changes how long a minute lasts.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 48",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=48"
+    },
+    {
+      "publication": "Nibble",
+      "printed": "June 1986",
+      "page": "Clipping 37",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=37"
+    }
+  ],
+  "dated": {
+    "year": 1982,
+    "label": "Program copyright"
+  },
+  "dateNote": "The instruction file credits Nibble, volume 3, number 5. Both 1986 printings contain the same program.",
+  "stripHeader": "0000006407f1484f55522e4781000000",
+  "hint": "Type a number of minutes and press Return. Choose a desert with M, N, G or S. Timing is approximate.",
+  "player": "graphics"
+}

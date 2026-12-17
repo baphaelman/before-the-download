@@ -1,0 +1,69 @@
+.flexiLead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;gap:6%;padding:clamp(28px,4vw,52px) 0;border-top:1.5px solid var(--ink)}
+.flexiLead h2{font-size:clamp(29px,3vw,42px);line-height:1.06;margin:12px 0 15px}
+.flexiLead p{max-width:50ch}
+.flexiLead a{display:block;text-decoration:none;padding:18px 0}
+.flexiLead a+a{border-top:1px solid var(--line)}
+.flexiLead a b,.flexLabel,.flexGet,.flexDesk .caseHead,.flexZoom>div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.flexiLead a b{font:600 clamp(19px,2vw,28px)/1.15 var(--serif);letter-spacing:-.04em;color:var(--ink)}
+.flexiLead a:hover b{color:var(--blue)}
+.flexiLead a span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+.flexLabel{font:500 13px/1.3 var(--mono);margin:6px 0 15px;text-transform:uppercase}
+.flexWindow{aspect-ratio:1.8;overflow:hidden;background:#e4ded2;border-radius:6px;position:relative;isolation:isolate}
+.flexDrawing,.flexImage,.flexWave{position:absolute;inset:0;width:100%;height:100%;display:block}
+.flexWindow button:focus-visible{outline:3px solid var(--sun);outline-offset:-4px}
+.flexDrawing>svg,.flexWave canvas{width:100%;height:100%;display:block}
+.flexDrawing small,.flexWindow button span{position:absolute;display:flex;align-items:center;gap:7px;left:12px;bottom:12px;color:white;background:#161b31;padding:6px 10px;border-radius:3px;font:540 14px/1.25 var(--sans)}
+.flexDrawing small{font-size:12px;padding:4px 8px}
+.flexImage{overflow:hidden;background:#eae5d9;cursor:zoom-in}
+.flexImage img{position:absolute;width:204%;max-width:none;left:-11%;top:-9%;height:auto}
+.flexImage span{left:auto!important;right:11px}
+.flexWave{background:var(--ink);padding:6% 4% 13%}
+.flexWave span{background:transparent!important}
+.flexWindow .symbol,.flexSource .note .symbol,.flexGet .symbol{width:15px;height:15px;vertical-align:middle}
+.flexActions{margin-top:15px}
+.flexActions>button{width:100%;min-height:45px;padding:10px;line-height:1.28}
+.flexGet{padding-top:6px}
+.flexActions .flexGet:not(:first-child){border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.flexGet a{font-weight:650;font-size:16px}
+.flexGet span{font-size:14px;white-space:nowrap}
+.flexActions p.note,.flexStatus{margin:8px 0 10px;font:445 14px/1.46 var(--sans);color:#4c5161}
+.flexStatus{min-height:3em;font-weight:570;color:#243550}
+.flexApple{margin-top:10px}
+.flexFlip{font-size:15px;text-align:left}
+.flexStart{border-top:3px double var(--ink);margin:6px auto 0;padding:clamp(20px,2.5vw,34px) 0}
+.flexStart h2{margin-top:15px}
+.flexStart p{margin:1em 0;max-width:52ch}
+.flexZoom[open]{display:flex;flex-direction:column;gap:12px;width:min(1100px,96vw);height:94dvh;max-height:94dvh}
+.flexZoom section{flex:1;min-height:0;overflow:auto;background:#dedacf;overscroll-behavior:contain}
+.flexZoom img{display:block;height:100%;width:100%;object-fit:contain}
+.flexZoom .detail img{width:max(210%,1600px);max-width:none;height:auto}
+.flexDesk{container-type:inline-size}
+.flexDesk .caseHead{font-size:14px;padding:5px 0 12px;min-height:39px}
+.flexDesk .caseHead strong{font:600 18px/1.2 var(--serif)}
+.flexDesk .caseHead button{color:var(--blue);font-weight:600;min-height:31px;text-decoration:underline;text-underline-offset:3px}
+.flexDesk .caseHead .symbol{width:15px;height:15px}
+.flexDesk .stamp{font:500 12px/1.4 var(--mono)}
+.flexDesk .mailInputs,.flexDesk .mailChoice{display:grid;gap:12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.flexDesk .mailChoice{margin:10px 0 16px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.flexDesk label{min-width:0;display:grid;font:600 14px/1.4 var(--sans);gap:5px}
+.flexDesk :is(input,select,textarea){min-width:0;width:100%;background-color:#fffefa;color:var(--ink);border:1px solid #8e8e8e;border-radius:4px;padding:8px;font:450 16px/1.3 var(--sans)}
+.flexDesk select{padding-right:28px;min-height:42px}
+.flexDesk textarea{resize:vertical;height:126px}
+.flexDesk .letterPage{background:repeating-linear-gradient(#fffdf7 0 24px,#f8f7ed 24px 48px);border:1px solid #c8c0ae;position:relative;box-shadow:0 3px 0 -1px #c8beaf;padding:10px 19px;margin-bottom:8px}
+.flexDesk .letterPage:before,.flexDesk .letterPage:after{content:"";position:absolute;top:3px;bottom:3px;width:12px;background:radial-gradient(circle,#beb8a9 3px,transparent 3.6px) 0 0/12px 21px;left:3px}
+.flexDesk .letterPage:after{left:auto;right:3px}
+.flexDesk .letterPage pre{height:245px;padding:7px 9px;white-space:pre;overflow:auto;color:#222430;background:none;border:0;font:500 clamp(12px,2.7cqw,15px)/1.25 var(--mono);margin:0;tab-size:4}
+.flexDesk .mailGuide{min-height:4.4em;font:450 14.5px/1.48 var(--sans);margin:0;color:#3f485c}
+@container(max-width:430px){
+ .flexDesk .mailInputs,.flexDesk .mailChoice{grid-template-columns:minmax(0,1fr);gap:9px}
+ .flexDesk textarea{height:100px}
+ .flexDesk .stamp{max-width:25ch}
+ .flexDesk .caseHead button{flex:none}
+}
+@media(max-width:780px){
+ .flexiLead{display:block}
+ .flexiLead>div+div{margin-top:10px}
+ .flexSource .flexWindow{max-height:310px}
+ .flexFlip{margin-bottom:5px}
+ .flexDrawing>svg{object-fit:contain}
+}

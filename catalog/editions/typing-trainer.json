@@ -1,0 +1,37 @@
+{
+  "id": "typing-trainer",
+  "title": "Typing Trainer",
+  "platform": "Apple II",
+  "category": "Learning",
+  "source": "Apple Sampler Library p. 19",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19",
+  "sources": [
+    "Apple Sampler Library p. 19"
+  ],
+  "programHashes": [
+    "ba63d6c76162bd2d606d10bd0f5b63d5643d115e982adc157a026aa23fa6a814"
+  ],
+  "edition": "e199966106f3fb11b52d2e62a5d656a3cabde703f573e6c53be561704168e1b8",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Type each letter to clear it from the screen before the line of letters grows.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "39",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=19"
+    }
+  ],
+  "author": "Daniel E. Cohn",
+  "dated": {
+    "year": 1984,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to the October 1984 issue of Enter.",
+  "stripHeader": "000000d902eb545950494e4701000000",
+  "player": "text",
+  "hint": "Press 1, 2 or 3 for the difficulty, then type the letter on the left.",
+  "trial": "We timed all three levels against an Apple II emulator. A missed letter stayed in place. The line shortened after the correct key. Timing varies by device."
+}

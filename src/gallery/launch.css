@@ -1,0 +1,72 @@
+/* The photographed tape and its handwritten callout are one keyboard stop. */
+.tapeLaunch{
+ --tape-width:43.5cqw;--caption-gap:3.1cqw;--caption-inset:13.5cqw;
+ position:absolute;left:39.5%;right:0;top:50%;
+ color:var(--ink);text-decoration:none;outline:none;
+ display:grid;justify-items:start;row-gap:var(--caption-gap);pointer-events:none
+}
+.tapeLaunch .paperTape{position:relative;width:var(--tape-width);height:auto;left:auto;top:auto;pointer-events:auto}
+.tapeCaption{
+ display:flex;position:relative;justify-self:end;margin-right:var(--caption-inset);pointer-events:auto;
+ align-items:center;justify-content:center;white-space:nowrap;min-height:40px;
+ font:650 clamp(13px,1.16vw,18px)/1.35 var(--sans);letter-spacing:-.015em
+}
+.tapePointer{pointer-events:all;position:absolute;left:calc(100% + .32em);width:9.3cqw;height:auto;bottom:calc(50% - 1.25cqw);overflow:visible}
+.tapeLaunch:is(:hover,:focus-visible){color:var(--rust)}
+.tapeLaunch:is(:hover,:focus-visible) .tapeCaption{text-decoration:underline;text-underline-offset:.2em}
+.tapeLaunch:is(:hover,:focus-visible) .paperTape{outline:3px solid var(--rust);outline-offset:5px}
+.tapeLaunch:focus-visible{outline:0}
+.objects{margin-bottom:clamp(8px,1vw,15px)}
+#listing{min-height:32px}
+.visuallyHidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:940px){
+ .objects{margin-bottom:18px}
+}
+@media(max-width:700px){
+ .objects{margin-bottom:clamp(35px,8cqw,48px)}
+ .tapeLaunch{left:39.2%;--tape-width:47cqw;--caption-gap:3.4cqw;--caption-inset:12cqw}
+ .tapeCaption{font-size:14px}
+ .tapePointer{width:10cqw;bottom:calc(50% - 1.4cqw)}
+}
+/* Counts reserve space so a save never moves the surrounding links. */
+@media(min-width:701px){
+ #savedLink{position:relative}
+ #savedLink i{position:absolute;left:calc(100% + .38em);font-variant-numeric:tabular-nums}
+}
+.shelfFilters :is([data-filter=saved],[data-filter=seen],[data-filter=unseen],[data-filter=notes]) span{min-width:3ch;text-align:center}
+.shelfFilters button{font-variant-numeric:tabular-nums}
+#library .viewOptions button:focus-visible,.listenTabs button:focus-visible{position:relative;z-index:1}
+#library input::placeholder{color:#656157;opacity:1}
+#leadForm :is(input,textarea)::placeholder{color:#656157;opacity:1}
+#leadForm input,#leadForm select,#leadForm textarea{min-height:44px}
+#record #listing{min-height:34px;display:inline-flex;align-items:center;justify-content:center}
+#issueFeature .wordEnds .visuallyHidden{display:block;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#flexi .adjacent{justify-content:flex-start}
+.mainNav .tools a[aria-current]{color:var(--rust)}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{outline-offset:3px}
+@media(max-width:700px){
+ .shelfFilters button,.shelfInfo .viewOptions button{min-height:37px}
+ .searchBox input{font-size:16px}
+ .sift .searchBox{padding:10px;min-height:45px}
+ .searchBox input::placeholder{font-size:14px}
+ .topMuseum .tools a{min-width:32px;min-height:36px}
+ .topMuseum .tools{gap:8px}
+ .topMuseum .exNav a{padding:11px 0 12px}
+ #library .favoriteKey{width:36px;height:36px}
+ .flipper button{min-height:44px}
+ .flipper button>span{display:inline-flex;align-items:center;justify-content:center}
+ .libraryHead .shuffle{min-height:38px}
+ .shelfFilters{gap:6px}
+ .trail .myActions .replayObject{min-height:36px}
+}
+#programHeader .replayObject[data-medium=tape]::before{display:none}
+#programHeader .replayObject[data-medium=tape]{gap:6px;padding-left:10px}
+#groove .replayObject[data-medium=listing]::before{border:1px solid currentColor;border-radius:0;height:12px;width:9px;background:repeating-linear-gradient(currentColor 0 1px,transparent 1px 3px) center/6px 7px no-repeat}
+#record .replayObject[data-medium=tape] .sign{width:17px;height:17px}
+@media(max-width:950px){#record .replayObject[data-medium=tape] .sign{display:none}#programHeader .replayObject[data-medium=tape]{padding-left:7px}}
+@media(max-width:355px){.searchBox input::placeholder{font-size:13px}}
+#groove .scanQuote,#record .madMenus .link{display:inline-flex;align-items:center;gap:.5em}
+#groove .scanQuote .sign,#record .madMenus .sign,.saveMail .sign{width:16px;height:16px}
+
+.endcap .mastName .museumMark{height:1.58em;width:1.58em;flex:none}
+.endcap .mastName{gap:10px}

@@ -1,0 +1,37 @@
+{
+  "id": "big-zeez",
+  "title": "Big Zeez",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 7",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7",
+  "sources": [
+    "Apple Sampler Library p. 7"
+  ],
+  "programHashes": [
+    "d5b8de72f6e2e2a0def95d01f660d9ce3dfdb465d2dc4ecc31d2055b4501ca63"
+  ],
+  "edition": "846f0da730c1d3deef30a48fddb34e8b8d9c1d5ffc7455d711223443b661b893",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "One repeated shape creates the illusion of lines and flat surfaces floating in space.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "14",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=7"
+    }
+  ],
+  "author": "William H. DeWitt",
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Art and Graphics on the Apple II/IIe is the source credited in the sampler.",
+  "stripHeader": "000000a201454249472e5a4501000000",
+  "hint": "Watch the repeated shapes. Pause at any time to inspect the pattern.",
+  "player": "graphics",
+  "trial": "We checked that the shape pattern repeats and compared the drawing with an Apple II rendering."
+}

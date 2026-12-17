@@ -1,0 +1,38 @@
+{
+  "id": "ladybug",
+  "title": "Ladybug",
+  "platform": "Apple II",
+  "category": "Game",
+  "source": "Magazine Strips p. 35",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35",
+  "sources": [
+    "Magazine Strips p. 35"
+  ],
+  "programHashes": [
+    "ab417c628d6e6b1fcd9398a105511a926875bc6af1dec37f149a58dedd55c77b"
+  ],
+  "edition": "a3d1eff1f8f3ed463ec0bceff849730c486500f280bec9dec272a3491807cd00",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Steer a ladybug with the keyboard or joystick to draw a trail of color.",
+  "printings": [
+    {
+      "publication": "II Computing",
+      "printed": "April–May 1986",
+      "page": "Clipping 35",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=35"
+    }
+  ],
+  "author": "Steve Koepke",
+  "dated": {
+    "year": 1985,
+    "label": "Program copyright"
+  },
+  "dateNote": "The printed page credits Steve Koepke, abbreviated S. R. Koepke in the program.",
+  "stripHeader": "000000a606e34c414459425501000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Draw with the arrow keys. Space changes color, minus changes the stamp, Return clears the picture and Esc exits.",
+  "trial": "Moved with the joystick and a key, switched color and shape, then cleared back to the identical starting picture and exited."
+}

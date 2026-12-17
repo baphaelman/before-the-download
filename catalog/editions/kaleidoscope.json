@@ -1,0 +1,56 @@
+{
+  "id": "kaleidoscope",
+  "title": "Kaleidoscope",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 20",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20",
+  "sources": [
+    "Apple Sampler Library p. 20"
+  ],
+  "programHashes": [
+    "1874deac485e97936be0500cf7f7fe6d5c809eb0e9954a65743027ae9ae0b5ec"
+  ],
+  "edition": "5c226a527c1bd06c80f6907e91c4eb2bd1118f2e7e75add015f030d2e2854bdc",
+  "permission": "catalog",
+  "status": "tested",
+  "diskMatch": false,
+  "author": "Philip Millwood",
+  "credit": "Enter · March 1985",
+  "creditNote": "Apple Sampler Library, printed p. 40.",
+  "description": "A tiny program that draws an ever-changing quilt.",
+  "pageRefs": [
+    {
+      "publication": "Apple Sampler Library · Cauzin Systems · 1985",
+      "link": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20",
+      "page": 20,
+      "area": [
+        [
+          0.078756,
+          0.268154,
+          0.079766,
+          0.331786
+        ]
+      ],
+      "caption": "One printed strip contains Kaleidoscope."
+    }
+  ],
+  "barcodeCount": 1,
+  "trial": "Twelve different patterns appeared in 90 seconds of Apple II time.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "40",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=20"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Earlier publication"
+  },
+  "dateNote": "Credited to the March 1985 issue of Enter.",
+  "stripHeader": "0000005901634b414c45494401000000",
+  "hint": "Watch the colored squares change. Pause to hold a pattern.",
+  "player": "graphics"
+}

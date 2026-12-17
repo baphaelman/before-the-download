@@ -1,0 +1,36 @@
+{
+  "id": "music-composer",
+  "title": "Music Composer",
+  "platform": "Apple II",
+  "category": "Sound",
+  "source": "Apple Sampler Library p. 32",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=32",
+  "sources": [
+    "Apple Sampler Library p. 32"
+  ],
+  "programHashes": [
+    "7d740a108ba34ae87820f4d5255d387e1fd425fe8ff20508cd380ac991586d6d"
+  ],
+  "edition": "e11c9df2a08f75baf59d831663780bb25912ac969c30cd9b71625dff43c5bb05",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Play three octaves of music on three rows of the Apple II keyboard.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "65",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=32"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Source book"
+  },
+  "dateNote": "Home Applications and Games for the Apple II Computers by Timothy P. Banse is the source credited in the sampler.",
+  "stripHeader": "00000060067c4d555349432e01000000",
+  "player": "music",
+  "hint": "Use the on-screen keys or play the three rows of letters on your keyboard.",
+  "trial": "We compared all 24 keys with the same program on an emulated Apple II. All 11,056 speaker changes matched, including the timing within each note."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "love",
+  "title": "Love",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Apple Sampler Library p. 30",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30",
+  "sources": [
+    "Apple Sampler Library p. 30"
+  ],
+  "programHashes": [
+    "975ef75ebf6a504a9e83ac69adc06792032d8a0c959b538b7083f1d44794aa93"
+  ],
+  "edition": "1c30958a74d6e8a1c1dee450326779ff7a9ea4863b7843fed64c4d9f2b5060ce",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Your message repeats across the paper. The gaps spell out Robert Indiana’s LOVE.",
+  "printings": [
+    {
+      "publication": "Apple Sampler Library",
+      "printed": "1985",
+      "page": "60",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20Apple%20Sampler%20Library.pdf#page=30"
+    }
+  ],
+  "author": "David H. Ahl",
+  "dated": {
+    "year": 1976,
+    "label": "Source book"
+  },
+  "dateNote": "The Best of Creative Computing, volume 1 is the source credited in the sampler.",
+  "stripHeader": "000000b405384c4f56452e5301000000",
+  "hint": "Type a message or choose Use page text for the 1985 example. Press Return, then any key to print.",
+  "player": "printer",
+  "trial": "With the message from page 60, the program put ink and blanks in the same 2,160 positions as the printed example."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "red2blue",
+  "title": "Red to Blue",
+  "platform": "IBM PC",
+  "category": "Utility",
+  "source": "BYTE · July & August 1986",
+  "url": "https://archive.org/details/byte-magazine-1986-07/page/n186/mode/1up",
+  "status": "archive",
+  "permission": "public-domain",
+  "notice": "This is a Public Domain utility. Use it freely.",
+  "evidence": "https://archive.org/details/byte-magazine-1986-08/page/n326/mode/1up",
+  "description": "An Apple text file could arrive on a PC as one long line. This 562-byte utility fixed the missing line breaks.",
+  "trial": "Two editions of BYTE yielded exactly the same program. Both instruction files identify the utility as public domain.",
+  "programHashes": [
+    "ab860f14250d9c32333325bd0a11a9dbc96bc0436ff9ed01885e90f7d68ef6d0"
+  ],
+  "printings": [
+    {
+      "publication": "BYTE",
+      "printed": "July 1986",
+      "page": "183",
+      "url": "https://archive.org/details/byte-magazine-1986-07/page/n186/mode/1up"
+    },
+    {
+      "publication": "BYTE",
+      "printed": "August 1986",
+      "page": "293",
+      "url": "https://archive.org/details/byte-magazine-1986-08/page/n326/mode/1up"
+    }
+  ],
+  "dateNote": "The same utility was recovered from both BYTE issues. Its original creation date is unconfirmed."
+}
