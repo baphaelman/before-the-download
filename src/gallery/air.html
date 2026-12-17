@@ -1,9 +1,11 @@
-<section id="finds" class="room" data-room hidden>
- <header class="findHead">
-  <h1>New finds</h1>
-  <nav aria-label="Jump to a discovery"><a href="#finds/bubbles">The TV signal</a><a href="#finds/stereo">The stereo</a><a href="#finds/flower">The flower</a><a href="#finds/disk">The disk</a></nav>
- </header>
- <article id="find-bubbles" class="findStory" tabindex="-1">
+<section id="air" class="room" data-room hidden>
+ <a href="#exhibits" class="goBack">{{left}} All exhibits</a>
+ <div class="exhibitName">
+  <div><div class="objectLabel">Exhibit 04 &nbsp; / &nbsp; 1985–1988</div><h1>Over the Air</h1>
+   <p>Some programs came through the television or the radio, free to anyone tuned in. A teletext adapter or a cassette recorder was enough to catch them.</p></div>
+  <nav class="roomJumps" aria-label="Jump to a broadcast"><a href="#air/bubbles">BBC television</a><a href="#air/stereo">Dutch radio</a></nav>
+ </div>
+ <article id="find-bubbles" data-slug="bubbles" class="findStory" tabindex="-1">
   <header><span class="objectLabel">BBC1 &nbsp; / &nbsp; 28 December 1985</span>
    <h2>What else did you tape <em>off the telly?</em></h2>
   </header>
@@ -35,7 +37,7 @@
   </div>
   <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. We recorded 43 seconds of the recovered program running on a BBC Micro emulator, <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>.</p>
  </article>
- <article id="find-stereo" class="findStory" tabindex="-1">
+ <article id="find-stereo" data-slug="stereo" class="findStory" tabindex="-1">
   <header><span class="objectLabel">NOS Hobbyscoop &nbsp; / &nbsp; Netherlands, 1988</span>
    <h2>Why is she talking <em>over herself?</em></h2>
   </header>
@@ -64,48 +66,6 @@
   </div>
   <p class="findingSource">We took these seven seconds from the <a href="https://ub.fnwi.uva.nl/computermuseum/hsdata.html" target="_blank" rel="noreferrer">University of Amsterdam’s stereo transfer</a> of <em>The Best of Basicode 5</em>. We kept the voices in sync, cut the long steady tones and turned down the buzz. We decoded Leo Janssen’s <em>Hoofdrekenen</em> and Frans Verberkt’s <em>Bingo 75</em> from the full track. Both match <a href="https://github.com/robhagemans/basicode/tree/master/Best_of_Basicode_5" target="_blank" rel="noreferrer">Hagemans’s copies</a>. His interpreter runs them in Dutch with our English tips alongside.</p>
  </article>
- <article id="find-flower" class="findStory" tabindex="-1">
-  <header><span class="objectLabel">Brother &nbsp; / &nbsp; Punch card 19D</span>
-   <h2>Who told the flower <em>to turn red?</em></h2>
-  </header>
-  <div class="storyWords">
-   <p>There are 373 holes in this knitting pattern. One of them picks out a single green stitch in the stem. Try finding the same stitch in the wool.</p>
-   <p>As the card passed through a Brother knitting machine, a row of holes selected needles. We couldn’t get the leaves to line up with the holes until we tried reading the card from right to left.</p>
-   <p>Then we spotted a star in the margin. It was an instruction for the person at the machine. When the star reached the slot, it was time to change the yarn.</p>
-   <a class="lineLink" href="#contribute/flower">Have you knitted this flower? {{right}}</a>
-  </div>
-  <div class="findObject textile">
-   <div class="sampleBook">
-    <button data-photo="flower-card" aria-label="Enlarge the complete punch card"><span class="studyCard"><img data-excerpt="flower-card.png" alt="Diagram of Brother punch card 19D"><i></i></span></button>
-    <button data-photo="flower-swatch" aria-label="Enlarge the original knitted swatch"><span class="studyWool"><img data-excerpt="flower-portrait.jpg" alt="A bright red flower on a dark green stem, knitted in cream wool"><i></i></span></button>
-   </div>
-   <div class="stitchKeys" role="group" aria-label="Match holes to stitches">
-    <button data-stitch="all" aria-pressed="true">All</button><button data-stitch="20">Stem</button><button data-stitch="14">Leaves</button><button data-stitch="30">Petals</button><button data-stitch="star">Star</button>
-   </div>
-   <p id="stitchCaption" aria-live="polite">Choose a detail to match the holes to the yarn. Select either picture to enlarge it.</p>
-  </div>
-  <p class="findingSource">From the <a target="_blank" rel="noreferrer" href="https://mkmanuals.com/downloadable/download/sample/sample_id/836/#page=32">Brother Series D cards</a> and the <a target="_blank" rel="noreferrer" href="https://s3.amazonaws.com/xenaknits/machine-pdfs/brother_kh830_836_ug.pdf#page=50">knitting instructions</a>. These are two pictures in a manual. Our marks show where the holes line up with the stitches. We’d love to compare them with a piece someone has kept.</p>
- </article>
- <article id="find-disk" class="findStory" tabindex="-1">
-  <header><span class="objectLabel">Apple II floppy &nbsp; / &nbsp; Disk 303B, 1980s</span>
-   <h2>A reader’s disk <em>from the 1980s</em></h2>
-  </header>
-  <div class="storyWords">
-   <p>Someone filled this floppy with programs. Seventeen of its 24 files are identical, byte for byte, to files we read from printed strips in this museum: Bubble Sort, Starwatch, Bongo Bash, Composite Biorhythms and more.</p>
-   <p>Look at the end of the list. STRIPPER is the program Cauzin advertised for printing your own strips, dated 1986. DIBIT.TEST asks you to “carefully align reader over data strip” and rates the strip from DISCARD to EXCELLENT. Someone also ran Softball Stats: its team file, RANGERS, holds a single player, JOE BLOW.</p>
-   <p>We think it belonged to someone who owned a Cauzin reader. We can’t prove it. It could also be a copy of a demonstration disk from Cauzin.</p>
-   <a class="lineLink" href="#contribute/disk">Did you own a Softstrip reader? {{right}}</a>
-  </div>
-  <div class="findObject diskObject">
-   <div class="diskScreens">
-    <figure><img data-excerpt="disk-303b-1.png" width="280" height="192" alt="Apple II screen. CATALOG of disk volume 254: Bubble Sort, Poster Printer, Lunatic, Starwatch, Car Cost, Tower Puzzle, Castle Game, Bongo Bash and its shapes, Orrery, Rangers, Kentucky Derby, Softball Stats, Spinner, Spinner Demo1, Red2Blue and Readthis."><figcaption>First screen</figcaption></figure>
-    <figure><img data-excerpt="disk-303b-2.png" width="280" height="192" alt="Apple II screen. The rest of the catalog: Stripper.I, Dibit.Test, Stripper.E, Rangers.Num, Comp.Bio and Copyrights."><figcaption>After a key press</figcaption></figure>
-   </div>
-   <p class="diskCaption">The disk’s catalog as an Apple II shows it. We started DOS 3.3 in our Apple II player, put in a copy of the disk and typed CATALOG. The Apple stops when the screen is full.</p>
-   <p class="diskCaption">In the museum: <a href="#item/bubble-sort">Bubble Sort</a> · <a href="#item/poster-printer">Poster Printer</a> · <a href="#item/lunatic">Lunatic</a> · <a href="#item/starwatch">Starwatch</a> · <a href="#item/car-cost">Car Cost</a> · <a href="#item/tower-puzzle">Tower Puzzle</a> · <a href="#item/castle-game">Castle Game</a> · <a href="#item/bongo-bash">Bongo Bash</a> · <a href="#item/orrery">Orrery</a> · <a href="#item/kentucky-derby">Kentucky Derby</a> · <a href="#item/softball-stats">Softball Stats</a> · <a href="#item/spinner-demo1">Spinner Demo1</a> · <a href="#item/comp-bio">Composite Biorhythms</a> · <a href="#item/red2blue">Red to Blue</a></p>
-  </div>
-  <p class="findingSource">Disk 303B is in the <a href="https://archive.org/details/RonFenley1980sAppleFloppyCollection" target="_blank" rel="noreferrer">Ron Fenley 1980s Apple Floppy Collection</a> at the Internet Archive: 854 disks Ron Fenley sent to Jason Scott in 2015, most of the first box from the Houston Area Apple Users’ Group public-domain library. <a href="https://discmaster.textfiles.com/browse/16417/RonFenley1980sAppleFloppyCollection.zip/Ron%20Fenley%201980s%20Apple%20Floppy%20Collection/BOX%201/303B.dsk/" target="_blank" rel="noreferrer">See its files on discmaster</a>. We don’t keep a copy here. The 17th match is COPYRIGHTS, a short text printed as its own strip. Two more files hold Red to Blue, a PC utility from the same strips, and its notes.</p>
- </article>
  <dialog id="radioDialog" aria-labelledby="radioTitle">
   <div class="radioHeader"><h2 id="radioTitle"></h2><button id="radioClose">Close {{close}}</button></div>
   <p role="status" id="radioLoading" hidden></p>
@@ -118,4 +78,5 @@
   </div>
   <dialog id="radioPrintout" aria-label="Bingo printer"><div class="radioHeader"><button>Close {{close}}</button><button id="saveCards">Save paper as PNG</button></div><pre></pre></dialog>
  </dialog>
+ <div class="adjacent"><a href="#cards" class="lineLink">Next exhibit &nbsp; / &nbsp; Punch Cards {{right}}</a></div>
 </section>

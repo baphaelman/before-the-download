@@ -81,15 +81,17 @@ const grain='<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140"><f
 
 const policy="default-src 'none'; img-src 'self' data: blob: https://archive.org https://*.archive.org https://www.brutaldeluxe.fr/projects/cassettes/apple/; font-src data:; media-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05L_Hoofdrekenen.bc2 https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05R_Bingo75.bc2 https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/apple.rom https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/Apple%20Disk%20II%2016%20Sector%20Interface%20Card%20ROM%20P5%20-%20341-0027.bin-with-D4-D7%20data%20bits%20swapped.bin https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/Apple%20DOS%203.3%20August%201980.dsk https://iiif.archive.org/image/iiif/3/ https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; frame-src 'none'";
 const common=['style','print/exhibit','museum/gallery','museum/entrance','pascal/style','tape/style','machine/style','mac/accessory','mac/style','records/dress','records/style'].map(n=>file('src/'+n+'.css')).join('\n');
-const ui=['museum','rooms','vinyl','detail','analog-gallery','finish','object','launch','print','issue','web'].map(n=>read(n+'.css')).join('\n');
+const ui=['museum','rooms','vinyl','detail','analog-gallery','finish','object','launch','print','issue','web','structure'].map(n=>read(n+'.css')).join('\n');
 const star=Array.from({length:36},(_,i)=>{const a=i*Math.PI/18,q=i%2?42:50;return (50+q*Math.cos(a)).toFixed(2)+'% '+(50+q*Math.sin(a)).toFixed(2)+'%'}).join(',');
 const css=(common+'\n'+ui).replaceAll('@@STAR@@',star).replaceAll('@@FONTS@@',fontCSS).replaceAll('@@GRAIN@@','data:image/svg+xml;base64,'+Buffer.from(grain).toString('base64'));
 const cssPath='/site-'+hash(css).slice(0,12)+'.css';
 let html=read('frame.html').replace('/site.css',cssPath).replace('/gallery.js',js);
-for(const [key,text] of Object.entries({HOME:read('home.html'),ROOMS:read('rooms.html'),FINDS:read('finds.html'),ISSUE:read('issue.html'),PLAYER:player,DIALOGS:dialogs,INK:ink})){
+for(const [key,text] of Object.entries({HOME:read('home.html'),ROOMS:read('rooms.html'),AIR:read('air.html'),CARDS:read('cards.html'),STORIES:read('stories.html'),ISSUE:read('issue.html'),PLAYER:player,DIALOGS:dialogs,INK:ink})){
  html=html.replaceAll('@@'+key+'@@',()=>text)
 }
 const aliases={'MacUser8612December1986':'mac','byte-magazine-1986-08':'byte','inCider_1986-05':'inc','byte-page':'byte7-187',mac10:'mac10-171'};
+const paperCount=siteData.entries.filter(r=>!r.medium).length;
+html=html.replaceAll('@@COUNT@@',String(siteData.entries.length+3)).replaceAll('@@PAPER@@',String(paperCount));
 html=html.replaceAll('{{mark}}',logo).replace(/\{\{([a-zA-Z]+)\}\}/g,(_,n)=>symbol(n));
 html=html.replace(/src="@@[AV]@@([a-zA-Z0-9_-]+)\.jpe?g"/g,(_,n)=>'data-photo-src="'+(aliases[n]||n)+'"');
 const manifest=object(app+'photos.json');
@@ -117,6 +119,11 @@ for(const r of routes){
  }
  if(/@@[A-Z]+@@|museum-work|file:\/\//.test(out))throw Error('Check public markup '+r.path);
  writeFileSync(docs+r.path+'index.html',out)
+}
+// The museum's first day had a New finds section. Its addresses now lead to the rooms and stories.
+for(const [from,to] of Object.entries({'/finds/':'/stories/','/finds/bubbles/':'/air/bubbles/','/finds/stereo/':'/air/stereo/','/finds/flower/':'/cards/flower/','/finds/disk/':'/stories/readers/'})){
+ folder(docs+from);
+ writeFileSync(docs+from+'index.html','<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved · Before the Download</title><link rel="canonical" href="https://beforethedownload.org'+to+'"><meta http-equiv="refresh" content="0; url='+to+'"><meta name="robots" content="noindex"><p>This page moved to <a href="'+to+'">'+to+'</a>.</p></html>\n')
 }
 copyFileSync(brand+'sitemap.xml',docs+'sitemap.xml');
 writeFileSync(docs+'CNAME','beforethedownload.org\n');

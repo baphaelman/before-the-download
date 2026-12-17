@@ -123,7 +123,7 @@
 @media(max-width:770px){
  .findHead{display:block;margin:12px 0 16px}
  .findHead nav{margin-top:12px;gap:17px;font-size:14px}
- #finds .findStory{display:flex;flex-direction:column;padding-block:30px}
+ :is(#air,#cards,#stories) .findStory{display:flex;flex-direction:column;padding-block:30px}
  .findStory header{align-self:start}
  .findStory h2{max-width:18ch;font-size:clamp(39px,7.2vw,54px)}
  .findObject{max-width:555px;margin:22px auto 0}
@@ -167,7 +167,7 @@
 }
 #contribute .wantedLinks{display:block;padding:0;width:100%}
 #contribute .wantedLinks a{width:100%;margin:0;gap:15px;font-size:16px}
-#finds .findHead nav{margin-inline:0;justify-content:space-between}
+:is(#air,#cards,#stories) .findHead nav{margin-inline:0;justify-content:space-between}
 @media(max-width:770px){.findHead nav{width:100%;max-width:440px}}
 #radioDialog,#radioPrintout{height:fit-content;min-height:0}
 #rowRun{position:absolute;top:46.1%;height:4.6%;width:80%;left:8%;border:1.5px dashed #fff;outline-offset:1px;cursor:pointer;background:transparent;padding:0}

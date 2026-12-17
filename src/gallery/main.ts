@@ -11,7 +11,8 @@ import {record} from '../museum/library';
 import {stopSource} from '../print/view';
 import {dispose} from '../museum/play';
 import {inkExample} from '../museum/scans';
-import {collections} from './library';
+import {collections,tile} from './library';
+import storylines from './storylines.json';
 import {backLabel,find,connectSaves,historyShelf,nice} from './visitor';
 const photo=$('photo') as HTMLDialogElement,inspection=$('inspectPhoto');
 const inspector=inspection.querySelector('img')!;
@@ -160,6 +161,8 @@ $('licenses').innerHTML=data.notices.map(([title,v]:[string,string])=>'<h3>'+esc
 
 let ink:ReturnType<typeof inkExample>|undefined,three:ReturnType<typeof frontPages>|undefined;
 const library=collections();
+// Each story's shelf holds the real programs it talks about.
+for(const shelf of document.querySelectorAll<HTMLElement>('[data-shelf]'))shelf.innerHTML=shelf.dataset.shelf!.split(' ').map(id=>tile(find(id),'output')).join('');
 tapes();const discoveries=stories();
 const sides=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-face-id]'));
 for(const btn of sides){
@@ -182,12 +185,13 @@ for(const btn of sides){
 }
 connectSaves(library.savedChanged);
 const headings:Record<string,string>={
- finds:'New finds',incider:'Bongo’s Bash · inCider, May 1986', home:'',exhibits:'Exhibits',library:'Library',paper:'Paper Programs',tapes:'Cassette Tapes',flexi:'Flexi Discs',contribute:'Contribute',about:'About',how:'From ink to instructions',sources:'Sources & credits'
+ stories:'Stories',air:'Over the Air',cards:'Punch Cards',incider:'Bongo’s Bash · inCider, May 1986', home:'',exhibits:'Exhibits',library:'Library',paper:'Paper Programs',tapes:'Cassette Tapes',flexi:'Flexi Discs',contribute:'Contribute',about:'About',how:'From ink to instructions',sources:'Sources & credits'
 };
 let previous='',returnTo='library',y=0,lastViewed='',serial=0;
 let trigger:HTMLElement|null=null;
 history.scrollRestoration='manual';
 const rooms=Array.from(document.querySelectorAll<HTMLElement>('[data-room]'));
+const part=(room:string,slug:string)=>document.querySelector<HTMLElement>('#'+room+' [data-slug="'+slug+'"]');
 function showOnly(id:string){
  rooms.forEach(room=>room.hidden=room.id!==id)
 }
@@ -215,12 +219,12 @@ function route(explicit=false){
  const pane=root==='exhibits'?'home':root;
  document.body.classList.toggle('subpage',pane!=='home');
  document.body.dataset.program=r?.id||'';showOnly(pane);
- discoveries.route(pane==='finds');
+ discoveries.route(pane==='air');
  const title=links.get(path)?.headline||(r?nice(r):headings[root]);
  document.title=(title?title+' · ':'')+'Before the Download';
  for(const a of document.querySelectorAll<HTMLAnchorElement>('.exNav a,.tools a')){
   const active=pane==='library'&&['saved','search'].includes(slug)?'library/'+slug:
-   ['exhibits','paper','incider','tapes','flexi','how'].includes(root)?'exhibits':
+   ['exhibits','paper','incider','tapes','flexi','how','air','cards'].includes(root)?'exhibits':
    pane==='record'?(returnTo.startsWith('library')?'library':'exhibits'):pane==='sources'?'about':pane;
   if(a.dataset.dest===active||a.hash==='#'+active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  }
@@ -239,6 +243,16 @@ function route(explicit=false){
   const ask=document.createElement('a');ask.textContent='Email Raphaël about '+nice(r);
   ask.href='mailto:'+museumEmail+'?subject='+encodeURIComponent('About '+nice(r))+'&body='+encodeURIComponent('Exhibit: https://beforethedownload.org'+(links.get(path)?.path||address('item/'+r.id))+'\r\n\r\n');
   author.append('Did you help make or preserve this program? ',ask,'.');
+  const parts=storylines.filter(s=>s.ids.includes(r.id));
+  if(parts.length){
+   const line=document.createElement('p');line.className='partOf';
+   line.append(parts.length>1?'Part of the stories ':'Part of the story ');
+   parts.forEach((s,i)=>{
+    const a=document.createElement('a');a.href='#stories/'+s.slug;a.textContent=s.title;
+    if(i)line.append(i===parts.length-1?' and ':', ');line.append(a)
+   });
+   line.append('.');$('facts').append(line)
+  }
   $('facts').append(author);
   if(r.id==='bongo-bash'){
    const readOn=document.createElement('a');readOn.className='lineLink issueLink';readOn.href='#incider';
@@ -255,8 +269,8 @@ function route(explicit=false){
   window.scrollTo(0,y);
   const from=trigger?.isConnected&&trigger.getClientRects().length?trigger:document.querySelector<HTMLElement>('[data-room]:not([hidden]) a[href="#item/'+lastViewed+'"]');
   (from||$('content')).focus({preventScroll:true});trigger=null
- }else if(root==='finds'&&slug&&$('find-'+slug)){
-  const story=$('find-'+slug);story.focus({preventScroll:true});story.scrollIntoView({block:'start'})
+ }else if(['air','cards','stories'].includes(root)&&slug&&part(root,slug)){
+  const story=part(root,slug)!;story.focus({preventScroll:true});story.scrollIntoView({block:'start'})
  }else if(root==='contribute'&&slug){
   lead.scrollIntoView({block:'start'});field(field('leadTitle').value?'leadSource':'leadTitle').focus({preventScroll:true})
  }else if(root==='exhibits')$('exhibits').scrollIntoView({block:'start'});
@@ -276,7 +290,7 @@ document.addEventListener('click',e=>{
  if(raw==='library/search'&&!$('library').hidden){$('search').focus({preventScroll:true});$('search').scrollIntoView({block:'nearest'});return}
  if(raw===previous){
   if(raw==='exhibits')$('exhibits').scrollIntoView();
-  else if(raw.startsWith('finds/'))$('find-'+raw.split('/')[1])?.scrollIntoView();
+  else if(/^(air|cards|stories)\//.test(raw))part(raw.split('/')[0],raw.split('/')[1])?.scrollIntoView();
   else if(raw.startsWith('contribute/'))lead.scrollIntoView();
   else if(raw==='library/saved'){library.open('saved',false);window.scrollTo(0,0)}
   else if(!raw.startsWith('item/'))window.scrollTo(0,0);

@@ -4,15 +4,17 @@ import {sourceLabel} from './images';
 import may from './issue.json';
 import {$,entries,data,escape as e} from '../settings';
 import {symbol} from './marks.mjs';
+import {excerpt} from './finds-player';
 import {find,saveButton,year,object,label,nice,saved,historyShelf} from './visitor';
 
-type Filter='all'|'print'|'discs'|'tapes'|'picks'|'listen'|'saved'|'unseen'|'seen'|'notes'|'new';
-const groups:Record<Filter,string>={all:'All',print:'Paper',tapes:'Tapes',discs:'Records',picks:'Curator’s picks',listen:'Music & sound',saved:'Saved',unseen:'Unseen',seen:'Seen',notes:'Notes',new:'New'};
+type Filter='all'|'print'|'discs'|'tapes'|'air'|'picks'|'listen'|'saved'|'unseen'|'seen'|'notes'|'new';
+const groups:Record<Filter,string>={all:'All',print:'Paper',tapes:'Tapes',discs:'Records',air:'Over the air',picks:'Curator’s picks',listen:'Music & sound',saved:'Saved',unseen:'Unseen',seen:'Seen',notes:'Notes',new:'New'};
 const isIn=(r:any,filter:string)=>{
  switch(filter){
   case 'print':return !r.medium;
   case 'discs':return r.medium==='flexi';
   case 'tapes':return r.medium==='cassette';
+  case 'air':return false;
   case 'picks':return data.picks.includes(r.id);
   case 'listen':return r.player==='music'||r.status==='music';
   case 'saved':return saved(r.id);
@@ -23,6 +25,24 @@ const isIn=(r:any,filter:string)=>{
   default:return true
  }
 };
+// Broadcast programs run in the Over the Air room, not in the program player.
+// They count in the library and open their room.
+const aired=[
+ {id:'bubbles',title:'Bubbles',platform:'BBC Micro',category:'Art',author:'Ian Trill and Peter Vince',year:1985,source:'BBC1 Ceefax, page 710',href:'#air/bubbles',image:'ceefax-0.png',caption:'Ceefax page',description:'A Christmas toast that fills, drains and refills a glass, broadcast on teletext for the BBC Micro.'},
+ {id:'hoofdrekenen',title:'Hoofdrekenen',platform:'BASICODE',category:'Learning',author:'Leo Janssen',year:1988,source:'Hobbyscoop · The Best of Basicode 5, left channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Mental arithmetic in Dutch, from the left channel of a radio CD track.'},
+ {id:'bingo-75',title:'Bingo 75',platform:'BASICODE',category:'Game',author:'Frans Verberkt',year:1988,source:'Hobbyscoop · The Best of Basicode 5, right channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Bingo cards and a number draw in Dutch, from the right channel of the same track.'}
+];
+const airIn=(filter:string)=>filter==='all'||filter==='air';
+function airTile(a:typeof aired[number]){
+ return `<article class="programTile airTile">
+  <a class="cardLink" href="${a.href}">
+   <div class="cardFace showLeaf"><img loading="lazy" src="${excerpt(a.image as any)}" alt="${a.caption} for ${e(a.title)}"><small>${a.caption}</small></div>
+   <div class="tileMeta">${a.year} <i>/</i> ${e(a.platform)}</div>
+   <h3>${e(a.title)} ${symbol('right')}</h3>
+   <p>${e(a.author)}</p><span class="cardOrigin">${e(a.source)}</span>
+  </a>
+ </article>`
+}
 const priority=[...data.picks,'floppy-dress','floppy-letters','brians-theme','masterguess','love','poster-printer','color-demosoft','ladybug','grand-prix','demo','starwatch','disk-doctor','algebra'];
 let view='output';
 export function tile(r:any,layout=view){
@@ -82,25 +102,25 @@ export function collections(){
   });
   const ids=filter==='saved'?historyShelf.favorites:filter==='seen'?historyShelf.seen:filter==='picks'?data.picks:null;
   results.sort((a,b)=>ids?ids.indexOf(a.id)-ids.indexOf(b.id):order(a)-order(b)||nice(a).localeCompare(nice(b)));
-  $('catalog').innerHTML=results.map(r=>tile(r)).join('');
-  $('resultCount').textContent=results.length+' '+(results.length===1?'program':'programs');
+  const air=airIn(filter)?aired.filter(a=>(!category.value||category.value===a.category)&&(!system.value||system.value===a.platform)&&terms.every(t=>!t||letters([a.title,a.author,a.platform,a.source,a.description,a.category,'radio television tv broadcast air',a.year].join(' ')).includes(t))):[];
+  $('catalog').innerHTML=results.map(r=>tile(r)).join('')+air.map(airTile).join('');
+  const total=results.length+air.length;
+  $('resultCount').textContent=total+' '+(total===1?'program':'programs');
   const elsewhere=$('foundElsewhere');
-  const matches=$('finds')&&terms[0]&&filter==='all'&&!category.value&&!system.value?[
+  const matches=terms[0]&&filter==='all'&&!category.value&&!system.value?[
    ['incider','Before Doom · John and Ralph Romero in the May 1986 issue of inCider',[...may.searchTerms,...may.aliases].join(' ')],
-   ['bubbles','Bubbles · A Christmas greeting from BBC1','1985 BBC Micro television TV video VHS Ian Trill Peter Vince Ceefax teletext'],
-   ['stereo','Hoofdrekenen & Bingo 75 · One track, two programs','1988 Hobbyscoop NOS CD maths math mental arithmetic Dutch Netherlands radio audio stereo Basicode'],
    ['flower','A knitted flower · Brother 19D','knitting machine knit punch card yarn stitches wool pattern']
   ].filter(list=>terms.every(t=>letters(list.join(' ')).includes(t))):[];
   elsewhere.hidden=!matches.length;
-  elsewhere.innerHTML=matches.map(([id,title])=>id==='incider'?'<a href="#incider"><span class="objectLabel">On paper</span>'+title+symbol('right')+'</a>':'<a href="#finds/'+id+'"><span class="objectLabel">New finds</span>'+title+symbol('right')+'</a>').join('');
-  $('nothing').hidden=!!results.length||!!matches.length;
-  if(matches.length&&!results.length)$('resultCount').textContent=matches.length+(matches.length===1?' story':' stories');
+  elsewhere.innerHTML=matches.map(([id,title])=>id==='incider'?'<a href="#incider"><span class="objectLabel">On paper</span>'+title+symbol('right')+'</a>':'<a href="#cards/'+id+'"><span class="objectLabel">Punch cards</span>'+title+symbol('right')+'</a>').join('');
+  $('nothing').hidden=!!total||!!matches.length;
+  if(matches.length&&!total)$('resultCount').textContent=matches.length+(matches.length===1?' story':' stories');
   $('nothing').textContent=filter==='saved'&&!historyShelf.favorites.length?'Choose the heart on a program to save it here.':filter==='notes'&&!entries.some(r=>historyShelf.note(r.id))?'Open a program and choose Note to save a thought.':'No programs in this view. Try another search or clear the filters.';
   $('resetSearch').style.visibility=filter==='all'&&!input.value&&!system.value&&!category.value?'hidden':'visible';
   for(const b of filters.querySelectorAll<HTMLButtonElement>('button')){
    const id=b.dataset.filter!;
    b.setAttribute('aria-pressed',String(id===filter));
-   b.querySelector('span')!.textContent=String(entries.filter(r=>isIn(r,id)).length)
+   b.querySelector('span')!.textContent=String(entries.filter(r=>isIn(r,id)).length+(airIn(id)?aired.length:0))
   }
  }
  filters.innerHTML=options.filter(([k])=>k!=='new'||entries.some(r=>isIn(r,k))).map(([k,title])=>`<button data-filter="${k}" type="button">${title}<span></span></button>`).join('');

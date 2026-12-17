@@ -1,0 +1,98 @@
+[
+ {
+  "slug": "analog",
+  "title": "Back into the analog world",
+  "ids": [
+   "floppy-dress",
+   "floppy-letters",
+   "poster-printer",
+   "love",
+   "word-search",
+   "mailing-list",
+   "sunrise",
+   "softball-stats",
+   "tiny-typer"
+  ]
+ },
+ {
+  "slug": "adverts",
+  "title": "Who paid for the page?",
+  "ids": [
+   "ant-race",
+   "apple-badminton",
+   "beep-customizer",
+   "bongo-bash",
+   "bubble-sort",
+   "cash-budget",
+   "catalog-plus",
+   "cauzin-demo",
+   "cider-zap",
+   "comet-halley",
+   "comet-quiz",
+   "comp-bio",
+   "concentration",
+   "demo",
+   "dino-math",
+   "ecto-blaster",
+   "electric-abacus",
+   "grand-prix",
+   "happy-birthday",
+   "hour-glass",
+   "kentucky-derby",
+   "ladybug",
+   "loan-reduction",
+   "m-battleship",
+   "mailing-list",
+   "marble-mania",
+   "masterguess",
+   "menumaker",
+   "organ-apple",
+   "poster-printer",
+   "red2blue",
+   "robot-minefield",
+   "scramble",
+   "scroll-demo",
+   "softball-stats",
+   "spinner-demo1",
+   "stack-attack",
+   "starwatch",
+   "switch",
+   "tele-psych",
+   "text-demo",
+   "tiny-typer",
+   "tower-puzzle"
+  ]
+ },
+ {
+  "slug": "readers",
+  "title": "Somebody really did this",
+  "ids": [
+   "bubble-sort",
+   "poster-printer",
+   "lunatic",
+   "starwatch",
+   "car-cost",
+   "tower-puzzle",
+   "castle-game",
+   "bongo-bash",
+   "orrery",
+   "kentucky-derby",
+   "softball-stats",
+   "spinner-demo1",
+   "comp-bio",
+   "red2blue"
+  ]
+ },
+ {
+  "slug": "sharing",
+  "title": "How much fits on one thing?",
+  "ids": [
+   "floppy-dress",
+   "floppy-letters",
+   "grand-prix",
+   "robot-minefield",
+   "kentucky-derby",
+   "stuntcopter"
+  ]
+ }
+]

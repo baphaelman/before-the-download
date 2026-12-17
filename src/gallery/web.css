@@ -105,9 +105,9 @@
 @media(max-width:420px){#leadForm .entryBtns{gap:15px}#leadForm .solid{font-size:14px;padding-inline:12px}#leadForm #copyLead{font-size:14px}}
 .makerLink{margin:15px 0 26px;border-top:1px solid var(--line);padding-top:18px;color:var(--ink);font-size:16px}
 .makerLink a,.macImport .note a{color:var(--rubric);text-underline-offset:3px}
-#finds [hidden]{display:none!important}
-#finds #rowRun{top:45.88%;height:4.55%;left:8%;width:82%}
-#finds .tvKeys button{min-height:48px}
+:is(#air,#cards,#stories) [hidden]{display:none!important}
+:is(#air,#cards,#stories) #rowRun{top:45.88%;height:4.55%;left:8%;width:82%}
+:is(#air,#cards,#stories) .tvKeys button{min-height:48px}
 .bylines a:first-child img{background:#000;object-fit:contain}
 .bylines a:last-child img{object-position:center}
 .pickCanvas .windowImage{background:#f2eedf}

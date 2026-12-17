@@ -1,0 +1,54 @@
+/* Five rooms by medium and stories across them (December 2026 restructure). */
+.mediaRow{grid-template-columns:repeat(6,minmax(0,1fr))}
+.mediaRow .showcase{grid-column:span 2}
+.mediaRow .airShow,.mediaRow .cardShow{grid-column:span 3}
+.airShow .displayCase,.cardShow .displayCase{aspect-ratio:2.43}
+.airShow .displayCase{background:#5a6f86}
+.cardShow .displayCase{background:#b9c8a4}
+.airScreen,.airDisc,.cardSheet,.cardWool{position:absolute;display:block;box-shadow:0 1.2cqw 2.4cqw #1d130a40}
+.airScreen{left:9%;top:13%;width:47%;transform:rotate(-3deg);border:1.1cqw solid #241e19;border-radius:1.4cqw;background:#000}
+.airDisc{right:10%;top:18%;width:27%;transform:rotate(6deg)}
+.cardSheet{left:14%;top:-8%;width:26%;transform:rotate(-8deg);background:#fff}
+.cardWool{right:15%;top:12%;width:33%;transform:rotate(5deg)}
+.airScreen img,.airDisc img,.cardSheet img,.cardWool img{width:100%;display:block}
+.storyRow .bylines{grid-template-columns:repeat(4,minmax(0,1fr))}
+.roomJumps{display:flex;flex-wrap:wrap;gap:clamp(18px,2vw,31px);font-weight:600;align-self:end}
+.roomJumps a{text-underline-offset:.32em;text-decoration-color:var(--rust);padding:8px 0}
+.storyIndex{list-style:none;margin:0 0 clamp(20px,2vw,32px);padding:0;border-top:1px solid var(--line)}
+.storyIndex a{display:grid;grid-template-columns:3.2em minmax(0,1.1fr) minmax(0,1fr);align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.storyIndex b{font:500 clamp(20px,1.7vw,27px)/1.2 var(--sans);letter-spacing:-.035em}
+.storyIndex small{font-size:15px;color:#5d584e}
+.storyIndex a:is(:hover,:focus-visible) b{color:var(--rust)}
+.storyEssay{grid-template-areas:"heading object" "copy object" "shelf shelf"}
+.storyObjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);align-self:start}
+.storyFigure{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
+.storyFigure img{width:100%;aspect-ratio:.78;object-fit:cover;object-position:50% 0;background:#ece3cc;box-shadow:1px 2px 4px #361e1333}
+.storyFigure span{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#9d301d}
+.storyFigure:is(:hover,:focus-visible) span{text-decoration:underline}
+.storyFigure.contrast img{outline:3px solid var(--rust);outline-offset:-3px}
+.storyShelf{grid-area:shelf;margin-top:clamp(28px,2.6vw,42px)}
+.storyShelf h3{font:600 clamp(17px,1.42vw,23px)/1.18 var(--sans);letter-spacing:-.038em;margin:0 0 16px}
+.storyShelf .cardsRow{grid-template-columns:repeat(3,minmax(0,1fr))}
+.curatorQuote,.periodQuote{margin:1.1em 0 0;padding:0 0 0 18px;border-left:3px solid var(--rust)}
+.curatorQuote p,.periodQuote p{font:400 clamp(20px,1.7vw,26px)/1.3 var(--serif)!important;letter-spacing:-.02em;color:var(--ink)!important}
+.curatorQuote footer,.periodQuote footer{margin-top:8px;font-size:14px;color:#5d584e}
+.storyPart{grid-area:shelf;grid-template-areas:"heading object" "copy object" "source source";margin-top:clamp(28px,2.6vw,42px);border-top:1px solid var(--line)}
+.storyPart h3{font:400 clamp(34px,3.2vw,52px)/1 var(--serif);letter-spacing:-.05em;margin:14px 0 18px}
+#story-readers{grid-template-areas:"heading object" "copy object" "shelf shelf"}
+.partOf{margin-top:14px}
+.partOf a{text-decoration:underline;text-underline-offset:.15em}
+@media(max-width:1060px){.storyRow .bylines{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.storyRow .bylines a:nth-child(3):before{display:none}}
+@media(max-width:770px){
+ .storyEssay,.storyPart{display:flex;flex-direction:column}
+ .storyObjects{max-width:555px;margin:22px 0 0;width:100%}
+ .storyShelf .cardsRow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .storyIndex a{grid-template-columns:2.4em minmax(0,1fr)}
+ .storyIndex small{grid-column:2}
+}
+@media(max-width:700px){
+ .mediaRow{grid-template-columns:1fr}
+ .mediaRow .showcase,.mediaRow .airShow,.mediaRow .cardShow{grid-column:auto}
+ .airShow .displayCase,.cardShow .displayCase{aspect-ratio:1.72}
+ .storyRow .bylines{grid-template-columns:1fr}
+ .storyRow .bylines a:before{display:none}
+}
