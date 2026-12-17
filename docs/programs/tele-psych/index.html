@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob: https://archive.org https://*.archive.org https://www.brutaldeluxe.fr/projects/cassettes/apple/; font-src data:; media-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05L_Hoofdrekenen.bc2 https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05R_Bingo75.bc2 https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/apple.rom https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/Apple%20Disk%20II%2016%20Sector%20Interface%20Card%20ROM%20P5%20-%20341-0027.bin-with-D4-D7%20data%20bits%20swapped.bin https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/Apple%20DOS%203.3%20August%201980.dsk https://iiif.archive.org/image/iiif/3/ https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob: https://archive.org https://*.archive.org https://www.brutaldeluxe.fr/projects/cassettes/apple/; font-src data:; media-src data: blob:; connect-src 'self' https://bbc.xania.org/roms/os.rom https://bbc.xania.org/roms/BASIC.ROM https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05L_Hoofdrekenen.bc2 https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05R_Bingo75.bc2 https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/apple.rom https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/Apple%20Disk%20II%2016%20Sector%20Interface%20Card%20ROM%20P5%20-%20341-0027.bin-with-D4-D7%20data%20bits%20swapped.bin https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/Apple%20DOS%203.3%20August%201980.dsk https://iiif.archive.org/image/iiif/3/ https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; frame-src 'none'">
 <title>Tele-Psych | Apple II · Nibble · June 1986 | Before the Download</title>
 <meta name="description" content="Show a guest an Apple that seems to hold a conversation. The replies come from a friend typing at a second Apple on the other end of a phone line.">
 <link rel="canonical" href="https://beforethedownload.org/programs/tele-psych/">
@@ -26,7 +26,7 @@
 <link rel="icon" href="/identity/letter.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="/identity/letter-180.png" sizes="180x180">
 
-<link rel="stylesheet" href="/site-0946184345b1.css">
+<link rel="stylesheet" href="/site-589b88f04ad5.css">
 </head>
 <body>
 <a href="#content" class="skip">Skip to content</a>
@@ -525,17 +525,17 @@
     </div>
     <div class="tvKeys" role="group" aria-label="Choose a Ceefax page or watch the greeting">
      <button data-tt="0" aria-pressed="true">701<span> Index</span></button><button data-tt="1" aria-pressed="false">702<span> Guide</span></button><button data-tt="2" aria-pressed="false">710<span> Data</span></button>
-     <button id="tvRun" aria-pressed="false"><svg class="sign sign-play" role="presentation" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4.75 19 12 7.5 19.25z"/></svg> Watch Bubbles</button>
+     <button id="tvRun" aria-pressed="false" data-machine="/bbc/bbc-384fbbbb7908.js"><svg class="sign sign-play" role="presentation" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 4.75 19 12 7.5 19.25z"/></svg> Watch Bubbles</button>
     </div>
    </div>
    <div class="tvReadout"><span role="status" id="tvStatus">701 · Program index</span>
     <button id="tvExpand" data-photo="ceefax">Enlarge <svg class="sign sign-expand" role="presentation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
     <div id="parts" hidden role="group" aria-label="Page 710, choose part">
      <button data-part="2">1</button><button data-part="3">2</button><button data-part="4">3</button><button data-part="5">4</button></div>
-    <div id="runningTV" hidden><button id="tvHold">Pause</button><input id="tvSeek" type="range" min="0" max="2149" step="1" value="0" aria-label="Move through the screen recording"><output id="tvTime" aria-live="off"></output></div>
+    <div id="runningTV" hidden><button id="tvHold">Pause</button></div>
    </div>
   </div>
-  <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. We recorded 43 seconds of the recovered program running on a BBC Micro emulator, <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>.</p>
+  <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. The program runs live here on <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>, a BBC Micro emulator by Matt Godbolt and contributors. When you press Watch Bubbles, your browser fetches the BBC Micro’s own system software from jsbeeb’s site. If it can’t, you see our 43-second recording instead.</p>
  </article>
  <article id="find-stereo" data-slug="stereo" class="findStory" tabindex="-1">
   <header><span class="objectLabel">NOS Hobbyscoop &nbsp; / &nbsp; Netherlands, 1988</span>
@@ -718,5 +718,5 @@
 <dialog class="photoDialog" id="photo" aria-labelledby="photoName"><div class="toolbar"><h2 id="photoName"></h2><button type="button" class="secondary" id="closePhoto">Close <svg class="sign sign-close" role="presentation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
 <div id="inspectPhoto" tabindex="0"><div class="photoSurface"><img alt=""><span class="inkOutline" hidden></span></div></div>
 <div class="photoOptions"><button class="secondary" type="button" id="scalePhoto">Zoom in</button><a target="_blank" rel="noreferrer">View source <svg class="sign sign-upRight" role="presentation" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div></dialog>
-<script src="/gallery-988450e7e047.js" defer></script>
+<script src="/gallery-f97fba517d53.js" defer></script>
 </body></html>

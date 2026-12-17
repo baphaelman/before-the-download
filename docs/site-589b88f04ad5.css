@@ -3194,9 +3194,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{
 .tvReadout{container-type:inline-size;min-height:52px;flex-wrap:nowrap;gap:7px}
 #tvExpand{margin-left:auto;height:36px;min-height:36px}
 #tvExpand .sign{width:15px}
-#runningTV{align-items:center;width:100%;gap:10px}
-#tvTime{white-space:nowrap;font:500 12px var(--mono)}
-#tvSeek{accent-color:var(--rust);height:36px;flex:1;min-width:45px;cursor:pointer}
+#runningTV{align-items:center;margin-left:auto;flex:none}
+#tvHold{height:36px;min-height:36px}
 #tvStatus{font-size:clamp(11px,3cqw,14px)}
 #parts button{min-height:36px}
 @container (width < 380px){
