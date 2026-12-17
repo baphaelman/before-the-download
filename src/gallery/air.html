@@ -25,17 +25,17 @@
     </div>
     <div class="tvKeys" role="group" aria-label="Choose a Ceefax page or watch the greeting">
      <button data-tt="0" aria-pressed="true">701<span> Index</span></button><button data-tt="1" aria-pressed="false">702<span> Guide</span></button><button data-tt="2" aria-pressed="false">710<span> Data</span></button>
-     <button id="tvRun" aria-pressed="false">{{play}} Watch Bubbles</button>
+     <button id="tvRun" aria-pressed="false" data-machine="@@BBC@@">{{play}} Watch Bubbles</button>
     </div>
    </div>
    <div class="tvReadout"><span role="status" id="tvStatus">701 · Program index</span>
     <button id="tvExpand" data-photo="ceefax">Enlarge {{expand}}</button>
     <div id="parts" hidden role="group" aria-label="Page 710, choose part">
      <button data-part="2">1</button><button data-part="3">2</button><button data-part="4">3</button><button data-part="5">4</button></div>
-    <div id="runningTV" hidden><button id="tvHold">Pause</button><input id="tvSeek" type="range" min="0" max="2149" step="1" value="0" aria-label="Move through the screen recording"><output id="tvTime" aria-live="off"></output></div>
+    <div id="runningTV" hidden><button id="tvHold">Pause</button></div>
    </div>
   </div>
-  <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. We recorded 43 seconds of the recovered program running on a BBC Micro emulator, <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>.</p>
+  <p class="findingSource">Ian Trill and Peter Vince wrote this Christmas greeting. We used <a href="https://github.com/teletext-restoration/teletext-restoration/tree/master/1985/1985-12-28/BBC1/restored" target="_blank" rel="noreferrer">teletext pages restored by T&amp;CsApply</a>. These are the recovered pages, rendered again. The program runs live here on <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>, a BBC Micro emulator by Matt Godbolt and contributors. When you press Watch Bubbles, your browser fetches the BBC Micro’s own system software from jsbeeb’s site. If it can’t, you see our 43-second recording instead.</p>
  </article>
  <article id="find-stereo" data-slug="stereo" class="findStory" tabindex="-1">
   <header><span class="objectLabel">NOS Hobbyscoop &nbsp; / &nbsp; Netherlands, 1988</span>

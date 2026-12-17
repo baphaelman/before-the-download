@@ -50,69 +50,162 @@ async function screenRecording(canvas:HTMLCanvasElement){
  return {frames,rate,draw}
 }
 
+// The BBC's own system software: OS 1.20 and BASIC II, fetched from jsbeeb's
+// site only when a visitor presses Watch Bubbles, and checked byte for byte.
+const systemROMs=[
+ ['https://bbc.xania.org/roms/os.rom','2d9fea69017864f6962704481829f95fee08446c8c3a13826d5d4e44000ac9de'],
+ ['https://bbc.xania.org/roms/BASIC.ROM','45bd55dc0f6f0f8f1fe9e2481de7def206565eec8f600ba3068b849ca4132079']
+];
+type Machine={step:(cycles:number)=>void};
+type BBC={boot:(program:Uint8Array,roms:Uint8Array[],paint:(frame:Uint32Array)=>void)=>Promise<Machine>,hz:number};
+declare global { interface Window { bbcMicro?:BBC } }
+class Unreachable extends Error {}
+let emulator:Promise<BBC>|undefined,system:Promise<Uint8Array[]>|undefined;
+function loadEmulator(src:string){
+ return emulator??=new Promise<BBC>((resolve,reject)=>{
+  if(window.bbcMicro)return resolve(window.bbcMicro);
+  const tag=document.createElement('script');tag.src=src;
+  tag.onload=()=>window.bbcMicro?resolve(window.bbcMicro):reject(Error('No emulator'));
+  tag.onerror=()=>{tag.remove();reject(Error('No emulator'))};
+  document.head.append(tag)
+ }).catch(e=>{emulator=undefined;throw e})
+}
+function fetchSystem(){
+ return system??=Promise.all(systemROMs.map(async([url,digest])=>{
+  const response=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(20000)});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const bytes=new Uint8Array(await response.arrayBuffer());
+  await verify(bytes,digest);return bytes
+ })).catch(e=>{system=undefined;throw new Unreachable(String(e))})
+}
+
+// Watch Bubbles first shows page 710 arriving in its four parts, as a teletext
+// adapter collected them, while the BBC Micro starts. Then the 1985 program
+// runs live in the same screen. If the BBC's system software can't be fetched,
+// the screen recording plays instead and says so.
 export function television(){
  const image=el<HTMLImageElement>('broadcast'),canvas=el<HTMLCanvasElement>('broadcastSlot'),run=el('tvRun'),line=el('rowRun');
- const status=el('tvStatus'),parts=group('[data-part]'),keys=group('[data-tt]'),hold=el('tvHold'),seek=el<HTMLInputElement>('tvSeek');
- const time=el('tvTime'),original=run.innerHTML;
- let id=0,request=0,playing=false,serial=0,origin=0,frame=0;
+ const status=el('tvStatus'),parts=group('[data-part]'),keys=group('[data-tt]'),hold=el('tvHold'),controls=el('runningTV');
+ const original=run.innerHTML,liveLabel=canvas.getAttribute('aria-label')!,still=matchMedia('(prefers-reduced-motion: reduce)');
+ const context=canvas.getContext('2d',{alpha:false})!;
+ const picture=context.createImageData(640,512),pixels=new Uint32Array(picture.data.buffer);
+ let id=0,serial=0,request=0,timer=0,last=0,frame=0,origin=0,hz=2e6;
+ let mode:'page'|'reading'|'live'|'film'='page',playing=false,wanted=false,received=false,dirty=false;
+ let machine:Machine|undefined;
  let film:Awaited<ReturnType<typeof screenRecording>>|undefined;
  let load:ReturnType<typeof screenRecording>|undefined;
+ const paint=(f:Uint32Array)=>{pixels.set(f);dirty=true};
+ const label=()=>{
+  hold.textContent=mode==='reading'&&!received?'Skip':playing||(mode==='reading'&&wanted)?'Pause':mode==='film'&&film&&frame===film.frames-1?'Replay':'Resume'
+ };
+ const view=()=>{
+  const watching=mode!=='page',screen=mode==='live'||mode==='film';
+  image.hidden=screen;canvas.hidden=!screen;line.hidden=watching||id!==0;
+  el('parts').hidden=watching||id<2;controls.hidden=!watching;el('tvExpand').hidden=watching;
+  canvas.setAttribute('aria-label',mode==='film'?'Screen recording. '+liveLabel:liveLabel);
+  select([...keys,run],watching?run:keys[Math.min(2,id)]);select(parts,watching?undefined:parts[id-2]);label()
+ };
+ const halt=()=>{playing=false;cancelAnimationFrame(request);request=0;last=0;clearTimeout(timer)};
  const present=(index:number)=>{
   if(!film)return;
-  frame=Math.max(0,Math.min(film.frames-1,index));
-  film.draw(frame);seek.value=String(frame);
-  time.textContent='0:'+String(Math.floor(frame/film.rate)).padStart(2,'0')+' / 0:43';
-  seek.setAttribute('aria-valuetext',(frame/film.rate).toFixed(2)+' seconds')
- };
- const pause=()=>{
-  playing=false;cancelAnimationFrame(request);
-  hold.textContent=film&&frame===film.frames-1?'Replay':'Resume'
+  frame=Math.max(0,Math.min(film.frames-1,index));film.draw(frame)
  };
  const tick=(now:number)=>{
-  if(!playing||!film)return;
-  present(Math.floor((now-origin)*film.rate/1000));
-  if(frame===film.frames-1)pause();else request=requestAnimationFrame(tick)
- };
- const play=()=>{
-  if(!film)return;
-  if(frame===film.frames-1)present(0);
-  cancelAnimationFrame(request);
-  playing=true;hold.textContent='Pause';origin=performance.now()-frame*1000/film.rate;
+  request=0;
+  if(!playing)return;
+  if(mode==='live'&&machine){
+   const seconds=last?Math.min(.1,(now-last)/1000):0;last=now;
+   try{if(seconds)machine.step(Math.round(seconds*hz))}
+   catch{recording(serial,'the emulator stopped');return}
+   if(dirty){context.putImageData(picture,0,0);dirty=false}
+  }else if(mode==='film'&&film){
+   present(Math.floor((now-origin)*film.rate/1000));
+   if(frame===film.frames-1){playing=false;label();return}
+  }else return;
   request=requestAnimationFrame(tick)
  };
- const show=(watching:boolean)=>{
-  image.hidden=watching;canvas.hidden=!watching;line.hidden=watching||id!==0;
-  el('parts').hidden=watching||id<2;el('runningTV').hidden=!watching;
-  el('tvExpand').hidden=watching;
-  status.hidden=watching;
-  select([...keys,run],watching?run:keys[Math.min(2,id)]);select(parts,parts[id-2])
+ const play=()=>{
+  wanted=true;
+  if(mode==='film'&&film){
+   if(frame===film.frames-1)present(0);
+   origin=performance.now()-frame*1000/film.rate
+  }else if(mode!=='live'||!machine){label();return}
+  cancelAnimationFrame(request);playing=true;last=0;request=requestAnimationFrame(tick);label()
  };
+ const pause=()=>{wanted=false;playing=false;cancelAnimationFrame(request);request=0;label()};
  function page(n:number){
-  ++serial;pause();id=n;
+  ++serial;halt();machine=undefined;mode='page';id=n;
   image.src=excerpt(('ceefax-'+n+'.png') as Asset);
   image.alt=n===0?'Ceefax 701. Below the calendar is Bubbles, Just for fun, on 710.':n===1?'Page 702. The BBC instructions say to download page 710 to get your Christmas cheer.':'Page 710, part '+(n-1)+' of 4. Encoded data for Bubbles.';
   run.innerHTML=original;status.textContent=['701 · Program index','702 · Instructions'][n]||'710 · '+(n-1)+' of 4';
-  show(false)
+  view()
  }
- for(const b of keys)b.onclick=()=>page(Number(b.dataset.tt));
- for(const b of parts)b.onclick=()=>page(Number(b.dataset.part));
- run.onclick=async()=>{
-  const token=++serial;pause();run.textContent='Loading…';
+ // Each part stays on screen about as long as it takes to read its header.
+ function receive(token:number,part:number){
+  if(token!==serial)return;
+  image.src=excerpt(('ceefax-'+(part+2)+'.png') as Asset);
+  image.alt='Page 710, part '+(part+1)+' of 4, arriving. Encoded data for Bubbles.';
+  status.textContent='710 · Receiving part '+(part+1)+' of 4';
+  timer=window.setTimeout(()=>part<3?receive(token,part+1):arrived(token),700)
+ }
+ function arrived(token:number){
+  if(token!==serial)return;
+  clearTimeout(timer);received=true;
+  if(machine)live(token);else{status.textContent='710 · Starting the BBC Micro…';label()}
+ }
+ function live(token:number){
+  if(token!==serial||!received||!machine)return;
+  mode='live';status.textContent='Live · running on an emulated BBC Micro';view();
+  context.putImageData(picture,0,0);dirty=false;
+  if(wanted)play()
+ }
+ async function recording(token:number,reason:string){
+  if(token!==serial)return;
+  halt();machine=undefined;
   try{
    const clip=await (load??=screenRecording(canvas));
    if(token!==serial)return;
-   film=clip;seek.max=String(film.frames-1);show(true);run.textContent='Restart';
-   present(0);play()
+   film=clip;mode='film';status.textContent='Recording · '+reason;view();
+   present(0);if(wanted)play()
   }catch{
    load=undefined;if(token!==serial)return;
-   page(id);status.textContent='Replay unavailable. Try again.'
+   page(id);status.textContent='Bubbles couldn’t start. Try again.'
   }
+ }
+ async function start(token:number){
+  try{
+   const [bbc,program,roms]=await Promise.all([loadEmulator(run.dataset.machine!),read('bubbles.bbc'),fetchSystem()]);
+   if(token!==serial)return;
+   hz=bbc.hz;
+   const next=await bbc.boot(program,roms,paint);
+   if(token!==serial)return;
+   // Run the first fifth of a second so the screen opens on a whole picture.
+   next.step(hz/5);machine=next;
+   live(token)
+  }catch(e){
+   recording(token,e instanceof Unreachable?'the BBC system software didn’t load':'the emulator couldn’t start')
+  }
+ }
+ for(const b of keys)b.onclick=()=>page(Number(b.dataset.tt));
+ for(const b of parts)b.onclick=()=>page(Number(b.dataset.part));
+ run.onclick=()=>{
+  const token=++serial,again=mode==='live';halt();
+  wanted=true;run.textContent='Restart';
+  if(mode==='film'){present(0);view();play();return}
+  received=again||still.matches;machine=undefined;
+  if(!again){mode='reading';view()}
+  if(!received)receive(token,0);
+  else if(!again)status.textContent='710 · Starting the BBC Micro…';
+  start(token)
  };
  line.onclick=()=>{run.click();run.focus({preventScroll:true})};
- hold.onclick=()=>playing?pause():play();
- seek.oninput=()=>{present(+seek.value);pause()};
- new IntersectionObserver(([e])=>{if(!e.isIntersecting&&playing)pause()}).observe(canvas);
- return {pause,open:()=>page(0),close:()=>{serial++;pause()}}
+ hold.onclick=()=>{
+  if(mode==='reading'&&!received)arrived(serial);
+  else if(mode==='reading')wanted?pause():(wanted=true,label());
+  else playing?pause():play()
+ };
+ new IntersectionObserver(([e])=>{if(!e.isIntersecting&&playing)pause()}).observe(image.parentElement!);
+ return {pause,open:()=>page(0),close:()=>{if(mode==='page'){++serial;halt()}else page(id)}}
 }
 
 // A single lossless stereo master keeps the two voices in the same instant.

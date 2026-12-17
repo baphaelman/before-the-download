@@ -87,7 +87,19 @@ for(const r of embedded.entries){
 }
 const main=read('docs/index.html');
 for(const [,key] of main.matchAll(/data-(?:photo-src|page)="([^"]+)"/g))assert(pages[key],key);
-for(const id of ['broadcast','tvSeek','tvRun','channelGraph','radioDialog','stitchCaption'])assert(main.includes('id="'+id+'"'),id);
+for(const id of ['broadcast','tvHold','tvRun','channelGraph','radioDialog','stitchCaption'])assert(main.includes('id="'+id+'"'),id);
+// Bubbles: one lazily loaded emulator bundle, no ROMs, and exactly the two ROM addresses it may fetch.
+const machines=readdirSync('docs/bbc').filter(n=>n.endsWith('.js'));
+assert.equal(machines.length,1);
+assert(machines[0].includes(hash(readFileSync('docs/bbc/'+machines[0])).slice(0,12)));
+assert.deepEqual(readdirSync('docs/bbc').sort(),['LICENSE.txt',machines[0]].sort());
+assert(main.includes('data-machine="/bbc/'+machines[0]+'"'));
+const machine=read('docs/bbc/'+machines[0]);
+assert(!/new Function|\beval\(/.test(machine)&&machine.includes('No compiled'));
+assert(!source.includes('No compiled')&&source.includes('https://bbc.xania.org/roms/os.rom'));
+assert(!readdirSync('docs',{recursive:true}).some(n=>/\.rom$/i.test(n)));
+const connect=main.match(/connect-src ([^;]*);/)[1].split(' ').filter(u=>u.includes('xania'));
+assert.deepEqual(connect,['https://bbc.xania.org/roms/os.rom','https://bbc.xania.org/roms/BASIC.ROM']);
 for(const n of ['05L_Hoofdrekenen.bc2','05R_Bingo75.bc2'])assert(main.includes('https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/'+n));
 assert(!main.includes('Hear the museum’s sample'));
 assert(!source.includes('data:image/svg+xml,')&&!main.includes('/art/maze.svg'));
