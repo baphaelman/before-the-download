@@ -299,7 +299,7 @@ define({
  0xa871(){this.localGlobal(-1)},// GlobalToLocal
  0xa883(){const c=this.pop16();this.qd.text(String.fromCharCode(c&255))},// DrawChar
  0xa884(){this.qd.text(this.str(this.pop32()&0xffffff))},// DrawString
- 0xa885(){const n=this.popS(),first=this.popS(),p=this.pop32()&0xffffff;this.qd.text(String.fromCharCode(...this.ram.subarray(p+first,p+first+Math.max(0,n))))},// DrawText
+ 0xa885(){const n=this.popS(),first=this.popS(),p=this.pop32()&0xffffff,t=String.fromCharCode(...this.ram.subarray(p+first,p+first+Math.max(0,n)));this.qd.text(t);this.onText?.(t)},// DrawText
  0xa886(){const n=this.popS(),first=this.popS(),p=this.pop32()&0xffffff;this.result(this.qd.width(String.fromCharCode(...this.ram.subarray(p+first,p+first+Math.max(0,n)))))},// TextWidth
  0xa88c(){this.result(this.qd.width(this.str(this.pop32()&0xffffff)))},// StringWidth
  0xa88d(){this.result(this.qd.width(String.fromCharCode(this.pop16()&255)))},// CharWidth
