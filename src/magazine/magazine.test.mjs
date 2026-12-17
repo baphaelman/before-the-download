@@ -251,3 +251,15 @@ test('cross-page sets in sets.json name pages the anthology record has, at their
     }
   }
 });
+
+test('a declared print correction repairs only its exact misreading, then the strip is checked in full',async()=>{
+  const {raw,files,titles,catalog,seal}=fixture(),sheet=seal();
+  const at=20,meant=raw[1][at];
+  raw[1][at]=meant^4;raw[1][at+2]^=4; // two flipped bits in one row: the checksum fails
+  await assert.rejects(assembleMagazine(raw.map(b=>b.slice()),sheet,catalog),/checksum/);
+  sheet.strips[1].corrections=[[at,meant^4,meant],[at+2,raw[1][at+2],raw[1][at+2]^4]];
+  const result=await assembleMagazine(raw.map(b=>b.slice()),sheet,catalog);
+  titles.forEach((id,i)=>assert.deepEqual(result[id],files[i]));
+  raw[1][at]=meant^8; // a different misreading is not corrected
+  await assert.rejects(assembleMagazine(raw,sheet,catalog),/checksum|fingerprint/);
+});

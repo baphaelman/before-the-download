@@ -6,7 +6,10 @@ import type {DiskFile} from '../machine/computer';
 import { readPacket, samplePlane } from '../sampler/index';
 import { detokenize } from '../interpreter/index.js';
 
-type Packet = {bytes:number, sha256:string};
+// corrections: [offset, as read, as printed] for print damage no reading can
+// avoid (two flipped bits in one row pass the row parity). Each applies only to
+// that exact misreading, and the strip must still pass its checksum and hash.
+type Packet = {bytes:number, sha256:string, corrections?:[number,number,number][]};
 type Member = {name:string,type:number[],id?:string,sha256?:string,index?:number};
 type Directory = {titles:string[],strips:Packet[],textFile?:{name:string,sha256:string},files?:Member[]};
 type Scan = {key:string,page:number,url:string,size:number,jpeg:string,width:number,height:number};
@@ -85,7 +88,8 @@ export function rebased(file:Uint8Array){
 async function verifyStrip(raw:Uint8Array, expected:Packet, sequence:number) {
   const n = 5+word(raw,3);
   check(n===expected.bytes && n<=raw.length && n>16,'Incomplete strip.');
-  const bytes = raw.subarray(0,n);
+  const bytes = raw.slice(0,n);
+  for (const [at,misread,meant] of expected.corrections??[]) if (bytes[at]===misread) bytes[at]=meant;
   check(bytes[0]===0 && !bytes[1] && !bytes[2] &&
         bytes[12]===sequence && !bytes[13] && !bytes[14] && !bytes[15],
         'Unexpected header or sequence.');

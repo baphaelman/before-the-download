@@ -161,7 +161,7 @@ export function handleObject(r:any,alt:boolean,replay=false){
   if(ready&&(skip||done&&!frozen)){
    finish();
    if(!replay&&!document.querySelector('dialog[open]')){
-    const editor=document.querySelector<HTMLElement>('#groove:not([hidden]) .drsKeys,#groove:not([hidden]) #ruKeys,#record:not([hidden]) #line:not([disabled])');
+    const editor=document.querySelector<HTMLElement>('#groove:not([hidden]) .drsKeys,#groove:not([hidden]) #ruKeys,#record:not([hidden]) #line:not([disabled]),#record:not([hidden]) .party .active .screenKeys');
     if(matchMedia('(pointer:fine)').matches&&editor?.getClientRects().length)editor.focus({preventScroll:true});
     else $('content').focus({preventScroll:true})
    }
