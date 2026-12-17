@@ -63,3 +63,20 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
  .machine.directory .driveStatus,.machine.directory #modem{font-size:11px;letter-spacing:0}
  .machine.directory [data-key^="Ctrl"]{font-size:12px}
 }
+/* Tele-Psych: two Apples side by side, stacked on narrow screens. The
+   active screen keeps the same border width, only its colour changes. */
+.machine.party .partyScreens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.machine.party .partySide{margin:0;min-width:0}
+.machine.party figcaption{display:flex;flex-direction:column;min-height:2.6em;margin-bottom:6px;font-size:14px;line-height:1.25}
+.machine.party figcaption span{color:var(--muted);font-size:12.5px}
+.machine.party .monitorText{padding:clamp(8px,1.4vw,14px);border:2px solid transparent}
+.machine.party .partySide.active .monitorText{border-color:var(--blue)}
+.machine.party .monitorText:has(.screenKeys:focus){outline:none}
+.machine.party canvas{background:#000;image-rendering:pixelated}
+.machine.party .startDrive{font-size:13px}
+.machine.party .partyTab{font-size:13px;color:var(--muted)}
+.machine.party .transcript p{margin:10px 0 4px;font-size:13px}
+@media(max-width:640px),(min-width:761px) and (max-width:1000px){
+ .machine.party .partyScreens{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px),(pointer:coarse){.machine.party .partyTab{display:none}}

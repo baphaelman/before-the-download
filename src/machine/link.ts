@@ -58,3 +58,48 @@ export class LocalLink {
       ![910,305,1115,1635].includes(this.ends[this.side].line)
   }
 }
+
+// Tele-Psych's pair. Hayes's Micromodem II firmware is not ours to ship, so
+// both slot 2 cards run this modern stand-in instead. It starts where the
+// article's setup ends: the call is connected, the friend's card is back in
+// BASIC, the guest's card is in half-duplex terminal mode. Characters go at
+// 300 baud, ten bits each, and output also appears on the sender's screen.
+export const charTime=Math.round(1020484/30);
+const card=[
+  0x48,0x8d,0xa1,0xc0,       // PHA; STA $C0A1  offer A to the card
+  0x2c,0xa1,0xc0,            // BIT $C0A1       N: output, V: terminal
+  0x30,0x0a,0x70,0x12,       // BMI out; BVS term
+  0x68,0xad,0xa0,0xc0,0x10,0xfb,0x60,0xea, // input: wait for a key or the line
+  0x2c,0xa0,0xc0,0x10,0xfb,  // out: wait while the character goes out
+  0x68,0x4c,0xf0,0xfd,0xea,  // PLA; JMP COUT1
+  0x68,0xa4,0x24,0xb1,0x28,0x48,0x29,0x3f,0x09,0x40,0x91,0x28, // term: flash the cursor
+  0xad,0xa0,0xc0,0x10,0xfb,0xaa,0x68,0x91,0x28,0x8a,         // wait, restore the cell
+  0x20,0xf0,0xfd,0x4c,0x1e,0xc2                               // show it, loop
+];
+type Mail={c:number,at:number};
+export function partyLine(friend:Apple,guest:Apple){
+  const ends=[friend,guest],boxes:Mail[][]=[[],[]];
+  ends.forEach((m,i)=>{
+    const other=ends[1-i],inbox=boxes[i],outbox=boxes[1-i],terminal=i===1;
+    let output=false,under=0,clear=0;
+    const send=(c:number)=>{clear=Math.max(m.cycles,clear)+charTime;if(outbox.length<4096)outbox.push({c,at:clear})};
+    m.ram.set(card,0xc200);
+    m.serial=(port,value)=>{
+      if(port===0xa1){
+        if(value===undefined)return (output?128:0)|(terminal&&!output?64:0);
+        // DOS 3.3 puts the true hooks back in $36-$39 before calling a card.
+        output=m.word(54)===0xc200;
+        if(output)send(value&127);else under=value;
+        return 0
+      }
+      if(output)return m.cycles>=clear?128:0;
+      let c:number|undefined;
+      if(inbox.length&&inbox[0].at<=other.cycles)c=inbox.shift()!.c;
+      else if(m.key>127){c=m.key&127;m.key=c;m.strobes++;if(terminal)send(c)}
+      if(c===undefined)return 0;
+      // Like the Monitor's KEYIN, put back the character under the cursor.
+      if(!terminal)m.ram[m.word(40)+m.ram[36]]=under;
+      return c|128
+    }
+  })
+}

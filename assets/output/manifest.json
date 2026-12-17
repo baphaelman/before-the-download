@@ -1065,5 +1065,15 @@
     "width": 280,
     "height": 192,
     "pixels": "91f45b8a98f3806f621f004a9aa29b17e7b1e5194f6802d95bc9ccd4418aa1fe"
+  },
+  "tele-psych": {
+    "kind": "screen",
+    "edition": "111fca3aa718079bcceb7f2da40911899cfddc16b53d308fad8f452172547b28",
+    "image": "e038484dc31484134a5a246ff8848730674246d80296415955003055d2cf0d56",
+    "capture": "e038484dc31484134a5a246ff8848730674246d80296415955003055d2cf0d56",
+    "method": "Sample run of the recovered edition: the guest’s screen",
+    "width": 280,
+    "height": 192,
+    "pixels": "d152a0da7bda178c1c999698b5cd4b604e5f519d5e87bf36d09004d38816bee9"
   }
 }

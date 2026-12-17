@@ -13,6 +13,7 @@ import {readPacker,packerPicture} from './packer';
 import {showListing} from './listing';
 import {readSystem} from './archive';
 import {Sound} from './audio';
+import {mountParty} from './party';
 
 // Only volatile RAM. A restart reuses the same disk, a page reload drops it.
 // Disks for different exhibits never share writable sectors.
@@ -50,7 +51,7 @@ export function playMachine(r:any,files:DiskFile[],focus:boolean){
     closeListing=showListing(listing.pages);
     disk=[...disk,listing.file,packerPicture(true),packerPicture(false)]
    }
-   session=mount(root,r,disk,system,focus)
+   session=(r.id==='tele-psych'?mountParty:mount)(root,r,disk,system,focus)
   }catch{
    if(dead)return;
    if(!root.querySelector('.bootMessage')){

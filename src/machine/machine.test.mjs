@@ -8,7 +8,7 @@ const bundle=await build({
  stdin:{contents:"export * from './archive';export * from './computer';export * from './link';export * from './display';export * from './printer';",
    loader:'ts',resolveDir:dir},bundle:true,write:false,format:'esm',platform:'node'
 });
-const {readSystem,Apple,row,connect,font,Printer}=await import('data:text/javascript;base64,'+Buffer.from(bundle.outputFiles[0].text).toString('base64'));
+const {readSystem,Apple,row,connect,partyLine,charTime,font,Printer}=await import('data:text/javascript;base64,'+Buffer.from(bundle.outputFiles[0].text).toString('base64'));
 
 // Synthetic disk, monitor and programs only.
 const parts=()=>({system:new Uint8Array(12288),controller:new Uint8Array(256),boot:new Uint8Array(12288)});
@@ -148,4 +148,31 @@ test('A disk can greet with EXEC or CATALOG, as DOS 3.3 owners set it up',()=>{
  assert.equal(volume(dos,[...files,text],'LIST.T')[3394],0x14);
  assert.equal(dos[3394],0x06);
  assert.throws(()=>volume(boot,files,'DATA'))
+});
+
+test('Tele-Psych pair: 300 baud out, shown on both screens, the guest card stays in terminal mode',()=>{
+ // Synthetic ROM: COUT1 at $FDF0 stores A at $0200+n and counts in $06.
+ const p=parts();p.system.set([0xa6,0x06,0x9d,0x00,0x02,0xe6,0x06,0x60],0xfdf0-0xd000);
+ const friend=new Apple(p,[]),guest=new Apple(p,[]);
+ partyLine(friend,guest);
+ for(const m of [friend,guest]){m.ram[0x28]=0;m.ram[0x29]=4;m.ram[0x24]=0}
+ // Friend: PR#2, then send H and I. Guest: IN#2 from the prompt.
+ friend.ram.set([0xa9,0xc8,0x20,0x00,0xc2,0xa9,0xc9,0x20,0x00,0xc2,0x4c,0x0a,0x03],0x300);
+ friend.ram[0x36]=0;friend.ram[0x37]=0xc2;friend.ram[0x38]=0x1b;friend.ram[0x39]=0xfd;
+ guest.ram.set([0xa9,0xa0,0x20,0x00,0xc2,0x4c,0x05,0x03],0x300);
+ guest.ram[0x36]=0xf0;guest.ram[0x37]=0xfd;guest.ram[0x38]=0;guest.ram[0x39]=0xc2;
+ friend.cpu.setPC(0x300);guest.cpu.setPC(0x300);
+ const run=n=>{for(let i=0;i<n;i+=1000){friend.step(1000);guest.step(1000)}};
+ run(charTime-2000);
+ assert.equal(guest.ram[6],0,'nothing arrives before one character time');
+ run(4000);
+ assert.deepEqual([...guest.ram.slice(0x200,0x200+guest.ram[6])],[0xc8]);
+ run(charTime*2);
+ assert.deepEqual([...guest.ram.slice(0x200,0x200+guest.ram[6])],[0xc8,0xc9]);
+ assert.deepEqual([...friend.ram.slice(0x200,0x202)],[0xc8,0xc9],'the sender sees its own output');
+ assert(guest.cpu.getPC()>=0xc21e&&guest.cpu.getPC()<0xc240||guest.cpu.getPC()>=0xfdf0,'terminal loop');
+ // The guest types: echoed at once on its own screen, delivered at 300 baud.
+ guest.press(0xd9);run(3000);
+ assert.equal(guest.ram[0x200+guest.ram[6]-1],0xd9);
+ assert(guest.key<128)
 });

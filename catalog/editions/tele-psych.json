@@ -16,7 +16,7 @@
   "permission": "catalog",
   "status": "tested",
   "diskMatch": false,
-  "description": "Show a guest an Apple that seems to hold a conversation. The replies come from a friend typing at a second Apple on the other end of a phone line.",
+  "description": "Show a guest an Apple that seems to hold a conversation. The replies come from a friend typing at a second Apple on the other end of a phone line. Here both Apples run side by side in this tab.",
   "printings": [
     {
       "publication": "Nibble",
@@ -33,6 +33,8 @@
   "dateNote": "The program carries a 1983 copyright. The article on the strips says it first appeared in Nibble, volume 4, number 4.",
   "creditNote": "The article on the strips: “originally appeared in NIBBLE Magazine Volume 4, Number 4. Copyright (c) 1983 by MicroSPARC, Inc. Used with permission. All rights reserved.” The printed pages are a Cauzin advertisement with no notice of their own.",
   "stripHeader": "000000290d3054454c452e5081000000",
-  "cannotRun": "Tele-Psych can’t run here. Line 90 hands the keyboard and screen to a Hayes Micromodem II card in slot 2, and the trick needs a second Apple and a friend on the other end of a phone line. Our Apple II has no modem card, so the program would stop at that line.",
-  "trial": "Six strips join into the program and Craig Crossman’s article. Strip 6, which holds only article text, needed two bytes corrected: every reading gave “talkmnf” where the article reads “talking”, and with those two bytes the strip matches its printed checksum exactly. The program needed no correction. Nibble’s own disk with Tele-Psych, in the Nibble Programs collection on the Apple II mirror, holds the same program: 95 of its 101 lines match, and the other six differ in punctuation, the title line and the wording of one reply."
+  "trial": "Six strips join into the program and Craig Crossman’s article. Strip 6, which holds only article text, needed two bytes corrected: every reading gave “talkmnf” where the article reads “talking”, and with those two bytes the strip matches its printed checksum exactly. The program needed no correction. Nibble’s own disk with Tele-Psych, in the Nibble Programs collection on the Apple II mirror, holds the same program: 95 of its 101 lines match, and the other six differ in punctuation, the title line and the wording of one reply. Here, the two Apples held a full exchange through our stand-in modem cards: a typed reply, a stock reply and the name routine.",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "Be the guest first: ask the computer anything and end with *. Then switch to the friend’s Apple (Tab, or tap its screen) and answer."
 }
