@@ -7,6 +7,8 @@ import {isLesson,recoverLesson} from '../lessons/index';
 import {startPoster} from '../printer/poster';
 import {startMusic} from '../speaker/player';
 import {playMasterGuess} from '../mac/player.js';
+import {playMadMenus} from '../mac/madmenus.js';
+import {playStuntCopter} from '../mac/stuntcopter.js';
 import {runSwitch} from '../mac/accessory';
 import {playDirectory} from '../machine/directory-player';
 import {playMachine} from '../machine/player';
@@ -41,6 +43,14 @@ export function dispose(){
  if(frame){playing='';framePost();frame.hidden=true}
 }
 export function playMac(host:HTMLElement,r:any){
+ // Mad Menus and StuntCopter wait for the curator's choice of byte source.
+ // Without an included file they ask for the visitor's own verified copy.
+ if(r.id==='mad-menus'||r.id==='stuntcopter'){
+  const file=data.files[r.id],play=r.id==='mad-menus'?playMadMenus:playStuntCopter;
+  const program=play(host,file?bytes(file.data):null);
+  eject=()=>program.dispose();
+  return
+ }
  const original=bytes(data.files[r.id].data);
  if(r.id==='masterguess'){
   const program=playMasterGuess(host,original);

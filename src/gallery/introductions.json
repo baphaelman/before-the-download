@@ -99,5 +99,6 @@
   "typeright": "A letter is falling. Find it on the keyboard in time and look for the little ghost. We caught one letter out of ten on our test run. Bill Marquardt gives you four speeds to choose from, which was a kindness.",
   "typing-trainer": "The first letter in line waits for you to find it on the keyboard. The rest keep coming. One missed key can leave you with quite a queue in Daniel E. Cohn’s typing exercise from the October 1984 issue of Enter.",
   "vortex": "Four pages of the sampler came from Mitchell Waite’s Computer Graphics Primer. On this one, pick a corner of the first shape and try to follow it. The Apple turns, grows and shrinks that shape until you’re staring into a whirlpool.",
-  "word-search": "Make a puzzle for somebody else by hiding a few names you both know. Leor Zolman’s program can print the grid, the list of words and a separate answer key. Think about which sheets you’d hand over."
+  "word-search": "Make a puzzle for somebody else by hiding a few names you both know. Leor Zolman’s program can print the grid, the list of words and a separate answer key. Think about which sheets you’d hand over.",
+  "mad-menus": "Howard Katz dated his program 1 April 1985, and it plays a trick on the Macintosh: words nobody chose fill the menu bar, and the menus pull themselves down. Read the titles across the top. They spell out his credit before the rest of the message drops in, one word at a time."
 }

@@ -53,3 +53,19 @@
  .macGuess .mgrScore p{margin-bottom:4px}
  .macGuess .mgrScore button{min-height:clamp(17px,6.75cqw,27px);padding:0}
 }
+/* Newer Macintosh players: the whole 512 by 342 screen comes from the
+   guest's own drawing into its screen memory. */
+.macRun{width:100%;min-width:0}
+.macRun .macFrame{background:#141820;padding:clamp(6px,2.2%,16px);border-radius:10px}
+.macRun .macScreen{display:block;width:100%;height:auto;aspect-ratio:512/342;image-rendering:pixelated;background:#fff}
+.macRun .macScreen:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.macRun .macStatus{min-height:3em;margin:10px 0 8px;font-weight:550;line-height:1.45}
+.macRun .macButtons{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.macRun .macButtons button{min-height:41px;padding:6px 14px;font-size:15px}
+.macRun .macButtons .macPause{min-width:6.5em}
+.macRun details{margin-top:12px}
+.macRun summary{font-size:14px;font-weight:600}
+.macRun textarea{display:block;width:100%;margin:6px 0 8px;font:500 14px/1.4 var(--mono)}
+.macRun pre{font:500 13px/1.45 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:16em;overflow:auto}
+.macRun .macInfo{margin-top:12px;font-size:14px}
+.macOwnFile{padding:14px 0}

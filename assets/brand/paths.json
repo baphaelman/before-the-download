@@ -950,5 +950,13 @@
     "headline": "Grand Prix",
     "description": "The word OVER starts on one barcode and ends on another. Open Grand Prix at the second strip.",
     "card": "share/grand-prix-strip-2-c7d944576ab5.png"
+  },
+  {
+    "path": "/programs/mad-menus/",
+    "route": "item/mad-menus",
+    "head": "metadata/mad-menus.html",
+    "headline": "Mad Menus",
+    "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
+    "card": "share/mad-menus-000000000000.png"
   }
 ]

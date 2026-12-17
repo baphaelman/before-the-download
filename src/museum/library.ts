@@ -55,7 +55,7 @@ function badge(r:any){
  if(readable(r))return ['open','Read &amp; run'];
  if(r.id==='red2blue')return ['open','Try utility'];
  if(r.status==='music')return ['open','Play music'];
- if(r.engine==='mac68k')return ['open',r.id==='switch'?'Try Switch':'Play here'];
+ if(r.engine==='mac68k')return ['open',r.id==='switch'?'Try Switch':r.id==='mad-menus'?'Run here':'Play here'];
  if(r.status==='archive')return ['open','View file'];
  if(r.status==='wait')return ['pending','In review'];
  if(supports(r))return ['','Use a file'];
@@ -219,8 +219,8 @@ function sound(){
 function archive(r:any){
  const sw=r.id==='switch';
  return `<section id="macGuest" aria-label="Original Macintosh program"></section>
-  <div class="archiveTrail"><p>The program runs from the preserved file. The magazine scan is for comparison.</p>
-  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):link(r.evidence,'Compare the disk source')}</div></div>`;
+  <div class="archiveTrail"><p>${r.id==='mad-menus'?'The program runs from the bytes printed on the strip. The printed page is for comparison.':r.id==='stuntcopter'?'The program runs from the preserved copy of the printed edition. The printed pages are for comparison.':'The program runs from the preserved file. The magazine scan is for comparison.'}</p>
+  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter'].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}</div></div>`;
 }
 function startPanel(r:any,direct:boolean){
  const page=printInfo(r);

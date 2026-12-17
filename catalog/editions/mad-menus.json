@@ -1,0 +1,39 @@
+{
+  "id": "mad-menus",
+  "title": "Mad Menus",
+  "platform": "Macintosh",
+  "category": "Art",
+  "source": "MacUser · October & December 1986",
+  "url": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+  "author": "Howard Katz",
+  "status": "archive",
+  "permission": "redistributable",
+  "notice": "MadMenus by Howard Katz, 1985. Its own text invites readers to personalize it and “Pass it on.” MacUser printed it “with his permission.”",
+  "evidence": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+  "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
+  "trial": "The printed strip matches the same program on three CD-ROMs from the 1990s, apart from bytes the Finder writes. Its original 68000 code drew every title and menu and quit on its own in our tests.",
+  "programHashes": [
+    "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f"
+  ],
+  "printings": [
+    {
+      "publication": "MacUser",
+      "printed": "October 1986",
+      "page": "p. 163",
+      "url": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up"
+    },
+    {
+      "publication": "MacUser",
+      "printed": "December 1986",
+      "page": "p. 198",
+      "url": "https://archive.org/details/MacUser8612December1986/page/n205/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Author credit"
+  },
+  "dateNote": "The program’s own credit line ends “1_April_85”.",
+  "engine": "mac68k",
+  "hint": "The menus open by themselves. Choose Run with the button held to skip the pauses, or put your own message in the menus."
+}

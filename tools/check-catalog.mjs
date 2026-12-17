@@ -1,6 +1,6 @@
 // Offline checks only. Matching metadata or a checksum cannot establish permission.
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -10,6 +10,9 @@ const text = value => typeof value === 'string' && value.trim().length > 0;
 const positive = n => Number.isSafeInteger(n) && n > 0;
 const digest = x => typeof x === 'string' && /^[a-f0-9]{64}$/.test(x);
 const object = x => x && typeof x === 'object' && !Array.isArray(x);
+// Macintosh editions cleared to show and run whose bytes are not in this
+// repository: the curator has not yet chosen how they reach visitors.
+export const awaitingSource = new Set(['mad-menus', 'stuntcopter']);
 const fields = new Set([
   'id', 'title', 'printings', 'dated', 'dateNote', 'review', 'question', 'stripHeader', 'platform', 'category', 'source', 'url', 'sources', 'description',
   'author', 'credit', 'creditNote', 'hint', 'trial', 'edition', 'diskMatch',
@@ -91,7 +94,7 @@ export function checkRecords(entries) {
     if ('engine' in r) {
       const apple=r.engine==='apple2'&&r.player&&r.medium!=='cassette';
       const mac=r.engine==='mac68k'&&r.status==='archive'&&r.platform==='Macintosh'&&
-        ['switch','masterguess'].includes(r.id)&&text(r.hint)&&!r.player;
+        ['switch','masterguess','mad-menus','stuntcopter'].includes(r.id)&&text(r.hint)&&!r.player;
       if(!apple&&!mac&&!flexi)fail('Invalid emulator edition.');
     }
     if ('player' in r && (!['text','graphics','printer','music'].includes(r.player) ||
@@ -151,6 +154,7 @@ export function auditCatalog(root = repository) {
   const linked = new Set();
   for (const [name, record] of entries) {
     if (record?.status !== 'archive' || !/^[a-z0-9-]+$/.test(record.id)) continue;
+    if (awaitingSource.has(record.id) && !existsSync(resolve(root, 'archive', name))) continue;
     linked.add(name);
     try {
       const a = JSON.parse(readFileSync(resolve(root, 'archive', name), 'utf8'));
