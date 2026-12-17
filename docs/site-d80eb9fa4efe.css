@@ -1650,7 +1650,7 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
 }
 /* Newer Macintosh players: the whole 512 by 342 screen comes from the
    guest's own drawing into its screen memory. */
-.macRun{width:100%;min-width:0}
+.macRun{width:100%;min-width:0;container-type:inline-size}
 .macRun .macFrame{background:#141820;padding:clamp(6px,2.2%,16px);border-radius:10px}
 .macRun .macScreen{display:block;width:100%;height:auto;aspect-ratio:512/342;image-rendering:pixelated;background:#fff}
 .macRun .macScreen:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
@@ -1665,7 +1665,6 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
 .macRun .macInfo{margin-top:12px;font-size:14px}
 .macOwnFile{padding:14px 0}
 .macGame .macBar{position:relative;display:flex;align-items:stretch;min-height:clamp(26px,4.6cqw,34px);background:#fff;border-bottom:1px solid #000;border-radius:6px 6px 0 0;z-index:3;container-type:normal}
-.macGame{container-type:inline-size}
 .macGame .macBar>button{display:block;font:700 clamp(12px,2.4cqw,16px)/1 Arial,sans-serif;color:#000;background:#fff;padding:5px 1.8cqw;border:0;border-radius:0}
 .macGame .macBar>button:is(:hover,:focus-visible,[aria-expanded=true]):not(:disabled){background:#000;color:#fff}
 .macGame .macBar>button:focus-visible{outline-offset:-2px}
@@ -1683,6 +1682,10 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
 .macGame .macOnScreen{min-height:41px;margin-bottom:8px}
 .macGame .macLabel{font-size:14px;font-weight:600;margin-right:4px}
 .macGame .macNone{font-size:14px;color:var(--muted,#666)}
+@container (max-width:480px){
+ .macRun .macScreen{image-rendering:auto}
+ .macGame .macOnScreen{min-height:90px;align-content:flex-start}
+}
 
 .drs{--drs-rule:var(--line,#aaa08b);--drs-ink:var(--ink,#27231e);--drs-primary:var(--rust,#922d1f);--drs-label:var(--mono,monospace);min-width:0;color:var(--drs-ink);container-type:inline-size}
 .drs button,.drs select{font:600 14px/1.1 var(--sans,system-ui);cursor:pointer;background:transparent;border:1px solid var(--drs-rule);border-radius:3px;padding:9px 12px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;color:inherit}
