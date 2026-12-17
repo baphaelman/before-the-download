@@ -17,7 +17,7 @@ async function verify(path) {
     entryPoints:[fileURLToPath(new URL('index.ts',import.meta.url))],
     platform:'browser',format:'esm',target:'es2020',bundle:true,write:false
   });
-  const {recoverMagazine}=await import(
+  const {recoverMagazine,linkedPages}=await import(
     'data:text/javascript;base64,'+Buffer.from(bundle.outputFiles[0].text).toString('base64')
   );
   const fd=openSync(path,'r');
@@ -25,11 +25,17 @@ async function verify(path) {
     for(const key of keys){
       const sheet=geometry[key];
       const titles=[...(sheet?.titles??[]),...(sets[key]??[]).flatMap(s=>s.titles)];
-      const ref=locations.pages[key],range=Buffer.alloc(ref.length);
-      if(readSync(fd,range,0,ref.length,ref.offset)!==ref.length)throw Error('Incomplete PDF range.');
-      const page=await renderMagazine(range,ref);
+      const render=async name=>{
+        const ref=locations.pages[name],range=Buffer.alloc(ref.length);
+        if(readSync(fd,range,0,ref.length,ref.offset)!==ref.length)throw Error('Incomplete PDF range.');
+        return renderMagazine(range,ref)
+      };
+      const page=await render(key);
+      // A set that continues on the next anthology page needs that render too.
+      const linked={};
+      for(const name of linkedPages(key))linked[name]=await render(name);
       const catalog=titles.map(id=>json('../../catalog/editions/'+id+'.json'));
-      const files=await recoverMagazine(key,page,catalog);
+      const files=await recoverMagazine(key,page,catalog,linked);
       if(titles.some(id=>!files[id]))throw Error('Incomplete recovery on '+key);
       if(key==='magazine-28'){
         // The first packet includes a 16-byte header and a 62-byte directory.

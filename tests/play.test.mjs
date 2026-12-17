@@ -96,7 +96,7 @@ test('Each calibrated companion belongs to its exact set, including programs sha
     if(sheet.files){
      const members=sheet.files.filter(f=>f.id===id);
      assert.deepEqual(members.map(f=>f.index??0).sort(),r.programHashes.map((_,i)=>i));
-     assert(members.every(f=>f.type[0]===4&&f.type[1]===2));
+     assert(members.every(f=>[[4,2],[2,4],[1,0]].some(([a,b])=>f.type[0]===a&&f.type[1]===b)));
      for(const f of sheet.files.filter(f=>!f.id)){
       assert.match(f.sha256,/^[a-f0-9]{64}$/);
       assert([[1,0],[2,4]].some(([a,b])=>f.type[0]===a&&f.type[1]===b))

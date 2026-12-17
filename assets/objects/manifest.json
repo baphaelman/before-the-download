@@ -473,5 +473,20 @@
     "width": 455,
     "height": 640,
     "image": "cf823fdfdf4c03b95eca943d0b52fcddfc63c4598e16319b6949e6b15cede13b"
+  },
+  "magazine-40": {
+    "width": 480,
+    "height": 631,
+    "image": "894f496aa3bd4377243cf1643cf72791e689aa4f8fba089ed8a8e15549f8bbfb"
+  },
+  "magazine-41": {
+    "width": 480,
+    "height": 631,
+    "image": "8215d6cf13abf1fcc356193404a32b92e101f32671588a800f98cc813c3647da"
+  },
+  "magazine-42": {
+    "width": 480,
+    "height": 631,
+    "image": "c8889340509ea8e9613b7980f7eede09c4e5f6b997c6d4d02c270fc0db1b9d79"
   }
 }

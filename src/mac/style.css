@@ -91,3 +91,10 @@
  .macRun .macScreen{image-rendering:auto}
  .macGame .macOnScreen{min-height:90px;align-content:flex-start}
 }
+.installments{margin-top:28px;border-top:1px solid var(--line);padding-top:6px}
+.installmentPages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px);max-width:620px;margin:4px 0 18px}
+.installmentPages figure{margin:0}
+.installmentPages a{display:block;line-height:0;border:1px solid var(--line);background:#fff}
+.installmentPages img{display:block;width:100%;height:auto}
+.installmentPages figcaption{display:grid;gap:2px;margin-top:8px;font-size:14px}
+.installmentPages figcaption b{font-weight:600}

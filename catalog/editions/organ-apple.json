@@ -14,7 +14,7 @@
   "edition": "e3ffc6b42c5a0a860b1892950e95013fa627c6bc38c4c7471054df7eb5bc7147",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Turn the Apple II into an organ with two rows of keys and a space bar for rests.",
   "printings": [
     {
@@ -29,10 +29,10 @@
     "year": 1984,
     "label": "Program copyright"
   },
-  "dateNote": "The recovered program carries this copyright year.",
+  "dateNote": "The recovered program carries this copyright year. Nibble printed the listing in June 1984 (volume 5, number 6, page 69), as the first line on its own disk records.",
   "stripHeader": "0000009606934f5247414e2e81000000",
   "player": "music",
   "engine": "apple2",
   "hint": "Press a key to start. Try Z, X and C or Q, W and E. Space silences the organ. Esc then Y quits.",
-  "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt."
+  "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt. Nibble’s own disk for June 1984, in the Ron Fenley Apple II floppy collection at the Internet Archive, holds the same program. All 96 lines match. Its two machine-code files match too, apart from one extra byte at the end of each disk copy. The disk adds a first line naming the issue."
 }

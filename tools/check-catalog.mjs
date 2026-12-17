@@ -1,6 +1,6 @@
 // Offline checks only. Matching metadata or a checksum cannot establish permission.
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -10,14 +10,11 @@ const text = value => typeof value === 'string' && value.trim().length > 0;
 const positive = n => Number.isSafeInteger(n) && n > 0;
 const digest = x => typeof x === 'string' && /^[a-f0-9]{64}$/.test(x);
 const object = x => x && typeof x === 'object' && !Array.isArray(x);
-// Macintosh editions cleared to show and run whose bytes are not in this
-// repository: the curator has not yet chosen how they reach visitors.
-export const awaitingSource = new Set(['mad-menus', 'stuntcopter']);
 const fields = new Set([
   'id', 'title', 'printings', 'dated', 'dateNote', 'review', 'question', 'stripHeader', 'platform', 'category', 'source', 'url', 'sources', 'description',
   'author', 'credit', 'creditNote', 'hint', 'trial', 'edition', 'diskMatch',
   'programHashes', 'permission', 'status', 'pageRefs', 'barcodeCount', 'notice',
-  'evidence', 'sourceCode', 'player', 'medium', 'engine'
+  'evidence', 'sourceCode', 'player', 'medium', 'engine', 'cannotRun'
 ]);
 
 function publicLink(value) {
@@ -102,6 +99,9 @@ export function checkRecords(entries) {
       fail('A browser player needs a checked Apple II edition, screen type and controls.');
     }
     if (r.status === 'trial' && !text(r.hint)) fail('Give the player a hint.');
+    if ('cannotRun' in r && (!text(r.cannotRun) || r.player || r.engine || r.status !== 'tested' || r.platform !== 'Apple II')) {
+      fail('A program shown but not run explains why, without a player.');
+    }
 
     const fingerprints = 'programHashes' in r ? r.programHashes : [];
     if (!Array.isArray(fingerprints) || !fingerprints.every(digest) || new Set(fingerprints).size !== fingerprints.length) {
@@ -154,7 +154,6 @@ export function auditCatalog(root = repository) {
   const linked = new Set();
   for (const [name, record] of entries) {
     if (record?.status !== 'archive' || !/^[a-z0-9-]+$/.test(record.id)) continue;
-    if (awaitingSource.has(record.id) && !existsSync(resolve(root, 'archive', name))) continue;
     linked.add(name);
     try {
       const a = JSON.parse(readFileSync(resolve(root, 'archive', name), 'utf8'));

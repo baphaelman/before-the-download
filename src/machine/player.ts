@@ -3,6 +3,7 @@ import {icon} from '../icons';
 import {detokenize} from '../interpreter/index.js';
 import {Apple,hz,makeDisk,type Parts,type DiskFile} from './computer';
 import {practiceDisk} from './drive.js';
+import {rebased} from '../magazine/index';
 import {font} from './display';
 import {bindKeys,pads} from './controls';
 import {guide} from './guide';
@@ -84,10 +85,14 @@ const opening:Record<string,number>={
  'one-liners':100,'organ-apple':850,orrery:240,scramble:535,'softball-stats':130,
  'spinner-demo1':820,'stack-attack':240,starwatch:40,'tiny-typer':20,tornado:250,'tower-puzzle':1105,typeright:10290
 };
+const startName:Record<string,string>={'disk-doctor':'DISK DOCTOR','catalog-plus':'CATALOG.PLUS','prepayment-plan':'PREPAYMENT PLAN.T'};
 function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean){
  const id=r.id;
- const name=id==='disk-doctor'?'DISK DOCTOR':id.toUpperCase().replace(/-/g,'.');
- const program=files.find(f=>f.name===name&&f.type===2);
+ const name=startName[id]||id.toUpperCase().replace(/-/g,'.');
+ // Catalog Plus waits at the prompt for BRUN, and Mortgage Prepayment Plan
+ // is typed in by EXEC from its listing before the prompt returns.
+ const prompt=id in startName&&id!=='disk-doctor';
+ const program=files.find(f=>f.name===name&&f.type===(id==='catalog-plus'?4:id==='prepayment-plan'?0:2));
  if(!program)throw Error('No matching startup file.');
  const practice=id==='disk-doctor'||id==='cider-zap';
  const make=()=>practice?practiceDisk(parts.boot,files,name):makeDisk(parts,files,name);
@@ -166,7 +171,8 @@ function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean
  freeze.onclick=()=>{pause();keys.focus()};
  pace.onchange=()=>{speech.reset();keys.focus()};
  button('listing').onclick=()=>{
-   const text=files.filter(f=>f.type===2).map(f=>f.name+'\n'+detokenize(f.data)).join('\n\n');
+   // A text listing (EXEC file) is already readable: clear the high bits.
+   const text=files.filter(f=>f.type===2||f===program&&f.type===0).map(f=>f.name+'\n'+(f.type===0?Array.from(f.data,b=>String.fromCharCode(b&127)).join('').replace(/\r/g,'\n').replace(/\0+$/,'').trimEnd():detokenize(rebased(f.data)))).join('\n\n');
    download(id+'.txt',new TextEncoder().encode(text+'\n'),'text/plain')
  };
  if(id==='add-in-out')button('wrapDemo').onclick=()=>{
@@ -229,9 +235,10 @@ function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean
   do{
    if(link)link.step(12000);else m.step(16000);
    const line=opening[id];
-   const ready=link?link.ready:line?m.line===line:
+   const pc=m.cpu.getPC();
+   const ready=link?link.ready:prompt?m.cycles>hz*2&&pc>=0xfd1b&&pc<=0xfd2f&&m.lines().filter(Boolean).at(-1)===']':line?m.line===line:
      m.cycles>hz*4&&m.word(103)===2049&&m.word(105)>2060&&m.line>0&&m.line<64000;
-   if(ready||m.cycles>hz*38){
+   if(ready||m.cycles>hz*(prompt?90:38)){
     starting=false;curtain.hidden=true;m.speaker=speech.edge;
     if(!link)m.step(95000);
     draw();return

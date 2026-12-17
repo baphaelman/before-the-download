@@ -39,7 +39,8 @@ export const stripColor=(id:string)=>['#006951','#174abe','#943e19'][games.index
 // the physical sequence number even when a title starts on strip 3.
 const other:Record<string,Record<number,Span[]>>={
  'magazine-12':{
-  3:[{id:'add-in-out',start:0.803281,end:0.994597}],
+  // PREPAYMENT PLAN.T (an EXEC text file) ends a little under halfway down strip 3.
+  3:[{id:'prepayment-plan',start:0.034525,end:0.476615},{id:'add-in-out',start:0.803281,end:0.994597}],
   4:[{id:'add-in-out',start:0.035093,end:0.145152}]
  },
  'magazine-14':{

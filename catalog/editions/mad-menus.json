@@ -13,7 +13,8 @@
   "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
   "trial": "The printed strip matches the same program on three CD-ROMs from the 1990s, apart from bytes the Finder writes. Its original 68000 code drew every title and menu and quit on its own in our tests.",
   "programHashes": [
-    "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f"
+    "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f",
+    "6fb2972274c8abaa46a3be3c685ec05776293bab7ec76e99cf15ec343508afe6"
   ],
   "printings": [
     {

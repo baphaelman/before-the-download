@@ -26,4 +26,4 @@ These two players run the programs' original 68000 code in a fuller environment 
 
 Text uses a browser font reduced to black and white, so letter shapes and widths approximate Chicago. Window frames, push buttons, the pointer, the desk pattern and the screen corners approximate the 1986 System. Timing follows the Mac's 60 ticks a second; a 1986 Mac may have drawn some moments more slowly.
 
-Their program files are not in this repository yet. Until the curator decides how the bytes reach visitors, each page accepts a visitor's own copy, checked by SHA-256. A local preview reads private copies from the ignored `local/mac/` folder: `SITE_OUT=local/preview/ node tools/build.mjs`. The tests in [programs.test.mjs](programs.test.mjs) run the programs when those copies exist and are skipped otherwise.
+Both files are in [archive/](../../archive/README.md): Mad Menus as the printed edition's MacBinary file with a record of where each byte was read, StuntCopter as the preserved 1.2 resource fork. Each player checks the fork's SHA-256 before running it. The tests in [programs.test.mjs](programs.test.mjs) run both.

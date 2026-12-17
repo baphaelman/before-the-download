@@ -15,13 +15,7 @@ export function playStuntCopter(host,bytes){
  let alive=true,stop=()=>{};
  host.replaceChildren(el('p','macStatus','Checking the preserved edition…'));
  const start=data=>verifiedFork('stuntcopter',data).then(fork=>{if(alive)stop=mount(host,fork)}).catch(e=>{if(alive)host.replaceChildren(el('p','macStatus',e.message))});
- if(bytes)start(bytes);
- else{
-  const box=el('div','macOwnFile');
-  box.innerHTML='<p>This page does not include the program file yet. If you have StuntCopter 1.2 (its 28,607-byte resource fork, MacBinary or raw), open it here. Nothing leaves your computer.</p><label class="load">Open a file on this device<input type="file" accept=".bin,.rsrc,application/octet-stream"></label>';
-  box.querySelector('input').onchange=async e=>{const f=e.target.files[0];if(f)start(new Uint8Array(await f.arrayBuffer()))};
-  host.replaceChildren(box)
- }
+ start(bytes);
  return {dispose(){alive=false;stop();host.replaceChildren()}}
 }
 function mount(host,fork){

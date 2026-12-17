@@ -273,7 +273,7 @@
     "edition": "a594728732c9e6b551f3134e85e0b81ee0e5d614dbd763f2a3847f83f83df453",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Check the odds in the Antville Times, pick an ant and watch the race across the screen.",
     "printings": [
       {
@@ -288,12 +288,12 @@
       "year": 1984,
       "label": "Program copyright"
     },
-    "dateNote": "The recovered program carries this copyright year.",
+    "dateNote": "The recovered program carries this copyright year. Nibble printed the listing in May 1984 (volume 5, number 5, page 110), as the first line on its own disk records.",
     "stripHeader": "0000001f0c6f414e542e524181000000",
     "player": "text",
     "engine": "apple2",
     "hint": "Press Return. Enter the number of players, an ant from 1 to 8 and your wager, each with Return. Space races again. Q finishes.",
-    "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card."
+    "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card. Nibble’s own disk for May 1984, in the Ron Fenley Apple II floppy collection at the Internet Archive, holds the same program with one difference: on 12 of its 181 lines, the strip draws borders with | and the disk with :. The disk adds a first line naming the issue."
   },
   {
     "id": "apple-badminton",
@@ -581,7 +581,7 @@
     "edition": "8b679483c17ef9524f968c26f98c8e059e48f94636f6b0ef51fbbbaa3f0cf6af",
     "permission": "catalog",
     "status": "tested",
-    "diskMatch": false,
+    "diskMatch": true,
     "author": "Alex May",
     "credit": "UpTime · volume 10, number 9",
     "creditNote": "The A+ ad and program title name Alex May. The archived program identifies the UpTime issue.",
@@ -659,7 +659,7 @@
       }
     ],
     "barcodeCount": 4,
-    "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids.",
+    "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
     "printings": [
       {
         "publication": "A+",
@@ -700,13 +700,13 @@
     "permission": "catalog",
     "status": "trial",
     "player": "text",
-    "diskMatch": false,
+    "diskMatch": true,
     "author": null,
     "credit": "Home Applications and Games for the Apple II Computers · Timothy P. Banse",
     "creditNote": "Apple Sampler Library, printed p. 66. The credit identifies the source book’s author. The program calls itself Car Cost Calculator.",
     "description": "Estimate the cost of running a car.",
     "hint": "Enter a yearly mileage without thousands separators. Use Return after each amount.",
-    "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment.",
+    "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
     "pageRefs": [
       {
         "publication": "Apple Sampler Library · Cauzin Systems · 1985",
@@ -801,7 +801,7 @@
     "edition": "a41932f670489fdfebb57265d5f9f49696a5140f39207c04720d92443202007b",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Build a castle by identifying shapes or choosing the right formula for each area.",
     "printings": [
       {
@@ -821,7 +821,47 @@
     "player": "graphics",
     "engine": "apple2",
     "hint": "Press a key, then 1 for shapes or 2 for formulas. Let the castle draw. Enter a number and Return. Enter 8 for help.",
-    "trial": "Opened help and tried correct and incorrect answers. The castle takes about 27 seconds to draw at normal speed."
+    "trial": "Opened help and tried correct and incorrect answers. The castle takes about 27 seconds to draw at normal speed. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
+  },
+  {
+    "id": "catalog-plus",
+    "title": "Catalog Plus",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 41",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=41",
+    "sources": [
+      "Magazine Strips p. 41",
+      "Magazine Strips p. 42"
+    ],
+    "programHashes": [
+      "469ab9a8bc22cec21fe2115bf8077c2692c299086483c1b0e27ce5dc6c8e8474"
+    ],
+    "edition": "d0e241f3e568a5be087faf4ed44742b39c4e8d7770cc59f8ef2cfcc94ef8a53e",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Teach Apple DOS to list only some files: CATALOG followed by a file type, a first letter or both.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 41",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=41"
+      }
+    ],
+    "author": "Bryan Costales",
+    "dated": {
+      "year": 1985,
+      "label": "Article copyright"
+    },
+    "dateNote": "The article on the strips says Catalog Plus first appeared in Nibble, volume 6, number 1, copyright 1985.",
+    "creditNote": "The article on the strips: “originally appeared in NIBBLE Magazine Volume 6, Number 1. Copyright (c) 1985 by MicroSPARC, Inc. Used with permission. All rights reserved.” The printed pages are a Cauzin advertisement with no notice of their own.",
+    "stripHeader": "000000580680434154414c4f81000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "The disk lists its two files as it starts. Type BRUN CATALOG.PLUS, then try CATALOGB for binary files only, CATALOGT for text files or CATALOG C for names starting with C.",
+    "trial": "Three strips, each passing its printed checksum, give the 332-byte program and its article. The program matches the copy on Nibble’s own 1985 disk, in the Stoddard collection on the Apple II mirror, byte for byte. After BRUN CATALOG.PLUS, CATALOGB listed only binary files and CATALOG M only names starting with M, as the article describes."
   },
   {
     "id": "cauzin-demo",
@@ -1094,6 +1134,45 @@
     "engine": "apple2",
     "hint": "Press Return. Answer with A–D. After a correct answer, press Return and use the arrows to land on the marker.",
     "trial": "Answered one question wrong and one correctly, flew into junk on the landing stage and returned to the quiz with one correct. Questions may vary."
+  },
+  {
+    "id": "comp-bio",
+    "title": "Composite Biorhythms",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 50",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50",
+    "sources": [
+      "Magazine Strips p. 50"
+    ],
+    "programHashes": [
+      "ed60bf3a16b2ad5b99d88ff9c172ad46a7c0c77b6cfcdc2b842e969af9906c5b"
+    ],
+    "edition": "3eb0ed21fddd27fb3130910e9fcb0d44ae89d4a3aa109fc9d2299079a8ed6588",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": true,
+    "description": "Enter a first name and a birth date to see where three biorhythm cycles stand on any day, or chart them together for a month.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "March 1986",
+        "page": "Clipping 50",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50"
+      }
+    ],
+    "author": "Lee Banks",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The page says the program appeared in Nibble, November 1984, page 69. This copy’s first line dates it 1.14.85.",
+    "creditNote": "The page: “COMPOSITE BIORHYTHMS by Lee Banks, which appeared in NIBBLE Magazine, November 1984, page 69” and “©1984 by MicroSPARC, Inc. All rights reserved.”",
+    "stripHeader": "0000006f0bd6434f4d502e4281000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press 1 for the cycles or 2 for a month’s chart. Type a first name, a birth month, day and two-digit year, a type such as AVG, then a target date.",
+    "trial": "Both strips pass their printed checksums. The program showed the three cycles for a birth date and target date, and drew the composite chart. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive. Nibble’s own November 1984 disk holds an earlier BIORHYTHMS that shares 136 of its 154 lines."
   },
   {
     "id": "compuglory",
@@ -2130,13 +2209,13 @@
     "permission": "catalog",
     "status": "trial",
     "player": "text",
-    "diskMatch": false,
+    "diskMatch": true,
     "author": null,
     "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
     "creditNote": "The program names a book and publisher, without identifying an individual game author.",
     "description": "Take turns picking horses at a text-based race meeting.",
     "hint": "Enter two names, each followed by Return. The game uses fictional money.",
-    "trial": "We ran two races, checked the result and left the game.",
+    "trial": "We ran two races, checked the result and left the game. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
     "pageRefs": [
       {
         "publication": "inCider · May 1986",
@@ -2297,7 +2376,7 @@
     "edition": "fed98691b8ee1bf3ef96d30fb1944b29498c60d497ca01bc4c6d3c3c32665455",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Use a joystick to bring a lunar lander down gently in the middle of a landing pad.",
     "printings": [
       {
@@ -2317,7 +2396,7 @@
     "player": "graphics",
     "engine": "apple2",
     "hint": "Press a key to launch. Use left and right to steer, up and down to adjust thrust. Aim for the flat landing pad and watch your fuel.",
-    "trial": "Changing both paddles in flight changed the reported speed, direction and fuel."
+    "trial": "Changing both paddles in flight changed the reported speed, direction and fuel. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
   },
   {
     "id": "m-battleship",
@@ -2372,7 +2451,8 @@
     "description": "Howard Katz’s 1985 program takes over the Macintosh menu bar and pulls down menus by itself, one word at a time, to spell out a message.",
     "trial": "The printed strip matches the same program on three CD-ROMs from the 1990s, apart from bytes the Finder writes. Its original 68000 code drew every title and menu and quit on its own in our tests.",
     "programHashes": [
-      "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f"
+      "592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f",
+      "6fb2972274c8abaa46a3be3c685ec05776293bab7ec76e99cf15ec343508afe6"
     ],
     "printings": [
       {
@@ -2763,7 +2843,7 @@
     "edition": "e3ffc6b42c5a0a860b1892950e95013fa627c6bc38c4c7471054df7eb5bc7147",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Turn the Apple II into an organ with two rows of keys and a space bar for rests.",
     "printings": [
       {
@@ -2778,12 +2858,12 @@
       "year": 1984,
       "label": "Program copyright"
     },
-    "dateNote": "The recovered program carries this copyright year.",
+    "dateNote": "The recovered program carries this copyright year. Nibble printed the listing in June 1984 (volume 5, number 6, page 69), as the first line on its own disk records.",
     "stripHeader": "0000009606934f5247414e2e81000000",
     "player": "music",
     "engine": "apple2",
     "hint": "Press a key to start. Try Z, X and C or Q, W and E. Space silences the organ. Esc then Y quits.",
-    "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt."
+    "trial": "Different marked keys moved the cursor and produced different pitches. Space silenced the tone and Esc opened the quit prompt. Nibble’s own disk for June 1984, in the Ron Fenley Apple II floppy collection at the Internet Archive, holds the same program. All 96 lines match. Its two machine-code files match too, apart from one extra byte at the end of each disk copy. The disk adds a first line naming the issue."
   },
   {
     "id": "orrery",
@@ -2801,7 +2881,7 @@
     "edition": "bf343a700b8436192c2cb6851a64fe882fad8119f4c55ecbbcefd19a08cf18b9",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Choose a date and a range of planets to see how their positions change over time.",
     "printings": [
       {
@@ -2821,7 +2901,7 @@
     "player": "graphics",
     "engine": "apple2",
     "hint": "Enter two planets from 1–9, pressing Return after each. Try a date like 1986,5,12, then 365 days in steps of 7. A key stops the motion.",
-    "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture."
+    "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
   },
   {
     "id": "paint-brush",
@@ -3052,6 +3132,41 @@
     "hint": "Choose a printer slot, height and width. All slots lead to the paper preview. Type your message and press Return.",
     "player": "printer",
     "trial": "The two printed editions produced the same program. We made a normal poster and a wider inverse poster on different virtual printers."
+  },
+  {
+    "id": "prepayment-plan",
+    "title": "Mortgage Prepayment Plan",
+    "platform": "Apple II",
+    "category": "Utility",
+    "source": "Magazine Strips p. 12",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12",
+    "sources": [
+      "Magazine Strips p. 12"
+    ],
+    "programHashes": [
+      "74e39bfa5ae6f8319ef99f754d407bb3ac013fabd2ef6dd8f7dd145e8fc1c090"
+    ],
+    "edition": "daac9614e00ac6f25c8c27a3acaa35c7dc4bcb09c4194536672fd81365e9c602",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "See what an extra payment each month does to the interest and the balance of a mortgage, payment by payment.",
+    "printings": [
+      {
+        "publication": "inCider",
+        "printed": "February 1987",
+        "page": "123",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=12"
+      }
+    ],
+    "author": "Vera Bagboudarian",
+    "dateNote": "The page lists it as the Mortgage-Prepayment Calculator from that month’s Hints/Techniques column. A separate creation date is unconfirmed.",
+    "creditNote": "The program’s own credit: “WRITTEN BY VERA BAGBOUDARIAN”. The strip page has no copyright or permission line.",
+    "stripHeader": "0000004d09a848494e54532f81000000",
+    "player": "text",
+    "engine": "apple2",
+    "hint": "The disk types the program in from its listing as it starts. Then type RUN. Try 100000, .12, 30 and 1028.61, then 100 extra, and choose 1.",
+    "trial": "Four strips, all passing their printed checksums, hold six files from the column. This one is a listing saved as text, for the EXEC command to type in. After EXEC and RUN, a $100,000 loan at 12% over 30 years, paying $1,028.61 a month plus $100 extra, listed $1,000.00 of interest and a balance of $99,871.39 after the first payment."
   },
   {
     "id": "pyramid",
@@ -3657,7 +3772,7 @@
     "edition": "5529bc4ee435d0f76965f8fecd34c008683759531c3a6700b10f90c28566a5ad",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Send a message spinning around the edges of the screen like a theater marquee.",
     "printings": [
       {
@@ -3677,7 +3792,7 @@
     "player": "text",
     "engine": "apple2",
     "hint": "Press Space to advance each border animation. The floating title takes a few moments.",
-    "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title."
+    "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
   },
   {
     "id": "stack-attack",
@@ -3735,7 +3850,7 @@
     "edition": "2240e7a372b0e15a26bbd52c186e7f9137cb6d1f2e34223e60d970b9f9446b95",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Follow Halley’s Comet through the constellations and test how many you can recognize.",
     "printings": [
       {
@@ -3760,7 +3875,7 @@
     "player": "graphics",
     "engine": "apple2",
     "hint": "B draws constellations. Press Return to step through them or Esc for the menu. Use C for the quiz or D to follow Halley’s Comet.",
-    "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path."
+    "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
   },
   {
     "id": "stuntcopter",
@@ -3910,6 +4025,44 @@
     "hint": "Choose a name in the Switch menu. The tiny window on the right shows what the Mac would open next."
   },
   {
+    "id": "tele-psych",
+    "title": "Tele-Psych",
+    "platform": "Apple II",
+    "category": "Other",
+    "source": "Magazine Strips p. 40",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=40",
+    "sources": [
+      "Magazine Strips p. 40",
+      "Magazine Strips p. 41"
+    ],
+    "programHashes": [
+      "111fca3aa718079bcceb7f2da40911899cfddc16b53d308fad8f452172547b28"
+    ],
+    "edition": "56929f509ce2eb4fa7838db0936114b3c4bbe3640b8e08f4b76463a5e5a36fc7",
+    "permission": "catalog",
+    "status": "tested",
+    "diskMatch": false,
+    "description": "Show a guest an Apple that seems to hold a conversation. The replies come from a friend typing at a second Apple on the other end of a phone line.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "June 1986",
+        "page": "Clipping 40",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=40"
+      }
+    ],
+    "author": "Craig Crossman",
+    "dated": {
+      "year": 1983,
+      "label": "Program copyright"
+    },
+    "dateNote": "The program carries a 1983 copyright. The article on the strips says it first appeared in Nibble, volume 4, number 4.",
+    "creditNote": "The article on the strips: “originally appeared in NIBBLE Magazine Volume 4, Number 4. Copyright (c) 1983 by MicroSPARC, Inc. Used with permission. All rights reserved.” The printed pages are a Cauzin advertisement with no notice of their own.",
+    "stripHeader": "000000290d3054454c452e5081000000",
+    "cannotRun": "Tele-Psych can’t run here. Line 90 hands the keyboard and screen to a Hayes Micromodem II card in slot 2, and the trick needs a second Apple and a friend on the other end of a phone line. Our Apple II has no modem card, so the program would stop at that line.",
+    "trial": "Six strips join into the program and Craig Crossman’s article. Strip 6, which holds only article text, needed two bytes corrected: every reading gave “talkmnf” where the article reads “talking”, and with those two bytes the strip matches its printed checksum exactly. The program needed no correction. Nibble’s own disk with Tele-Psych, in the Nibble Programs collection on the Apple II mirror, holds the same program: 95 of its 101 lines match, and the other six differ in punctuation, the title line and the wording of one reply."
+  },
+  {
     "id": "telephone-suite",
     "title": "Telephone suite",
     "platform": "Apple II",
@@ -4039,6 +4192,46 @@
     },
     "dateNote": "Computers for Sea & Sky by Stephen J. Rogowski is the source credited in the sampler.",
     "stripHeader": "0000001c05ef54454d50455201000000"
+  },
+  {
+    "id": "text-demo",
+    "title": "Draw Text Demo",
+    "platform": "Apple II",
+    "category": "Art",
+    "source": "Magazine Strips p. 45",
+    "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+    "sources": [
+      "Magazine Strips p. 45",
+      "Magazine Strips p. 46"
+    ],
+    "programHashes": [
+      "4f89363654fa92044bc73fac3aa1dd0c12f1d2370bbc4ad0bd31f9ca5a1ff11d"
+    ],
+    "edition": "8637d0249e9423ec1b7fed6d5ab63cc6d66465bd3c7c30f8278eeb8bf3814800",
+    "permission": "catalog",
+    "status": "trial",
+    "diskMatch": false,
+    "description": "Letters, a sales chart, playing cards and sideways words, all drawn on the high-resolution screen from one character set.",
+    "printings": [
+      {
+        "publication": "Nibble",
+        "printed": "May 1986",
+        "page": "Clipping 45",
+        "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+      }
+    ],
+    "author": "Robert R. Devine",
+    "dated": {
+      "year": 1984,
+      "label": "Program copyright"
+    },
+    "dateNote": "The recovered program carries this copyright year.",
+    "creditNote": "Listed as item I, TEXT DEMO, on the insert’s contents page (Magazine Strips p. 44): “All of the programs are reprinted with permission of Nibble Magazine.”",
+    "stripHeader": "0000006e0796544558542e4481000000",
+    "player": "graphics",
+    "engine": "apple2",
+    "hint": "Press any key to go from one demonstration to the next.",
+    "trial": "Both strips pass their printed checksums. All four demonstrations ran to END OF DEMO !! The character set matches Nibble’s own disks byte for byte. The program matches on 55 of 57 lines: the strip loads its character set under the strip’s file name, and one apostrophe differs."
   },
   {
     "id": "the-monster-in-the-marsh",
@@ -4189,7 +4382,7 @@
     "edition": "2b6bc531f1abe3fa8deb17ab8f511244c0450b0d179189610f61bebfa44ee3bd",
     "permission": "catalog",
     "status": "trial",
-    "diskMatch": false,
+    "diskMatch": true,
     "description": "Move a tower of rings between three posts without placing a larger ring on a smaller one.",
     "printings": [
       {
@@ -4215,7 +4408,7 @@
     "player": "graphics",
     "engine": "apple2",
     "hint": "Y or N for instructions. Enter 1–10 rings and press Return. Tap a starting pole and a destination, each 1–3. Q at the first pole prompt quits.",
-    "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay."
+    "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
   },
   {
     "id": "triangle",

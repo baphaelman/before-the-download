@@ -68,7 +68,8 @@ console.log('Verified',paths.size,'public pages, two shared bundles, catalog, pr
 
 // The first visit must include the actual finds, even when all archives are offline.
 const album=json('src/gallery/finds-media.json');
-assert.equal(Object.keys(outputs).length,embedded.entries.length);
+// A program shown but not run has no screen of its own; its card shows the page.
+assert.equal(Object.keys(outputs).length,embedded.entries.filter(r=>!r.cannotRun).length);
 assert.deepEqual(readdirSync('docs/art'),['finds']);
 assert.deepEqual(readdirSync('docs/art/finds').sort(),Object.keys(album).sort());
 for(const [name,digest] of Object.entries(album))assert.equal(hash(readFileSync('docs/art/finds/'+name)),digest,name);
@@ -81,7 +82,7 @@ for(const [key,{image,width,height}] of Object.entries(pages)){
  assert.equal(hash(readFileSync('docs'+path)),image)
 }
 for(const r of embedded.entries){
- assert(embedded.outputs[r.id]);
+ assert(embedded.outputs[r.id]||r.cannotRun);
  for(const p of printings[r.id]||[])assert(embedded.objects[p.key],p.key)
 }
 const main=read('docs/index.html');

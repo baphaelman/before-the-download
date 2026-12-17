@@ -15,7 +15,7 @@
   "edition": "2b6bc531f1abe3fa8deb17ab8f511244c0450b0d179189610f61bebfa44ee3bd",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Move a tower of rings between three posts without placing a larger ring on a smaller one.",
   "printings": [
     {
@@ -41,5 +41,5 @@
   "player": "graphics",
   "engine": "apple2",
   "hint": "Y or N for instructions. Enter 1–10 rings and press Return. Tap a starting pole and a destination, each 1–3. Q at the first pole prompt quits.",
-  "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay."
+  "trial": "Two rings solved in three moves. The original awarded 100% efficiency and offered a replay. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
 }

@@ -37,7 +37,8 @@ test('A shared strip opens on the selected file, including a file split across t
  }
  assert.equal(fileBands('magazine-45',2,'ant-race'),undefined);
  assert.equal(fileBands('magazine-45',2,'apple-badminton')[0].id,'apple-badminton');
- assert(fileBands('magazine-12',3,'add-in-out')[0].start>.8);
+ assert(fileBands('magazine-12',3,'add-in-out').find(p=>p.id==='add-in-out').start>.8);
+ assert(fileBands('magazine-12',3,'prepayment-plan')[0].end<.5);
 });
 
 test('Grand Prix letter frames enclose the measured cells at the exact packet break',()=>{

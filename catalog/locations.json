@@ -1269,6 +1269,147 @@
         -0.001471735
       ]
     },
+    "magazine-40": {
+      "width": 5027,
+      "height": 6611,
+      "offset": 64159403,
+      "length": 2249295,
+      "sha256": "f5c623027cfb6e825b7b06c14410743d75e6be086d2e561abba46f88be41d250",
+      "parts": [
+        {
+          "offset": 64159403,
+          "length": 1046425,
+          "sha256": "031390df0d2eea217540b9ed30455d14fd08605294e0aa70d3556c8a87bc3bcd",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "paper",
+          "channels": 1
+        },
+        {
+          "offset": 65525812,
+          "length": 882886,
+          "sha256": "c6d34ef8c9d7c449fe0e02a2e1de52355c3f92e639ba35b22d552069c4a4a6d3",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "ink",
+          "channels": 1
+        },
+        {
+          "offset": 65206080,
+          "length": 319549,
+          "sha256": "8833bf4c99823581a0e0ed674901bf992fe81c9ea39cd05d13eb9183cdeb8759",
+          "width": 5027,
+          "height": 6611,
+          "encoding": "JBIG2Decode",
+          "role": "mask",
+          "channels": 1
+        }
+      ],
+      "matrix": [
+        1.000000009,
+        -0.00148516,
+        0.002568553,
+        1.000000009,
+        -0.001284264,
+        0.000742571
+      ]
+    },
+    "magazine-41": {
+      "width": 5027,
+      "height": 6611,
+      "offset": 66412253,
+      "length": 1482673,
+      "sha256": "b07c5d5433c3eea9668e2a459f0063ad41e28e7168801bcabb6376dfdd3d0357",
+      "parts": [
+        {
+          "offset": 66412253,
+          "length": 797098,
+          "sha256": "395cf086b773dac1b150abca89fe553cf2cb52ca2954cefdcfc38b6ae5f9a420",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "paper",
+          "channels": 1
+        },
+        {
+          "offset": 67431400,
+          "length": 463526,
+          "sha256": "5846793368005aadda8f1e0684efb19fb64fdca22de48eaf47704f4a933face9",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "ink",
+          "channels": 1
+        },
+        {
+          "offset": 67209603,
+          "length": 221614,
+          "sha256": "7b03e3cab9ef37a4c711c9b9d224056e0f33a57d261edf1a70e62b245e6363cd",
+          "width": 5027,
+          "height": 6611,
+          "encoding": "JBIG2Decode",
+          "role": "mask",
+          "channels": 1
+        }
+      ],
+      "matrix": [
+        0.999984756,
+        0.002958703,
+        -0.005117047,
+        0.999984757,
+        0.002550872,
+        -0.001486988
+      ]
+    },
+    "magazine-42": {
+      "width": 5027,
+      "height": 6611,
+      "offset": 67898430,
+      "length": 1358436,
+      "sha256": "f5c39cee894163b2aac1923a374b43069b80015a50c007878959b3012e5f9e29",
+      "parts": [
+        {
+          "offset": 67898430,
+          "length": 784040,
+          "sha256": "9e2cb4e18a47b80cd6f1d603fb139f7f1987edaf549ff8bcdefb10efe02549ae",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "paper",
+          "channels": 1
+        },
+        {
+          "offset": 68843607,
+          "length": 413259,
+          "sha256": "efdc82b0ef5d1ab58a5705a2e8de171db4d21ffb644ad367d858c7ebe095161c",
+          "width": 2514,
+          "height": 3306,
+          "encoding": "JPXDecode",
+          "role": "ink",
+          "channels": 1
+        },
+        {
+          "offset": 68682722,
+          "length": 160702,
+          "sha256": "e43ff61e4d24c0e4f0c8a548fe626205381f55900902a13262a8899f35fabe97",
+          "width": 5027,
+          "height": 6611,
+          "encoding": "JBIG2Decode",
+          "role": "mask",
+          "channels": 1
+        }
+      ],
+      "matrix": [
+        0.999984756,
+        -0.002970301,
+        0.005137105,
+        0.999984757,
+        -0.002576192,
+        0.001477524
+      ]
+    },
     "magazine-43": {
       "width": 5027,
       "height": 6611,
@@ -4712,6 +4853,216 @@
           7,
           8,
           9
+        ]
+      }
+    ],
+    "catalog-plus": [
+      {
+        "key": "magazine-41",
+        "boxes": [
+          [
+            0.19256,
+            0.116473,
+            0.091904,
+            0.813795
+          ]
+        ],
+        "rotations": [
+          180
+        ],
+        "sequence": [
+          1
+        ]
+      },
+      {
+        "key": "magazine-42",
+        "boxes": [
+          [
+            0.731251,
+            0.114657,
+            0.09071,
+            0.815308
+          ],
+          [
+            0.82594,
+            0.114052,
+            0.094291,
+            0.813795
+          ]
+        ],
+        "rotations": [
+          0,
+          0
+        ],
+        "sequence": [
+          2,
+          3
+        ]
+      }
+    ],
+    "text-demo": [
+      {
+        "key": "magazine-45",
+        "boxes": [
+          [
+            0.09245,
+            0.126456,
+            0.099053,
+            0.81198
+          ]
+        ],
+        "rotations": [
+          180
+        ],
+        "sequence": [
+          1
+        ]
+      },
+      {
+        "key": "magazine-46",
+        "boxes": [
+          [
+            0.379917,
+            0.121194,
+            0.09824,
+            0.810786
+          ]
+        ],
+        "rotations": [
+          0
+        ],
+        "sequence": [
+          2
+        ]
+      }
+    ],
+    "comp-bio": [
+      {
+        "key": "magazine-50",
+        "boxes": [
+          [
+            0.702456,
+            0.080024,
+            0.101282,
+            0.845276
+          ],
+          [
+            0.814171,
+            0.07972,
+            0.101717,
+            0.836452
+          ]
+        ],
+        "rotations": [
+          0,
+          0
+        ],
+        "sequence": [
+          1,
+          2
+        ]
+      }
+    ],
+    "prepayment-plan": [
+      {
+        "key": "magazine-12",
+        "boxes": [
+          [
+            0.570266,
+            0.131865,
+            0.100066,
+            0.811993
+          ],
+          [
+            0.670332,
+            0.131865,
+            0.101166,
+            0.811993
+          ],
+          [
+            0.774577,
+            0.139514,
+            0.098527,
+            0.800673
+          ]
+        ],
+        "rotations": [
+          0,
+          0,
+          0
+        ],
+        "sequence": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "tele-psych": [
+      {
+        "key": "magazine-40",
+        "boxes": [
+          [
+            0.419733,
+            0.119195,
+            0.091904,
+            0.812888
+          ],
+          [
+            0.52954,
+            0.119195,
+            0.092302,
+            0.812888
+          ],
+          [
+            0.629401,
+            0.118893,
+            0.093893,
+            0.81319
+          ],
+          [
+            0.732843,
+            0.11859,
+            0.092302,
+            0.812888
+          ],
+          [
+            0.833897,
+            0.117683,
+            0.093097,
+            0.812888
+          ]
+        ],
+        "rotations": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "key": "magazine-41",
+        "boxes": [
+          [
+            0.312711,
+            0.117985,
+            0.092699,
+            0.811375
+          ]
+        ],
+        "rotations": [
+          180
+        ],
+        "sequence": [
+          6
         ]
       }
     ]

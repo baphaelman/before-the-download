@@ -12,6 +12,8 @@ type Directory = {titles:string[],strips:Packet[],textFile?:{name:string,sha256:
 type Scan = {key:string,page:number,url:string,size:number,jpeg:string,width:number,height:number};
 type Sheet = Directory & Omit<typeof geometry['magazine-28'],'strips'> & {
   turn?:number, pages?:Scan[], url?:string, size?:number, jpeg?:string,
+  // A PDF set that continues on later anthology pages: [width,height] of each.
+  sizes?:Record<string,[number,number]>,
   strips:(typeof geometry['magazine-28']['strips'][number]&{page?:number})[]
 };
 type Rendered = {image:Uint8Array | Uint8ClampedArray, width:number, height:number};
@@ -26,6 +28,12 @@ export function availableMagazine(id:string,key?:string) {
   return key===undefined?titles.has(id):sheets(key).some(sheet=>sheet.titles.includes(id))
 }
 export function supportsPage(key:string) { return sheets(key).length>0 }
+/** Other anthology pages (e.g. 'magazine-42') whose renders recoverMagazine needs for this page's sets. */
+export function linkedPages(key:string):string[] {
+  const own=Number(key.split('-')[1]);
+  return [...new Set(sheets(key).filter(s=>!s.pages).flatMap(s=>s.strips)
+    .filter(g=>g.page&&g.page!==own).map(g=>key.split('-')[0]+'-'+g.page))]
+}
 export function archiveScans(key:string):Scan[] {
   const sheet=sheets(key)[0];
   if(sheet?.pages)return sheet.pages;
@@ -54,6 +62,23 @@ const word = (b:Uint8Array,i:number) => b[i] + 256*b[i+1];
 async function hash(data:Uint8Array) {
   const sha = await crypto.subtle.digest('SHA-256',new Uint8Array(data));
   return Array.from(new Uint8Array(sha),x=>x.toString(16).padStart(2,'0')).join('');
+}
+
+// Some programs were saved with BASIC moved above the hi-res page (e.g. at
+// $4001). DOS relinks lines on LOAD, so only the check sees a copy rebased to
+// $0801; one constant offset must explain every link. The bytes stay as printed.
+export function rebased(file:Uint8Array){
+  const end=file.indexOf(0,6),delta=word(file,2)-(2049+end-1);
+  // Only a whole-page move (BASIC at $xx01) is rebased; anything else fails as before.
+  if(end<0||delta<=0||delta&255)return file;
+  const copy=file.slice();
+  for(let at=2;at+1<copy.length&&word(copy,at);){
+    const link=word(copy,at)-delta,next=link-2047;
+    copy[at]=link&255;copy[at+1]=link>>8;
+    if(next<=at)break; // detokenize rejects the copy
+    at=next
+  }
+  return copy
 }
 
 // The final physical row may have unused cells. They are outside the packet.
@@ -93,7 +118,7 @@ export async function assembleMagazine(raw:Uint8Array[], sheet:Directory, catalo
   const directory=members.map(member=>{
     const [format,type]=member.type;
     check(cursor+7<=first.length && first[cursor]===format && first[cursor+1]===type,
-      member.id?'Expected an Applesoft file.':'Unexpected companion format.');
+      member.id&&format===4?'Expected an Applesoft file.':'Unexpected companion format.');
     const size=word(first,cursor+2)+65536*first[cursor+4];
     const start=cursor+5;
     let end=start;
@@ -111,7 +136,8 @@ export async function assembleMagazine(raw:Uint8Array[], sheet:Directory, catalo
     }
     const hashes=catalog.find(item=>item.id===id)?.programHashes;
     const digest=hashes?.[member.index??0];
-    check(type===2&&format===4&&sheet.titles.includes(id)&&digest&&
+    // A title's own file is usually Applesoft, but may be a binary (BRUN) or a text file (EXEC).
+    check((type===2&&format===4||type===4&&format===2||type===0&&format===1)&&sheet.titles.includes(id)&&digest&&
       (hashes?.length===1||member.index!==undefined),'Missing edition fingerprint.');
     return {name,id,type,size,digest}
   });
@@ -128,11 +154,15 @@ export async function assembleMagazine(raw:Uint8Array[], sheet:Directory, catalo
   for(const {id,name,type,size,digest} of directory){
     const file=stream.slice(cursor,cursor+size);
     cursor+=size;
-    if(id){
+    if(id&&type===2){
       check(size>=9&&word(file,0)===size-2,'Duplicate or truncated program.');
       check(await hash(file)===digest,'Recovered file differs from the catalog.');
-      detokenize(file);
+      detokenize(rebased(file));
       result[id]??=file; // The first member is the loader for a multi-file title.
+    }else if(id){
+      check(type!==4||size>=5&&word(file,2)===size-4,'Duplicate or truncated program.');
+      check(size>0&&await hash(file)===digest,'Recovered file differs from the catalog.');
+      result[id]??=file;
     }else{
       check(type!==4||size>=4&&word(file,2)===size-4,'Truncated binary companion.');
       check(await hash(file)===digest,'The accompanying file did not match.');
@@ -158,24 +188,36 @@ export async function recoverPhotographs(key:string,images:Blob[],catalog:Catalo
   return assembleMagazine(packets,sheet,catalog)
 }
 
-/** Pass the untouched grayscale render, before any canvas resizing or recompression. */
-export async function recoverMagazine(key:string,page:Rendered,catalog:Catalog) {
+/** Pass the untouched grayscale render, before any canvas resizing or recompression.
+ *  A set continuing on another page (see linkedPages) also needs that page's render in `linked`. */
+export async function recoverMagazine(key:string,page:Rendered,catalog:Catalog,linked:Record<string,Rendered>={}) {
   const sets=sheets(key);
   check(sets.length&&!archiveScans(key).length,'No reader for this magazine page.');
-  if(sets.length===1)return recoverSet(sets[0],page,catalog);
+  const own=Number(key.split('-')[1]);
+  const source=(n?:number):Rendered|undefined=>!n||n===own?page:
+    Object.hasOwn(linked,key.split('-')[0]+'-'+n)?linked[key.split('-')[0]+'-'+n]:undefined;
+  if(sets.length===1)return recoverSet(sets[0],source,own,catalog);
   // Independent strip sets can start with the same sequence number. Never
   // combine their packets, or let one damaged set suppress a healthy one.
-  const results=await Promise.allSettled(sets.map(sheet=>recoverSet(sheet,page,catalog)));
+  const results=await Promise.allSettled(sets.map(sheet=>recoverSet(sheet,source,own,catalog)));
   const programs:Record<string,Uint8Array>=Object.create(null);
   for(const result of results)if(result.status==='fulfilled')Object.assign(programs,result.value);
   check(Object.keys(programs).length,'No set passed verification.');
   return programs
 }
-async function recoverSet(sheet:Sheet,page:Rendered,catalog:Catalog){
+async function recoverSet(sheet:Sheet,source:(n?:number)=>Rendered|undefined,own:number,catalog:Catalog){
   const turn=sheet.turn===90;
-  check(page.width===(turn?sheet.height:sheet.width) && page.height===(turn?sheet.width:sheet.height) &&
-        page.image.length===page.width*page.height,'Unexpected page dimensions.');
+  const main=source()!;
+  check(main.width===(turn?sheet.height:sheet.width) && main.height===(turn?sheet.width:sheet.height) &&
+        main.image.length===main.width*main.height,'Unexpected page dimensions.');
   const packets=sheet.strips.map(g=>{
+    const page=source(g.page);
+    check(page,'Missing source page.');
+    if(g.page&&g.page!==own){
+      const size=sheet.sizes?.[String(g.page)];
+      check(!turn&&size&&page.width===size[0]&&page.height===size[1]&&
+        page.image.length===page.width*page.height,'Unexpected page dimensions.');
+    }
     const [left,top,right,bottom]=g.box,w=right-left;
     const plane=new Uint8Array(w*(bottom-top));
     for(let j=top;j<bottom;j++){

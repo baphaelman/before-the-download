@@ -1686,6 +1686,13 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
  .macRun .macScreen{image-rendering:auto}
  .macGame .macOnScreen{min-height:90px;align-content:flex-start}
 }
+.installments{margin-top:28px;border-top:1px solid var(--line);padding-top:6px}
+.installmentPages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,24px);max-width:620px;margin:4px 0 18px}
+.installmentPages figure{margin:0}
+.installmentPages a{display:block;line-height:0;border:1px solid var(--line);background:#fff}
+.installmentPages img{display:block;width:100%;height:auto}
+.installmentPages figcaption{display:grid;gap:2px;margin-top:8px;font-size:14px}
+.installmentPages figcaption b{font-weight:600}
 
 .drs{--drs-rule:var(--line,#aaa08b);--drs-ink:var(--ink,#27231e);--drs-primary:var(--rust,#922d1f);--drs-label:var(--mono,monospace);min-width:0;color:var(--drs-ink);container-type:inline-size}
 .drs button,.drs select{font:600 14px/1.1 var(--sans,system-ui);cursor:pointer;background:transparent;border:1px solid var(--drs-rule);border-radius:3px;padding:9px 12px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;color:inherit}
@@ -3225,6 +3232,12 @@ button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible{
  #earCaption{min-height:5.6em}
  #stitchCaption{min-height:7em}
 }
+.diskScreens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);padding:clamp(12px,2vw,22px);background:#2a2620;border:1px solid var(--ink)}
+.diskScreens figure{margin:0}
+.diskScreens img{display:block;width:100%;height:auto;image-rendering:pixelated;background:#000}
+.diskScreens figcaption{margin-top:6px;font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#e9dfc6}
+.diskCaption{margin:12px 0 0;font-size:14px;line-height:1.5;color:#5d584e}
+.diskCaption a{text-decoration:underline;text-underline-offset:.15em}
 
 #incider{--red:#ac301a;--line:#aca18b;padding-top:24px;h1,h2,h3,p,figure{margin:0}
 a{color:inherit;text-underline-offset:.18em}

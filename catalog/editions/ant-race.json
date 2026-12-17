@@ -14,7 +14,7 @@
   "edition": "a594728732c9e6b551f3134e85e0b81ee0e5d614dbd763f2a3847f83f83df453",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Check the odds in the Antville Times, pick an ant and watch the race across the screen.",
   "printings": [
     {
@@ -29,10 +29,10 @@
     "year": 1984,
     "label": "Program copyright"
   },
-  "dateNote": "The recovered program carries this copyright year.",
+  "dateNote": "The recovered program carries this copyright year. Nibble printed the listing in May 1984 (volume 5, number 5, page 110), as the first line on its own disk records.",
   "stripHeader": "0000001f0c6f414e542e524181000000",
   "player": "text",
   "engine": "apple2",
   "hint": "Press Return. Enter the number of players, an ant from 1 to 8 and your wager, each with Return. Space races again. Q finishes.",
-  "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card."
+  "trial": "A race reached the results and saved a high score. An 80-column display adapter stands in for the IIe text card. Nibble’s own disk for May 1984, in the Ron Fenley Apple II floppy collection at the Internet Archive, holds the same program with one difference: on 12 of its 181 lines, the strip draws borders with | and the disk with :. The disk adds a first line naming the issue."
 }

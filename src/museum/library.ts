@@ -4,12 +4,12 @@ import {playRecord,playMac,playPascal,pcDemo,runTitle,readBasic,savedTitle,playT
 import {hasTape,tapeSources,tapeHome} from '../tape/exhibit';
 import {previews,thumb,previewLabel,displayOutput} from './previews';
 import {supports,readable} from './capabilities';
-import {availableMagazine,needsSet} from '../magazine/index';
+import {availableMagazine,needsSet,linkedPages} from '../magazine/index';
 import {isLesson} from '../lessons/index';
 import {icon} from '../icons';
 import {inPlayer,galleryControls,openExhibit} from '../gallery/visitor';
 import {mountSource} from '../print/view';
-import {printInfo,localPages,stored} from '../print/sources';
+import {printInfo,localPages,stored,refs} from '../print/sources';
 import latest from '../../catalog/latest.json';
 import {album,issues} from '../pascal/album';
 
@@ -177,6 +177,14 @@ function head(r:any,back:string,printing=0){
  <header class="exhibitHead"><div><h1>${e(r.title)}</h1><div class="factsLine">${by.map(k=>'<span>'+e(k)+'</span>').join('')}</div></div>
  <p class="programIntro">${e(data.introductions?.[r.id]||r.description)}</p></header>`
 }
+// Programs found again on disks in the Ron Fenley Apple II floppy collection.
+// Links go to the archive and its index. We don't host the disks.
+const fenleyDisk='https://discmaster.textfiles.com/browse/16417/RonFenley1980sAppleFloppyCollection.zip/Ron%20Fenley%201980s%20Apple%20Floppy%20Collection/';
+const nibble84='BOX%203%20NUMBER%202%20-%20FONTRIX%20AND%20NIBBLE%20AND%20APPS/';
+const fenley:Record<string,string>={
+ ...Object.fromEntries(['bubble-sort','car-cost','castle-game','kentucky-derby','lunatic','orrery','spinner-demo1','starwatch','tower-puzzle','comp-bio'].map(id=>[id,'BOX%201/303B.dsk/'])),
+ 'organ-apple':nibble84+'09%20-%20JUNE%20NIBBLE.dsk/','ant-race':nibble84+'08%20-%20MAY%20NIBBLE.dsk/'
+};
 function credits(r:any){
  if(r.id==='pennants')return '<div class="footnotes"><div><h2>Made for this archive</h2><p>This 2026 example uses the Applesoft BASIC file format. It stores its letters as instructions in the barcode. The text interpreter reads the same program in this browser.</p></div><div><h2>Try another</h2><a class="link" href="#collection/play">Browse original programs '+icon('right')+'</a></div></div>';
  const recordLink=link(repo+'/blob/main/catalog/editions/'+r.id+'.json','Catalog entry');
@@ -198,6 +206,7 @@ function credits(r:any){
  </section>
  <section><h2>${r.trial||r.diskMatch?'What we checked':'What’s missing'}</h2>
  <p>${e(r.trial||r.review||'We’re looking for another printing or an independent disk copy to help check this recovery.')}</p>
+ ${r.diskMatch&&fenley[r.id]?'<p class="diskLinks">'+(fenley[r.id]==='BOX%201/303B.dsk/'?'<a href="#finds/disk">A reader’s disk from the 1980s '+icon('right')+'</a> · ':'')+link(fenleyDisk+fenley[r.id],'See the disk at discmaster')+' · '+link('https://archive.org/details/RonFenley1980sAppleFloppyCollection','The collection')+'</p>':''}
  ${file?'<p>'+e(file.filename)+' · '+bytes(file.data).length.toLocaleString('en-US')+' bytes</p><p class="note">“'+e(r.notice)+'” '+link(r.evidence,'Notice source')+'</p><div class="actions"><button id="download" class="secondary">Save archival copy '+icon('down')+'</button></div><p class="note">Saved as a .bin file for study. Nothing is installed.</p>':''}
  ${hashes.length?'<details><summary>File fingerprints</summary><p>A SHA-256 fingerprint identifies the contents of a file, even if its name changes.</p>'+hashes.map((s:string)=>'<p class="codehash">'+e(s)+'</p>').join('')+'<p>'+recordLink+'</p></details>':''}
  ${!localPages(r)&&r.pageRefs?.length?'<details><summary>Compare an image from your copy</summary><label class="load">Choose a whole page with its margins. It stays in your browser.'+(r.pageRefs.length>1?'<select aria-label="Printing" id="refIdx">'+r.pageRefs.map((q:any,i:number)=>'<option value="'+i+'">'+e(q.publication)+'</option>').join('')+'</select>':'')+'<input type="file" id="uploadPage" accept="image/jpeg,image/png,image/webp"></label><p class="uploadNote" id="scanMessage" role="status"></p></details>':''}
@@ -220,7 +229,23 @@ function archive(r:any){
  const sw=r.id==='switch';
  return `<section id="macGuest" aria-label="Original Macintosh program"></section>
   <div class="archiveTrail"><p>${r.id==='mad-menus'?'The program runs from the bytes printed on the strip. The printed page is for comparison.':r.id==='stuntcopter'?'The program runs from the preserved copy of the printed edition. The printed pages are for comparison.':'The program runs from the preserved file. The magazine scan is for comparison.'}</p>
-  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter'].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}</div></div>`;
+  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter'].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}${r.id==='mad-menus'?link(repo+'/blob/main/archive/README.md#mad-menus--macintosh','Where each byte comes from'):''}</div></div>${r.id==='stuntcopter'?installments():''}`;
+}
+// StuntCopter reached readers in two issues. Show both printed pages.
+function installments(){
+ const page=(key:string,month:string,strips:string,url:string,alt:string)=>`<figure><a href="${e(url)}" target="_blank" rel="noreferrer"><img src="${e(data.objects[key])}" width="457" height="640" alt="${e(alt)}"></a>
+  <figcaption><b>${month}</b>${strips}</figcaption></figure>`;
+ return `<article class="printingStory installments" aria-labelledby="installmentsTitle">
+  <h2 id="installmentsTitle">One game, two months</h2>
+  <div class="installmentPages">
+   ${page('mac8702-180','February 1987 · p. 170','Strips 1 to 3','https://archive.org/details/MacUser8702February1987/page/n179/mode/1up','MacUser, February 1987, page 170: three strips numbered 1 to 3 beside the Strip Show column.')}
+   ${page('mac8703-184','March 1987 · p. 178','Strips 4 to 9','https://archive.org/details/MacUser8703March1987/page/n183/mode/1up','MacUser, March 1987, page 178: six strips numbered 4 to 9 beside the Strip Show column.')}
+  </div>
+  <p>Read the end of February’s column: “This superb game is too long to fit in one installment, so we’re giving you part one this month and part two next month. When you convert it to disk, you’ll need both pages.” March picks up with “the rest of StuntCopter 1.2.”</p>
+  <p>It was one file of 28,800 bytes, cut where the page ran out rather than between parts of the game. The numbers above the strips carry on from one issue to the next.</p>
+  <p>February’s three strips held the start of the file and 9,236 of the 14,818 bytes of the game’s main code. Everything else came in March: the rest of that code, all five menus, the Help and About boxes, the six pictures the game draws from, three of them named CloudOne, CloudTwo and CloudThree, and the icon. February’s half couldn’t run on its own. A reader had nothing to play until the next issue arrived.</p>
+  <p class="note">Duane Blehm finished version 1.2 in November 1986. The preserved file is dated 7 and 29 November. Its About box, printed in March, gives the address of his own HomeTown Software in Ulysses, Kansas. Copies of 1.2 on 1990s CDs are a later UpTime reissue with a different About box.</p>
+ </article>`
 }
 function startPanel(r:any,direct:boolean){
  const page=printInfo(r);
@@ -228,7 +253,7 @@ function startPanel(r:any,direct:boolean){
  if(!page.embedded&&r.engine==='apple2'){
   if(r.id==='demo')source='Apple II mirror · page and system files. Internet Archive · 3 listing pages (3.7 MB).';
   else if(page.batch)source='Internet Archive · '+page.batch.length+(page.batch.length===1?' page':' pages')+' and Apple II system files from the Apple II mirror (25 KB)';
-  else source='Page and Apple II system files from the Apple II mirror (25 KB)';
+  else source=(linkedPages(page.key).some(k=>refs(r).some((x:any)=>x.key===k))?'Two pages':'Page')+' and Apple II system files from the Apple II mirror (25 KB)';
  }
  const loading=page.batch?.length===2?'Reading three strips across two pages…':page.key==='magazine-28'?'Reading three programs from two strips…':page.boxes.length>1?'Reading all '+page.boxes.length+' strips…':'Reading the barcode from the page…';
  return `<div class="booting"><div class="monitorText" role="status"><div class="bootMessage">
@@ -237,6 +262,12 @@ function startPanel(r:any,direct:boolean){
  <span>${e(source)}</span>
  </div></div>
  <p class="loadHint"><strong>First move</strong> ${e(r.hint)}</p>${ownFile(r)}</div>`
+}
+function notHere(r:any){
+ return `<section class="review notHere"><div class="over">Page only · Not runnable here</div><h2>Why it doesn’t run here</h2>
+ <p>${e(r.cannotRun)}</p>
+ <p class="note">The strips beside you are the whole program, read and checked. Do you remember using it, or have a Micromodem II story?</p>
+ <a class="link" href="#contribute/${r.id}">Share a memory ${icon('right')}</a></section>`
 }
 function review(r:any){
  return `<section class="review"><div class="over">In review · Page only</div><h2>Help verify this copy</h2>
@@ -285,6 +316,7 @@ export function record(r:any,direct=false,firstStrip=0,back='library',printing=0
   panel.innerHTML=archive(r);
   if(r.engine==='mac68k')playMac($('macGuest'),r)
  }
+ else if(r.cannotRun)panel.innerHTML=notHere(r);
  else if(readable(r))panel.innerHTML=startPanel(r,direct);
  else panel.innerHTML=canPlay?ownFile(r):review(r);
  const music=r.status==='music'?playPascal($('printedRecording'),r,file=>view.add(file,0),()=>void view.load(0)):undefined;

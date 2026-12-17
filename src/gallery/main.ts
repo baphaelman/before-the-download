@@ -89,6 +89,7 @@ const leadSubjects:Record<string,[string,string,string]>={
  bubbles:['BBC1 · Ceefax and home recordings','A television recording','What did you tape, on which date and channel? A handwritten label is a start.'],
  stereo:['Hobbyscoop · NOS radio','A radio recording','What did the presenter say? Do you remember the date or what the program did?'],
  flower:['Brother · Punch card 19D','A knitting pattern','Did you keep the card, a swatch or a garment? Which machine did you use?'],
+ disk:['Disk 303B · a Softstrip reader’s floppy','A memory','Did you own a Cauzin reader or a disk like this one? What was on it?'],
  memory:['','A memory','What do you remember about getting a program into your computer?']
 };
 function prepare(id=''){

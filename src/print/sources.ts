@@ -7,7 +7,7 @@ import {dataStrip} from '../sampler/align';
 import {lessonPage,gridsForLesson,isLesson,recoverLesson} from '../lessons/index';
 import {calibration,recover,basicImage} from '../sampler/index';
 import october from '../pascal/iiif.json';
-import {recoverMagazine,supportsPage,archiveScans,recoverPhotographs,programBlob} from '../magazine/index';
+import {recoverMagazine,supportsPage,archiveScans,recoverPhotographs,programBlob,linkedPages} from '../magazine/index';
 
 const pages:Record<string,any>=index.pages;
 const locations:Record<string,any[]>=index.records;
@@ -50,11 +50,20 @@ async function jpegSheet(file:Blob,limit=2600){
  ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(image,0,0,c.width,c.height);
  image.close();return c
 }
-async function magazineSheet(bytes:Uint8Array,s:any){
+// A strip set that continues on the next anthology page needs that page too.
+// Only a program printed across both pages asks for it.
+type Linked=(name:string)=>Promise<Uint8Array>;
+const needsLinked=(r:any,key:string)=>linkedPages(key).some(name=>refs(r).some((x:any)=>x.key===name));
+async function linkedRenders(key:string,linked?:Linked){
+ const extra:Record<string,any>={};
+ if(linked)for(const name of linkedPages(key))extra[name]=await renderMagazine(await linked(name),{...pages[name],source:'magazine',key:name});
+ return extra
+}
+async function magazineSheet(bytes:Uint8Array,s:any,linked?:Linked){
  const page=await renderMagazine(bytes,s);
  // Keep the page legible even when the optical reading fails. Never
  // release a partial set or sample a resized canvas or compressed preview.
- const programs=supportsPage(s.key)?await recoverMagazine(s.key,page,entries).catch(()=>null):null;
+ const programs=supportsPage(s.key)?await linkedRenders(s.key,linked).then(extra=>recoverMagazine(s.key,page,entries,extra)).catch(()=>null):null;
  return {...processPage(grayCanvas(page)),programs}
 }
 function grayCanvas({width,height,image}:{width:number,height:number,image:Uint8ClampedArray}){
@@ -90,7 +99,8 @@ export async function ownPage(r:any,file:Blob,i:number,calibrated=false){
  const ref=printInfo(r,i);
  if(calibrated&&supportsPage(ref?.key)){
   const bytes=new Uint8Array(await file.slice(ref.offset,ref.offset+ref.length).arrayBuffer());
-  const photo=await magazineSheet(bytes,ref);
+  const fromFile=async(name:string)=>new Uint8Array(await file.slice(pages[name].offset,pages[name].offset+pages[name].length).arrayBuffer());
+  const photo=await magazineSheet(bytes,ref,needsLinked(r,ref.key)?fromFile:undefined);
   if(!photo.programs?.[r.id])throw Error('Incomplete magazine set.');
   const item=await pageView(r,i,ref,photo);
   item.source='Your magazine PDF';remember(r,item);return item
@@ -201,7 +211,8 @@ async function archivePicture(file:Blob){
 export async function fetchPrinting(r:any,n:number,signal:AbortSignal){
  const info=printInfo(r,n);
  if(!info)throw Error('No calibrated page');
- let photo=cache.get(info.key);
+ const cacheKey=info.key+(needsLinked(r,info.key)?'+linked':'');
+ let photo=cache.get(cacheKey);
  if(!photo&&info.batch){
   const scans:Blob[]=[];
   for(const scan of info.batch){
@@ -234,10 +245,13 @@ export async function fetchPrinting(r:any,n:number,signal:AbortSignal){
    if(info.source==='sampler'||info.iiif){
     const file=new Blob([body],{type:'image/jpeg'});
     photo={...info.iiif?await archivePicture(file):processPage(await jpegSheet(file)),file};
-   }else photo=await magazineSheet(body,info);
+   }else photo=await magazineSheet(body,info,needsLinked(r,info.key)?async name=>{
+    const page=ranges.get(name)??await fetchVerified({...pages[name],source:'magazine',key:name},signal);
+    retain(name,page);return page
+   }:undefined);
   }
   if(signal.aborted)throw Error('Cancelled');
-  cache.set(info.key,photo);if(cache.size>4)cache.delete(cache.keys().next().value!)
+  cache.set(cacheKey,photo);if(cache.size>4)cache.delete(cache.keys().next().value!)
  }
  const view=await pageView(r,n,info,photo);
  if(!signal.aborted)remember(r,view);

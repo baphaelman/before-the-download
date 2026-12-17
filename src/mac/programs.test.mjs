@@ -1,21 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {existsSync,readFileSync} from 'node:fs';
+import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {Macintosh,SCREEN} from './toolbox.js';
 import './windows.js';
 import './managers.js';
 import './sound.js';
-import {EDITIONS} from './files.js';
+import {EDITIONS,resourceFork} from './files.js';
 
-// Mad Menus and StuntCopter are not in this repository until the curator
-// chooses how their bytes reach visitors. These tests run the original
-// code when a private copy sits in local/mac/, and are skipped otherwise.
+// The tests run the original code of the two files in archive/.
 // The scripted events belong to the tests only. Text uses a box font.
 const load=id=>{
- const path=new URL('../../local/mac/'+id+'.json',import.meta.url);
- if(!existsSync(path))return null;
- const fork=Uint8Array.from(Buffer.from(JSON.parse(readFileSync(path)).data,'base64'));
+ const bytes=Uint8Array.from(Buffer.from(JSON.parse(readFileSync(new URL('../../archive/'+id+'.json',import.meta.url))).data,'base64'));
+ const fork=resourceFork(bytes);
  assert(EDITIONS[id].forks.includes(createHash('sha256').update(fork).digest('hex')));
  return fork
 };
@@ -34,7 +31,7 @@ function machine(fork,seed=7){
 const pixel=(mac,x,y)=>(mac.ram[SCREEN.base+y*SCREEN.row+(x>>3)]>>(7-(x&7)))&1;
 const area=(mac,x0,y0,x1,y1)=>{let s='';for(let y=y0;y<y1;y++)for(let x=x0;x<x1;x++)s+=pixel(mac,x,y);return s};
 
-test('Mad Menus draws its own menu bar and quits by itself',{skip:!madMenus},()=>{
+test('Mad Menus draws its own menu bar and quits by itself',()=>{
  const mac=machine(madMenus);
  // The credit fills the eight titles, 30 ticks apart.
  mac.step(400);
@@ -48,7 +45,7 @@ test('Mad Menus draws its own menu bar and quits by itself',{skip:!madMenus},()=
  const fast=machine(madMenus);fast.button=true;fast.step(3000);
  assert(fast.finished&&fast.frame<slow/4,'Holding the button skips the pauses')
 });
-test('Mad Menus shows a replacement TEXT resource word by word',{skip:!madMenus},()=>{
+test('Mad Menus shows a replacement TEXT resource word by word',()=>{
  const mac=machine(madMenus);
  mac.resources.find(r=>r.type==='TEXT').data=Uint8Array.from('one two three',c=>c.charCodeAt(0));
  mac.step(3000);
@@ -64,7 +61,7 @@ function begin(mac){
  mac.click([(l+r)/2+info.content[1],(t+b)/2+info.content[0]]);
  mac.step(30)
 }
-test('StuntCopter lands a stuntman in the wagon and scores',{skip:!stuntCopter},()=>{
+test('StuntCopter lands a stuntman in the wagon and scores',()=>{
  const mac=machine(stuntCopter);
  begin(mac);
  const wagon=()=>{const xs=[];for(let x=0;x<512;x++){let n=0;for(let y=270;y<284;y++)n+=pixel(mac,x,y);if(n>3)xs.push(x)}return xs.length?Math.min(...xs):null};
@@ -79,7 +76,7 @@ test('StuntCopter lands a stuntman in the wagon and scores',{skip:!stuntCopter},
  const sounds=mac.calls.get(0xa003);
  assert(sounds>3,'The game wrote to the Sound Driver')
 });
-test('StuntCopter dialogs answer Return and their own buttons, and Quit ends the program',{skip:!stuntCopter},()=>{
+test('StuntCopter dialogs answer Return and their own buttons, and Quit ends the program',()=>{
  const mac=machine(stuntCopter);
  mac.step(60);
  mac.chooseMenu(258,3);mac.step(20);

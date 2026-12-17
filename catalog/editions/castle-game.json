@@ -14,7 +14,7 @@
   "edition": "a41932f670489fdfebb57265d5f9f49696a5140f39207c04720d92443202007b",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Build a castle by identifying shapes or choosing the right formula for each area.",
   "printings": [
     {
@@ -34,5 +34,5 @@
   "player": "graphics",
   "engine": "apple2",
   "hint": "Press a key, then 1 for shapes or 2 for formulas. Let the castle draw. Enter a number and Return. Enter 8 for help.",
-  "trial": "Opened help and tried correct and incorrect answers. The castle takes about 27 seconds to draw at normal speed."
+  "trial": "Opened help and tried correct and incorrect answers. The castle takes about 27 seconds to draw at normal speed. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
 }

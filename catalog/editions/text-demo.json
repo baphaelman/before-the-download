@@ -1,0 +1,40 @@
+{
+  "id": "text-demo",
+  "title": "Draw Text Demo",
+  "platform": "Apple II",
+  "category": "Art",
+  "source": "Magazine Strips p. 45",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45",
+  "sources": [
+    "Magazine Strips p. 45",
+    "Magazine Strips p. 46"
+  ],
+  "programHashes": [
+    "4f89363654fa92044bc73fac3aa1dd0c12f1d2370bbc4ad0bd31f9ca5a1ff11d"
+  ],
+  "edition": "8637d0249e9423ec1b7fed6d5ab63cc6d66465bd3c7c30f8278eeb8bf3814800",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": false,
+  "description": "Letters, a sales chart, playing cards and sideways words, all drawn on the high-resolution screen from one character set.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "May 1986",
+      "page": "Clipping 45",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=45"
+    }
+  ],
+  "author": "Robert R. Devine",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The recovered program carries this copyright year.",
+  "creditNote": "Listed as item I, TEXT DEMO, on the insert’s contents page (Magazine Strips p. 44): “All of the programs are reprinted with permission of Nibble Magazine.”",
+  "stripHeader": "0000006e0796544558542e4481000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press any key to go from one demonstration to the next.",
+  "trial": "Both strips pass their printed checksums. All four demonstrations ran to END OF DEMO !! The character set matches Nibble’s own disks byte for byte. The program matches on 55 of 57 lines: the strip loads its character set under the strip’s file name, and one apostrophe differs."
+}

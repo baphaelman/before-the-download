@@ -13,7 +13,7 @@ const bundle=await build({
          loader:'ts',resolveDir:fileURLToPath(new URL('./',import.meta.url))},
   platform:'browser',target:'es2020',format:'esm',bundle:true,write:false
 });
-const {availableMagazine,supportsPage,recoverMagazine,assembleMagazine,pages}=await import(
+const {availableMagazine,supportsPage,recoverMagazine,assembleMagazine,linkedPages,pages}=await import(
   'data:text/javascript;base64,'+Buffer.from(bundle.outputFiles[0].text).toString('base64')
 );
 
@@ -160,4 +160,94 @@ test('a four-strip set needs both intermediate continuation flags and a final ma
   raw[2][12]=131;
   raw[3][12]=132;
   await assert.rejects(assembleMagazine(raw,seal(),catalog),/sequence/);
+});
+
+// One packet set from arbitrary DOS files: [name, Cauzin format, DOS type, bytes].
+function packets(entries,split){
+  const directory=[16,entries.length];
+  for(const [i,[name,format,type,data]] of entries.entries())
+    directory.push(format,type,data.length,0,0,...Buffer.from(name),i?0:255,0);
+  const stream=entries.flatMap(e=>Array.from(e[3]));
+  const packet=(seq,body)=>Uint8Array.of(0,0,0,body.length+11,0,0,...Buffer.from('MIXED '),seq,0,0,0,...body);
+  const raw=[packet(129,[...directory,...stream.slice(0,split)]),packet(2,stream.slice(split))];
+  const strips=raw.map(bytes=>{
+    let sum=0;
+    for(const b of bytes.slice(6))sum=(sum&255)+(sum>>8)+b;
+    bytes[5]=-(sum&255)-(sum>>8);
+    return {bytes:bytes.length,sha256:hash(bytes)};
+  });
+  return {raw,strips}
+}
+
+test('a title may own a binary (BRUN) or text (EXEC) file, still checked against the catalog',async()=>{
+  const binary=Uint8Array.of(0,3,3,0,96,234,234),text=Buffer.from('10 HOME\r20 END\r');
+  const shapes=Uint8Array.of(0,64,1,0,7);
+  const {raw,strips}=packets([['RUN.ME',2,4,binary],['EXEC.ME',1,0,text],['SHAPES',2,4,shapes]],9);
+  const sheet={titles:['bin-title','text-title'],strips,files:[
+    {name:'RUN.ME',type:[2,4],id:'bin-title'},{name:'EXEC.ME',type:[1,0],id:'text-title'},
+    {name:'SHAPES',type:[2,4],sha256:hash(shapes)}]};
+  const catalog=[{id:'bin-title',programHashes:[hash(binary)]},{id:'text-title',programHashes:[hash(text)]}];
+  const result=await assembleMagazine(raw,sheet,catalog);
+  assert.deepEqual(result['bin-title'],binary);
+  assert.deepEqual(Buffer.from(result['text-title']),text);
+  await assert.rejects(assembleMagazine(raw,sheet,[catalog[0],{id:'text-title',programHashes:[hash(binary)]}]),/differs from the catalog/);
+  await assert.rejects(assembleMagazine(raw,{...sheet,titles:['bin-title']},catalog),/fingerprint/);
+  const wrong={...sheet,files:[{...sheet.files[0],type:[4,2]},...sheet.files.slice(1)]};
+  await assert.rejects(assembleMagazine(raw,wrong,catalog),/Applesoft/);
+});
+
+test('Applesoft saved above the hi-res page ($4001) passes the line check; the bytes stay as printed',async()=>{
+  // 10 HOME : 20 END, linked from $4001 the way DOS saves it after LOMEM moves.
+  const lines=[[0x4007,10,151],[0x400d,20,128]];
+  const body=lines.flatMap(([link,n,token])=>[link&255,link>>8,n,0,token,0]);
+  const file=Uint8Array.of(body.length+2,0,...body,0,0);
+  const {raw,strips}=packets([['HIGH',4,2,file]],4);
+  const sheet={titles:['high'],strips};
+  const result=await assembleMagazine(raw,sheet,[{id:'high',programHashes:[hash(file)]}]);
+  assert.deepEqual(result.high,file);
+  const broken=file.slice();broken[8]++; // one link no longer fits the common offset
+  const bad=packets([['HIGH',4,2,broken]],4);
+  await assert.rejects(assembleMagazine(bad.raw,{titles:['high'],strips:bad.strips},
+    [{id:'high',programHashes:[hash(broken)]}]),/line link/);
+});
+
+test('a set continuing on the next anthology page needs that page render and never releases without it',async()=>{
+  const {raw,files,titles,catalog,seal}=fixture();
+  const sheet=seal(),size=[180,200],renders=[];
+  for(const [i,strip] of raw.entries()){
+    const [width,height]=i?size:[170,240],image=new Uint8ClampedArray(width*height);
+    const rows=Math.ceil(strip.length/2),left=12,top=5;
+    for(let y=0;y<rows;y++){
+      const bits=Array.from({length:16},(_,k)=>(strip[2*y+(k>>3)]>>(k%8))&1);
+      const parity=p=>bits.reduce((v,b,k)=>v^(k%2===p?b:0),0);
+      for(const [j,b] of [parity(1),...bits,parity(0)].entries())image[(top+2+4*y)*width+left+2+j*8+(b?0:4)]=255;
+    }
+    const anchor=y=>[(left+2)*8,(top+2+4*y)*8,(left+142)*8];
+    Object.assign(sheet.strips[i],{page:7+i,box:[left,top,left+148,top+rows*4+4],rows,cells:36,
+      step:rows-1,tilt:0,shift:Array(36).fill(0),points:[anchor(0),anchor(rows-1)],aperture:0});
+    renders.push({image,width,height});
+  }
+  pages['synthetic-7']={...sheet,width:170,height:240,sizes:{'8':size}};
+  assert.deepEqual(linkedPages('synthetic-7'),['synthetic-8']);
+  assert.deepEqual(linkedPages('synthetic'),[]);
+  const result=await recoverMagazine('synthetic-7',renders[0],catalog,{'synthetic-8':renders[1]});
+  titles.forEach((id,i)=>assert.deepEqual(result[id],files[i]));
+  await assert.rejects(recoverMagazine('synthetic-7',renders[0],catalog),/Missing source page/);
+  await assert.rejects(recoverMagazine('synthetic-7',renders[0],catalog,{'synthetic-8':renders[0]}),/dimensions/);
+  await assert.rejects(recoverMagazine('synthetic-7',renders[0],catalog,{'synthetic-9':renders[1]}),/Missing source page/);
+});
+
+test('cross-page sets in sets.json name pages the anthology record has, at their measured size',()=>{
+  const {pages:locations,records}=json('../../catalog/locations.json');
+  for(const [key,sets] of Object.entries(json('sets.json'))){
+    if(!key.startsWith('magazine-'))continue;
+    const own=Number(key.split('-')[1]);
+    for(const sheet of sets)for(const g of sheet.strips){
+      if(!g.page||g.page===own)continue;
+      const other=locations['magazine-'+g.page],paper=other.parts.find(p=>p.role==='paper');
+      assert.deepEqual(sheet.sizes[String(g.page)],[paper.width,paper.height]);
+      assert(g.box[2]<=paper.width&&g.box[3]<=paper.height);
+      for(const id of sheet.titles)assert(records[id].some(r=>r.key==='magazine-'+g.page),id);
+    }
+  }
 });

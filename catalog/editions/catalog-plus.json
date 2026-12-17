@@ -1,0 +1,40 @@
+{
+  "id": "catalog-plus",
+  "title": "Catalog Plus",
+  "platform": "Apple II",
+  "category": "Utility",
+  "source": "Magazine Strips p. 41",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=41",
+  "sources": [
+    "Magazine Strips p. 41",
+    "Magazine Strips p. 42"
+  ],
+  "programHashes": [
+    "469ab9a8bc22cec21fe2115bf8077c2692c299086483c1b0e27ce5dc6c8e8474"
+  ],
+  "edition": "d0e241f3e568a5be087faf4ed44742b39c4e8d7770cc59f8ef2cfcc94ef8a53e",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Teach Apple DOS to list only some files: CATALOG followed by a file type, a first letter or both.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "June 1986",
+      "page": "Clipping 41",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=41"
+    }
+  ],
+  "author": "Bryan Costales",
+  "dated": {
+    "year": 1985,
+    "label": "Article copyright"
+  },
+  "dateNote": "The article on the strips says Catalog Plus first appeared in Nibble, volume 6, number 1, copyright 1985.",
+  "creditNote": "The article on the strips: “originally appeared in NIBBLE Magazine Volume 6, Number 1. Copyright (c) 1985 by MicroSPARC, Inc. Used with permission. All rights reserved.” The printed pages are a Cauzin advertisement with no notice of their own.",
+  "stripHeader": "000000580680434154414c4f81000000",
+  "player": "text",
+  "engine": "apple2",
+  "hint": "The disk lists its two files as it starts. Type BRUN CATALOG.PLUS, then try CATALOGB for binary files only, CATALOGT for text files or CATALOG C for names starting with C.",
+  "trial": "Three strips, each passing its printed checksum, give the 332-byte program and its article. The program matches the copy on Nibble’s own 1985 disk, in the Stoddard collection on the Apple II mirror, byte for byte. After BRUN CATALOG.PLUS, CATALOGB listed only binary files and CATALOG M only names starting with M, as the article describes."
+}

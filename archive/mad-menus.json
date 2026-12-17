@@ -1,0 +1,777 @@
+{
+  "filename": "MadMenus.macbin",
+  "source": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+  "sha256": "6fb2972274c8abaa46a3be3c685ec05776293bab7ec76e99cf15ec343508afe6",
+  "notice": "MadMenus by Howard Katz, 1985. Its own text invites readers to personalize it and “Pass it on.” MacUser printed it “with his permission.”",
+  "evidence": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+  "author": "Howard Katz",
+  "provenance": {
+    "file": "MacBinary, 3,328 bytes: a 128-byte header, then the 3,190-byte resource fork (SHA-256 592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f), padded to 128 bytes.",
+    "header": "The MacBinary header and the fork's Finder-reserved bytes 16-255 are the October 1986 print's own. Three 1990s CD copies (Giga-ROM 2.0, Gigarom 1/Giga-ROM 4, Power Tools) differ only there.",
+    "rule": "A fork byte is credited to a printing when all 8 of its raw printed cells (no parity correction) agree with it. Every other byte keeps the CD copies’ value. No byte disagrees with both a confident print reading and the copies.",
+    "counts": {
+      "October 1986 print": 3008,
+      "December 1986 print": 86,
+      "CD copies": 96
+    },
+    "printings": {
+      "October 1986": "https://archive.org/details/MacUser8610October1986/page/n170/mode/1up",
+      "December 1986": "https://archive.org/details/MacUser8612December1986/page/n205/mode/1up"
+    },
+    "note": "Offsets count fork bytes from 0. October's strip carries fork bytes 0-3042; the December reprint supplies the end of the TEXT resource and the resource map (3043-3189).",
+    "runs": [
+      [
+        0,
+        626,
+        "October 1986 print"
+      ],
+      [
+        626,
+        627,
+        "CD copies"
+      ],
+      [
+        627,
+        1430,
+        "October 1986 print"
+      ],
+      [
+        1430,
+        1431,
+        "CD copies"
+      ],
+      [
+        1431,
+        1434,
+        "October 1986 print"
+      ],
+      [
+        1434,
+        1435,
+        "CD copies"
+      ],
+      [
+        1435,
+        1438,
+        "October 1986 print"
+      ],
+      [
+        1438,
+        1439,
+        "CD copies"
+      ],
+      [
+        1439,
+        1603,
+        "October 1986 print"
+      ],
+      [
+        1603,
+        1604,
+        "CD copies"
+      ],
+      [
+        1604,
+        1625,
+        "October 1986 print"
+      ],
+      [
+        1625,
+        1626,
+        "CD copies"
+      ],
+      [
+        1626,
+        1643,
+        "October 1986 print"
+      ],
+      [
+        1643,
+        1644,
+        "CD copies"
+      ],
+      [
+        1644,
+        1648,
+        "October 1986 print"
+      ],
+      [
+        1648,
+        1649,
+        "CD copies"
+      ],
+      [
+        1649,
+        1652,
+        "October 1986 print"
+      ],
+      [
+        1652,
+        1653,
+        "CD copies"
+      ],
+      [
+        1653,
+        1706,
+        "October 1986 print"
+      ],
+      [
+        1706,
+        1707,
+        "CD copies"
+      ],
+      [
+        1707,
+        1711,
+        "October 1986 print"
+      ],
+      [
+        1711,
+        1712,
+        "CD copies"
+      ],
+      [
+        1712,
+        1715,
+        "October 1986 print"
+      ],
+      [
+        1715,
+        1716,
+        "CD copies"
+      ],
+      [
+        1716,
+        2210,
+        "October 1986 print"
+      ],
+      [
+        2210,
+        2211,
+        "CD copies"
+      ],
+      [
+        2211,
+        2215,
+        "October 1986 print"
+      ],
+      [
+        2215,
+        2216,
+        "CD copies"
+      ],
+      [
+        2216,
+        2219,
+        "October 1986 print"
+      ],
+      [
+        2219,
+        2220,
+        "CD copies"
+      ],
+      [
+        2220,
+        2224,
+        "October 1986 print"
+      ],
+      [
+        2224,
+        2225,
+        "CD copies"
+      ],
+      [
+        2225,
+        2228,
+        "October 1986 print"
+      ],
+      [
+        2228,
+        2229,
+        "CD copies"
+      ],
+      [
+        2229,
+        2318,
+        "October 1986 print"
+      ],
+      [
+        2318,
+        2319,
+        "CD copies"
+      ],
+      [
+        2319,
+        2323,
+        "October 1986 print"
+      ],
+      [
+        2323,
+        2324,
+        "CD copies"
+      ],
+      [
+        2324,
+        2327,
+        "October 1986 print"
+      ],
+      [
+        2327,
+        2328,
+        "CD copies"
+      ],
+      [
+        2328,
+        2332,
+        "October 1986 print"
+      ],
+      [
+        2332,
+        2333,
+        "CD copies"
+      ],
+      [
+        2333,
+        2336,
+        "October 1986 print"
+      ],
+      [
+        2336,
+        2337,
+        "CD copies"
+      ],
+      [
+        2337,
+        2341,
+        "October 1986 print"
+      ],
+      [
+        2341,
+        2342,
+        "CD copies"
+      ],
+      [
+        2342,
+        2345,
+        "October 1986 print"
+      ],
+      [
+        2345,
+        2346,
+        "CD copies"
+      ],
+      [
+        2346,
+        2350,
+        "October 1986 print"
+      ],
+      [
+        2350,
+        2351,
+        "CD copies"
+      ],
+      [
+        2351,
+        2354,
+        "October 1986 print"
+      ],
+      [
+        2354,
+        2355,
+        "CD copies"
+      ],
+      [
+        2355,
+        2359,
+        "October 1986 print"
+      ],
+      [
+        2359,
+        2360,
+        "CD copies"
+      ],
+      [
+        2360,
+        2408,
+        "October 1986 print"
+      ],
+      [
+        2408,
+        2409,
+        "CD copies"
+      ],
+      [
+        2409,
+        2683,
+        "October 1986 print"
+      ],
+      [
+        2683,
+        2684,
+        "CD copies"
+      ],
+      [
+        2684,
+        2705,
+        "October 1986 print"
+      ],
+      [
+        2705,
+        2706,
+        "CD copies"
+      ],
+      [
+        2706,
+        2746,
+        "October 1986 print"
+      ],
+      [
+        2746,
+        2747,
+        "CD copies"
+      ],
+      [
+        2747,
+        2758,
+        "October 1986 print"
+      ],
+      [
+        2758,
+        2759,
+        "CD copies"
+      ],
+      [
+        2759,
+        2762,
+        "October 1986 print"
+      ],
+      [
+        2762,
+        2764,
+        "CD copies"
+      ],
+      [
+        2764,
+        2768,
+        "October 1986 print"
+      ],
+      [
+        2768,
+        2769,
+        "CD copies"
+      ],
+      [
+        2769,
+        3043,
+        "October 1986 print"
+      ],
+      [
+        3043,
+        3044,
+        "December 1986 print"
+      ],
+      [
+        3044,
+        3045,
+        "CD copies"
+      ],
+      [
+        3045,
+        3047,
+        "December 1986 print"
+      ],
+      [
+        3047,
+        3048,
+        "CD copies"
+      ],
+      [
+        3048,
+        3053,
+        "December 1986 print"
+      ],
+      [
+        3053,
+        3054,
+        "CD copies"
+      ],
+      [
+        3054,
+        3057,
+        "December 1986 print"
+      ],
+      [
+        3057,
+        3058,
+        "CD copies"
+      ],
+      [
+        3058,
+        3059,
+        "December 1986 print"
+      ],
+      [
+        3059,
+        3060,
+        "CD copies"
+      ],
+      [
+        3060,
+        3064,
+        "December 1986 print"
+      ],
+      [
+        3064,
+        3065,
+        "CD copies"
+      ],
+      [
+        3065,
+        3068,
+        "December 1986 print"
+      ],
+      [
+        3068,
+        3069,
+        "CD copies"
+      ],
+      [
+        3069,
+        3071,
+        "December 1986 print"
+      ],
+      [
+        3071,
+        3072,
+        "CD copies"
+      ],
+      [
+        3072,
+        3074,
+        "December 1986 print"
+      ],
+      [
+        3074,
+        3076,
+        "CD copies"
+      ],
+      [
+        3076,
+        3077,
+        "December 1986 print"
+      ],
+      [
+        3077,
+        3080,
+        "CD copies"
+      ],
+      [
+        3080,
+        3082,
+        "December 1986 print"
+      ],
+      [
+        3082,
+        3083,
+        "CD copies"
+      ],
+      [
+        3083,
+        3084,
+        "December 1986 print"
+      ],
+      [
+        3084,
+        3089,
+        "CD copies"
+      ],
+      [
+        3089,
+        3091,
+        "December 1986 print"
+      ],
+      [
+        3091,
+        3093,
+        "CD copies"
+      ],
+      [
+        3093,
+        3095,
+        "December 1986 print"
+      ],
+      [
+        3095,
+        3096,
+        "CD copies"
+      ],
+      [
+        3096,
+        3098,
+        "December 1986 print"
+      ],
+      [
+        3098,
+        3099,
+        "CD copies"
+      ],
+      [
+        3099,
+        3104,
+        "December 1986 print"
+      ],
+      [
+        3104,
+        3105,
+        "CD copies"
+      ],
+      [
+        3105,
+        3109,
+        "December 1986 print"
+      ],
+      [
+        3109,
+        3110,
+        "CD copies"
+      ],
+      [
+        3110,
+        3113,
+        "December 1986 print"
+      ],
+      [
+        3113,
+        3114,
+        "CD copies"
+      ],
+      [
+        3114,
+        3116,
+        "December 1986 print"
+      ],
+      [
+        3116,
+        3118,
+        "CD copies"
+      ],
+      [
+        3118,
+        3120,
+        "December 1986 print"
+      ],
+      [
+        3120,
+        3121,
+        "CD copies"
+      ],
+      [
+        3121,
+        3122,
+        "December 1986 print"
+      ],
+      [
+        3122,
+        3123,
+        "CD copies"
+      ],
+      [
+        3123,
+        3125,
+        "December 1986 print"
+      ],
+      [
+        3125,
+        3126,
+        "CD copies"
+      ],
+      [
+        3126,
+        3127,
+        "December 1986 print"
+      ],
+      [
+        3127,
+        3128,
+        "CD copies"
+      ],
+      [
+        3128,
+        3130,
+        "December 1986 print"
+      ],
+      [
+        3130,
+        3132,
+        "CD copies"
+      ],
+      [
+        3132,
+        3134,
+        "December 1986 print"
+      ],
+      [
+        3134,
+        3135,
+        "CD copies"
+      ],
+      [
+        3135,
+        3136,
+        "December 1986 print"
+      ],
+      [
+        3136,
+        3137,
+        "CD copies"
+      ],
+      [
+        3137,
+        3139,
+        "December 1986 print"
+      ],
+      [
+        3139,
+        3140,
+        "CD copies"
+      ],
+      [
+        3140,
+        3143,
+        "December 1986 print"
+      ],
+      [
+        3143,
+        3146,
+        "CD copies"
+      ],
+      [
+        3146,
+        3152,
+        "December 1986 print"
+      ],
+      [
+        3152,
+        3153,
+        "CD copies"
+      ],
+      [
+        3153,
+        3154,
+        "December 1986 print"
+      ],
+      [
+        3154,
+        3155,
+        "CD copies"
+      ],
+      [
+        3155,
+        3156,
+        "December 1986 print"
+      ],
+      [
+        3156,
+        3159,
+        "CD copies"
+      ],
+      [
+        3159,
+        3161,
+        "December 1986 print"
+      ],
+      [
+        3161,
+        3164,
+        "CD copies"
+      ],
+      [
+        3164,
+        3165,
+        "December 1986 print"
+      ],
+      [
+        3165,
+        3166,
+        "CD copies"
+      ],
+      [
+        3166,
+        3167,
+        "December 1986 print"
+      ],
+      [
+        3167,
+        3170,
+        "CD copies"
+      ],
+      [
+        3170,
+        3171,
+        "December 1986 print"
+      ],
+      [
+        3171,
+        3173,
+        "CD copies"
+      ],
+      [
+        3173,
+        3174,
+        "December 1986 print"
+      ],
+      [
+        3174,
+        3175,
+        "CD copies"
+      ],
+      [
+        3175,
+        3176,
+        "December 1986 print"
+      ],
+      [
+        3176,
+        3177,
+        "CD copies"
+      ],
+      [
+        3177,
+        3179,
+        "December 1986 print"
+      ],
+      [
+        3179,
+        3180,
+        "CD copies"
+      ],
+      [
+        3180,
+        3183,
+        "December 1986 print"
+      ],
+      [
+        3183,
+        3186,
+        "CD copies"
+      ],
+      [
+        3186,
+        3188,
+        "December 1986 print"
+      ],
+      [
+        3188,
+        3189,
+        "CD copies"
+      ],
+      [
+        3189,
+        3190,
+        "December 1986 print"
+      ]
+    ]
+  },
+  "encoding": "base64",
+  "data": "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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAbBZb3UgY2FuIHBlcnNvbmFsaXplIE1hZCBNZW51cyBieSByZXBsYWNpbmcgdGhlIHRleHQgaW4gdGhpcyBhcHBsaWNhdGlvbiANKHdoYXQgeW91J3JlIHJlYWRpbmcgbm93KSB3aXRoIHlvdXIgb3duIHBlcnNvbmFsIG1lbW8gYW5kIHBhc3NpbmcgaXQgb24uDVNvIHN0dXBpZnkgeW91ciBmcmllbmRzLiAgU2VuZCBhDWR5bmFtaWMgbGV0dGVyIHRvIHlvdXIgYm9zcywgYSB1bmlxdWUgbG92ZSBsZXR0ZXIgdG8geW91ciBzcG91c2UsIGFuIGFuZ3J5DWxldHRlciB0byB0aGUgSVJTLiAgVXNlIFJFU0VESVQgYW5kIENVVCB0aGUgY3VycmVudCBURVhUIHJlc291cmNlLiAgVGhlbg1QQVNURSBpbiB3aGF0ZXZlciBURVhUIHlvdSd2ZSBwcmV2aW91c2x5IGNvbXBvc2VkIGFuZCBzdG9yZWQgaW4gdGhlIA1TY3JhcGJvb2suICBQYXNzIGl0IG9uLiAgSGF2ZSBmdW4uIA0AAAEAAAAMJAAACyQAAABSAADMHABcAAAAHABSAAFDT0RFAAEAElRFWFQAAAAqAAD//yAAAAAAAAAAAAH//yQAABwAAQ9+gAD//yAACXAAAQ7uAAAAAAAAAAAAAA=="
+}

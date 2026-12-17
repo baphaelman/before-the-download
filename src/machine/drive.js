@@ -37,11 +37,23 @@ function nameBytes(name) {
 }
 // Build a separate disk for each exhibit, never mount a host directory. The
 // startup name lives in DOS, outside the bytes recovered from the strips.
+// DOS 3.3 runs the greeting file with the command whose index sits at
+// $9E42 (file offset 3394 in the first three tracks): 6 RUN, $14 EXEC,
+// $20 CATALOG. Owners changed it with POKE 40514 before INIT. A text
+// listing is typed in by EXEC. A binary would have to return through
+// $3D0 to be a safe greeting, so such a disk lists its files instead and
+// leaves BRUN to the visitor, as the printed instructions say.
+const greeting=3394,commands={2:0x06,0:0x14,4:0x20};
 export function volume(boot, files, start) {
-  if (boot.length!==12288 || files.length>35 || !files.some(f=>f.name===start&&f.type===2))
+  const first=files.find(f=>f.name===start);
+  if (boot.length!==12288 || files.length>35 || !first || !(first.type in commands))
     throw Error('Incomplete startup set.');
   const disk=new Uint8Array(143360);
   disk.set(boot);
+  if (first.type!==2) {
+    if (boot[greeting-1]!==0xa9 || boot[greeting]!==0x06) throw Error('Unexpected DOS image.');
+    disk[greeting]=commands[first.type];
+  }
   const hello=nameBytes('HELLO');
   const launch=boot.findIndex((b,i)=>b===hello[0]&&hello.every((v,j)=>boot[i+j]===v));
   if (launch<0) throw Error('Missing startup name.');

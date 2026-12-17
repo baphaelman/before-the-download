@@ -249,3 +249,9 @@
  #earCaption{min-height:5.6em}
  #stitchCaption{min-height:7em}
 }
+.diskScreens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);padding:clamp(12px,2vw,22px);background:#2a2620;border:1px solid var(--ink)}
+.diskScreens figure{margin:0}
+.diskScreens img{display:block;width:100%;height:auto;image-rendering:pixelated;background:#000}
+.diskScreens figcaption{margin-top:6px;font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#e9dfc6}
+.diskCaption{margin:12px 0 0;font-size:14px;line-height:1.5;color:#5d584e}
+.diskCaption a{text-decoration:underline;text-underline-offset:.15em}

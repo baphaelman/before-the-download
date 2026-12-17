@@ -139,3 +139,13 @@ test('Concurrent player loads share mirror requests until the last caller leaves
  await assert.rejects(readSystem(b.signal),{name:'AbortError'});
  assert.equal(signals.length,3)
 });
+
+test('A disk can greet with EXEC or CATALOG, as DOS 3.3 owners set it up',()=>{
+ const dos=parts().boot;dos.set(high('HELLO'.padEnd(30)),33);dos.set([0xa9,0x06],3393);
+ const text={name:'LIST.T',type:0,data:high('10 PRINT 1\r')};
+ assert.equal(volume(dos,files,'TEST')[3394],0x06);
+ assert.equal(volume(dos,files,'DATA')[3394],0x20);
+ assert.equal(volume(dos,[...files,text],'LIST.T')[3394],0x14);
+ assert.equal(dos[3394],0x06);
+ assert.throws(()=>volume(boot,files,'DATA'))
+});

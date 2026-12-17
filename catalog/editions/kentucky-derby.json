@@ -15,13 +15,13 @@
   "permission": "catalog",
   "status": "trial",
   "player": "text",
-  "diskMatch": false,
+  "diskMatch": true,
   "author": null,
   "credit": "Tim Hartnell’s Second Giant Book of Computer Games · Ballantine Books",
   "creditNote": "The program names a book and publisher, without identifying an individual game author.",
   "description": "Take turns picking horses at a text-based race meeting.",
   "hint": "Enter two names, each followed by Return. The game uses fictional money.",
-  "trial": "We ran two races, checked the result and left the game.",
+  "trial": "We ran two races, checked the result and left the game. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
   "pageRefs": [
     {
       "publication": "inCider · May 1986",

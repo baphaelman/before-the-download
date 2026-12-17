@@ -12,7 +12,7 @@ import {playStuntCopter} from '../mac/stuntcopter.js';
 import {runSwitch} from '../mac/accessory';
 import {playDirectory} from '../machine/directory-player';
 import {playMachine} from '../machine/player';
-import {diskFiles,needsSet} from '../magazine/index';
+import {diskFiles,needsSet,rebased} from '../magazine/index';
 import {refs} from '../print/sources';
 import type {DiskFile} from '../machine/computer';
 import {startTerminal} from './terminal';
@@ -43,8 +43,7 @@ export function dispose(){
  if(frame){playing='';framePost();frame.hidden=true}
 }
 export function playMac(host:HTMLElement,r:any){
- // Mad Menus and StuntCopter wait for the curator's choice of byte source.
- // Without an included file they ask for the visitor's own verified copy.
+ // Mad Menus and StuntCopter run from their files in archive/, checked by SHA-256.
  if(r.id==='mad-menus'||r.id==='stuntcopter'){
   const file=data.files[r.id],play=r.id==='mad-menus'?playMadMenus:playStuntCopter;
   const program=play(host,file?bytes(file.data):null);
@@ -100,12 +99,13 @@ export async function readBasic(r:any,file:Blob){
  if(!fromScan&&file.size>50000)throw Error('Choose the exact edition.');
  const {bytes:raw,image}=fromScan?await recover(file,r.id):{bytes:new Uint8Array(await file.arrayBuffer()),image:null};
  if(!r.programHashes.includes(await sha(raw)))throw Error('No match.');
- detokenize(raw);
+ // Catalog Plus is a binary and Mortgage Prepayment Plan a text listing.
+ if(r.id!=='catalog-plus'&&r.id!=='prepayment-plan')detokenize(rebased(raw));
  if(r.engine==='apple2'||r.id==='telephone-suite'){
   const disk=diskFiles(file);
   if(!disk&&needsSet(r.id,refs(r)[0]?.key))throw Error('This program needs its companion files.');
-  const name=r.id==='disk-doctor'?'DISK DOCTOR':r.id.toUpperCase().replace(/-/g,'.');
-  originalDisks.set(r.id,disk??[{name,type:2,data:raw}])
+  const name=r.id==='disk-doctor'?'DISK DOCTOR':r.id==='prepayment-plan'?'PREPAYMENT PLAN.T':r.id.toUpperCase().replace(/-/g,'.');
+  originalDisks.set(r.id,disk??[{name,type:r.id==='catalog-plus'?4:r.id==='prepayment-plan'?0:2,data:raw}])
  }
  opened.set(r.id,raw);
  return image

@@ -92,7 +92,7 @@
     "route": "finds",
     "head": "metadata/shelf-finds.html",
     "headline": "New finds",
-    "description": "What could you save on a TV recording without knowing it? Three stories about Ceefax, a Dutch audio CD and a knitting machine.",
+    "description": "What could you save on a TV recording without knowing it? Four stories about Ceefax, a Dutch audio CD, a knitting machine and a floppy disk.",
     "card": "share/shelf-finds-3223265f59b1.png"
   },
   {
@@ -118,6 +118,14 @@
     "headline": "Who told the flower to turn red?",
     "description": "The 373 holes in a Brother knitting card tell the machine which needles to use. One star in the margin is a message for the person knitting.",
     "card": "share/shelf-finds-flower-01f14a86e555.png"
+  },
+  {
+    "path": "/finds/disk/",
+    "route": "finds/disk",
+    "head": "metadata/shelf-finds-disk.html",
+    "headline": "A reader’s disk from the 1980s",
+    "description": "Seventeen files on this Apple II floppy match programs read from magazine strips, beside Cauzin’s own strip printer and a reader alignment test.",
+    "card": "share/shelf-finds-disk-fd458f9e2a59.png"
   },
   {
     "path": "/programs/add-in-out/",
@@ -966,5 +974,45 @@
     "headline": "StuntCopter",
     "description": "Fly a helicopter over a moving hay wagon and drop a stuntman into it. Duane Blehm’s game was too long for one issue, so MacUser printed it across two months.",
     "card": "share/stuntcopter-a99c505f3b3f.png"
+  },
+  {
+    "path": "/programs/tele-psych/",
+    "route": "item/tele-psych",
+    "head": "metadata/tele-psych.html",
+    "headline": "Tele-Psych",
+    "description": "Show a guest an Apple that seems to hold a conversation. The replies come from a friend typing at a second Apple on the other end of a phone line.",
+    "card": "share/tele-psych-1a6996ce6a6d.png"
+  },
+  {
+    "path": "/programs/catalog-plus/",
+    "route": "item/catalog-plus",
+    "head": "metadata/catalog-plus.html",
+    "headline": "Catalog Plus",
+    "description": "Teach Apple DOS to list only some files: CATALOG followed by a file type, a first letter or both.",
+    "card": "share/catalog-plus-caf1f96e122d.png"
+  },
+  {
+    "path": "/programs/text-demo/",
+    "route": "item/text-demo",
+    "head": "metadata/text-demo.html",
+    "headline": "Draw Text Demo",
+    "description": "Letters, a sales chart, playing cards and sideways words, all drawn on the high-resolution screen from one character set.",
+    "card": "share/text-demo-df360b271309.png"
+  },
+  {
+    "path": "/programs/comp-bio/",
+    "route": "item/comp-bio",
+    "head": "metadata/comp-bio.html",
+    "headline": "Composite Biorhythms",
+    "description": "Enter a first name and a birth date to see where three biorhythm cycles stand on any day, or chart them together for a month.",
+    "card": "share/comp-bio-58a240c5cfc1.png"
+  },
+  {
+    "path": "/programs/prepayment-plan/",
+    "route": "item/prepayment-plan",
+    "head": "metadata/prepayment-plan.html",
+    "headline": "Mortgage Prepayment Plan",
+    "description": "See what an extra payment each month does to the interest and the balance of a mortgage, payment by payment.",
+    "card": "share/prepayment-plan-e5a30c65b213.png"
   }
 ]

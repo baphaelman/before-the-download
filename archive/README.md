@@ -22,4 +22,16 @@ Scott Gillespie's [release notice of November 2, 1985](https://usenet.trashworld
 
 The data came from two pages of Nibble Mac in May/June 1986, [first page](https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up) and [second page](https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up). The program's native contents, name, file type and creator agree with the copy in [Boston Computer Society Games 4](https://n-1.nl/mac/bcs/index.html). The 14,848-byte resource fork has SHA-256 `a74a1b3250444ab80cf51f2a0e5704c6fb9f50875b39745092c42a32432d3b1d`.
 
+## Mad Menus · Macintosh
+
+[Mad Menus in MacBinary format](mad-menus.json) is Howard Katz’s 1985 program as MacUser printed it in [October 1986, p. 163](https://archive.org/details/MacUser8610October1986/page/n170/mode/1up) and reprinted it in [December 1986, p. 198](https://archive.org/details/MacUser8612December1986/page/n205/mode/1up). Its own text invites readers to personalize it and “Pass it on.” MacUser printed it “with his permission.”
+
+The 3,328-byte file is the print’s 128-byte MacBinary header followed by the 3,190-byte resource fork. The fork’s SHA-256 is `592d76f8233a8b66c508510bde1704a22958e1f803591103a687111a0ed6860f`. The record’s `provenance` field says where each fork byte comes from: 3,008 bytes from cells of the October strip that agree completely, 86 from the December reprint (the end of the text and the resource map), and 96 where the printed cells were unclear, taken from three 1990s CD copies of the program, whose content is otherwise identical. No clearly printed cell contradicts the file. The header and the Finder bytes are the print’s own; the CD copies differ only there.
+
+## StuntCopter 1.2 · Macintosh
+
+[StuntCopter 1.2](stuntcopter.json) is Duane Blehm’s game, which MacUser printed as “an exciting public domain game” across two issues: strips 1–3 in [February 1987, p. 170](https://archive.org/details/MacUser8702February1987/page/n179/mode/1up) and strips 4–9 in [March 1987, p. 178](https://archive.org/details/MacUser8703March1987/page/n183/mode/1up). The print has not been read completely, so the file is the 28,607-byte resource fork preserved on the [Macintosh Repository](https://www.macintoshrepository.org/5314-stuntcopter) disk of older StuntCopter versions, dated 7 and 29 November 1986. SHA-256 `77819d6b56d1b6e5ffb01ac9575e73c381864baf73c289ad7da41ebb6bf1e91c`.
+
+The strips name StuntCopter 1.2 and a 28,800-byte file (this fork with its MacBinary header). Their readable bytes match this copy and not versions 1.0, 1.5, 1.6 or 2.0, the printed checksums of February’s strips 2 and 3 are the ones this copy predicts, and the March strips carry its HomeTown Software About box. Copies of “1.2” on 1990s CDs are a later UpTime Disk Monthly reissue with a different About box.
+
 [Report a correction or a rights concern](https://github.com/baphaelman/paper-programs/issues/new?template=rights.yml). Avoid sharing personal information in public reports.

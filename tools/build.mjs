@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, readdirSync, mkdirSync, mkdtempSync, renameSync, copyFileSync, cpSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, mkdtempSync, renameSync, copyFileSync, cpSync } from 'node:fs';
 import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
@@ -28,11 +28,9 @@ function png(group,name,digest){
  images.set(path,bytes);
  return path
 }
-// A local preview may add the private Macintosh files waiting for the
-// curator's decision. Those builds go to an ignored folder, never docs.
+// A local preview builds into an ignored folder, never docs.
 const preview=process.env.SITE_OUT;
 if(preview&&!/^local\/[a-z0-9-]+\/$/.test(preview))throw Error('Preview builds belong in local/<name>/');
-const previewFiles=preview?['mad-menus','stuntcopter'].filter(id=>existsSync('local/mac/'+id+'.json')).map(id=>[id,object('local/mac/'+id+'.json')]):[];
 const facsimiles={};
 for(const [id,{label,caption,strips}] of Object.entries(object('assets/strips/manifest.json'))){
  facsimiles[id]={label,caption,strips:strips.map(({width,height,file,sha256})=>({width,height,uri:png('strips',file,sha256)}))}
@@ -43,7 +41,7 @@ const siteData={
  picks:object('catalog/picks.json'),
  facsimiles,
  entries:readdirSync('catalog/editions').filter(n=>n.endsWith('.json')).sort().map(n=>object('catalog/editions/'+n)),
- files:Object.fromEntries(['switch','masterguess','red2blue'].map(id=>[id,object('archive/'+id+'.json')]).concat(previewFiles)),
+ files:Object.fromEntries(['switch','masterguess','red2blue','mad-menus','stuntcopter'].map(id=>[id,object('archive/'+id+'.json')])),
  notices:licenses.concat([['cpu6502 and Apple2js',file('vendor/cpu6502/LICENSE')],['Mozilla PDF.js · JBIG2',file('vendor/jbig2/LICENSE')],['JPEG 2000',file('vendor/JPEG2000-LICENSE')]])
 };
 siteData.introductions=object('src/gallery/introductions.json');

@@ -1,0 +1,39 @@
+{
+  "id": "comp-bio",
+  "title": "Composite Biorhythms",
+  "platform": "Apple II",
+  "category": "Other",
+  "source": "Magazine Strips p. 50",
+  "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50",
+  "sources": [
+    "Magazine Strips p. 50"
+  ],
+  "programHashes": [
+    "ed60bf3a16b2ad5b99d88ff9c172ad46a7c0c77b6cfcdc2b842e969af9906c5b"
+  ],
+  "edition": "3eb0ed21fddd27fb3130910e9fcb0d44ae89d4a3aa109fc9d2299079a8ed6588",
+  "permission": "catalog",
+  "status": "trial",
+  "diskMatch": true,
+  "description": "Enter a first name and a birth date to see where three biorhythm cycles stand on any day, or chart them together for a month.",
+  "printings": [
+    {
+      "publication": "Nibble",
+      "printed": "March 1986",
+      "page": "Clipping 50",
+      "url": "https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/Cauzin%20Softstrip%20-%20Magazine%20Strips.pdf#page=50"
+    }
+  ],
+  "author": "Lee Banks",
+  "dated": {
+    "year": 1984,
+    "label": "Program copyright"
+  },
+  "dateNote": "The page says the program appeared in Nibble, November 1984, page 69. This copy’s first line dates it 1.14.85.",
+  "creditNote": "The page: “COMPOSITE BIORHYTHMS by Lee Banks, which appeared in NIBBLE Magazine, November 1984, page 69” and “©1984 by MicroSPARC, Inc. All rights reserved.”",
+  "stripHeader": "0000006f0bd6434f4d502e4281000000",
+  "player": "graphics",
+  "engine": "apple2",
+  "hint": "Press 1 for the cycles or 2 for a month’s chart. Type a first name, a birth month, day and two-digit year, a type such as AVG, then a target date.",
+  "trial": "Both strips pass their printed checksums. The program showed the three cycles for a birth date and target date, and drew the composite chart. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive. Nibble’s own November 1984 disk holds an earlier BIORHYTHMS that shares 136 of its 154 lines."
+}

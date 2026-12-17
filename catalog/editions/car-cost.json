@@ -15,13 +15,13 @@
   "permission": "catalog",
   "status": "trial",
   "player": "text",
-  "diskMatch": false,
+  "diskMatch": true,
   "author": null,
   "credit": "Home Applications and Games for the Apple II Computers · Timothy P. Banse",
   "creditNote": "Apple Sampler Library, printed p. 66. The credit identifies the source book’s author. The program calls itself Car Cost Calculator.",
   "description": "Estimate the cost of running a car.",
   "hint": "Enter a yearly mileage without thousands separators. Use Return after each amount.",
-  "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment.",
+  "trial": "It accepted mileage, fuel economy and gas price and asked for the loan payment. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
   "pageRefs": [
     {
       "publication": "Apple Sampler Library · Cauzin Systems · 1985",

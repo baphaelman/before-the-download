@@ -14,7 +14,7 @@
   "edition": "5529bc4ee435d0f76965f8fecd34c008683759531c3a6700b10f90c28566a5ad",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Send a message spinning around the edges of the screen like a theater marquee.",
   "printings": [
     {
@@ -34,5 +34,5 @@
   "player": "text",
   "engine": "apple2",
   "hint": "Press Space to advance each border animation. The floating title takes a few moments.",
-  "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title."
+  "trial": "Stepped through the two-character, four-character, 31-character and 62-character messages and the floating title. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
 }

@@ -14,7 +14,7 @@
   "edition": "8b679483c17ef9524f968c26f98c8e059e48f94636f6b0ef51fbbbaa3f0cf6af",
   "permission": "catalog",
   "status": "tested",
-  "diskMatch": false,
+  "diskMatch": true,
   "author": "Alex May",
   "credit": "UpTime · volume 10, number 9",
   "creditNote": "The A+ ad and program title name Alex May. The archived program identifies the UpTime issue.",
@@ -92,7 +92,7 @@
     }
   ],
   "barcodeCount": 4,
-  "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids.",
+  "trial": "The browser ran the three color directions and a number sort. In an Apple II emulator, we also checked 100 lists and 30 grids. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive.",
   "printings": [
     {
       "publication": "A+",

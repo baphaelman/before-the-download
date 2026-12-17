@@ -14,7 +14,7 @@
   "edition": "bf343a700b8436192c2cb6851a64fe882fad8119f4c55ecbbcefd19a08cf18b9",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Choose a date and a range of planets to see how their positions change over time.",
   "printings": [
     {
@@ -34,5 +34,5 @@
   "player": "graphics",
   "engine": "apple2",
   "hint": "Enter two planets from 1–9, pressing Return after each. Try a date like 1986,5,12, then 365 days in steps of 7. A key stops the motion.",
-  "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture."
+  "trial": "Watched two different planet ranges advance at seven-day and one-day intervals. Short spans can end before the first picture. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
 }

@@ -15,7 +15,7 @@
   "edition": "2240e7a372b0e15a26bbd52c186e7f9137cb6d1f2e34223e60d970b9f9446b95",
   "permission": "catalog",
   "status": "trial",
-  "diskMatch": false,
+  "diskMatch": true,
   "description": "Follow Halley’s Comet through the constellations and test how many you can recognize.",
   "printings": [
     {
@@ -40,5 +40,5 @@
   "player": "graphics",
   "engine": "apple2",
   "hint": "B draws constellations. Press Return to step through them or Esc for the menu. Use C for the quiz or D to follow Halley’s Comet.",
-  "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path."
+  "trial": "Plotted Orion and Cetus, returned to the menu and drew the comet’s path. The same file, byte for byte, survives on disk 303B of the Ron Fenley Apple II floppy collection at the Internet Archive."
 }
