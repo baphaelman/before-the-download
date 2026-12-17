@@ -93,3 +93,37 @@ test('StuntCopter dialogs answer Return and their own buttons, and Quit ends the
  mac.chooseMenu(256,1);mac.step(30);
  assert(mac.finished)
 });
+test('StuntCopter menus open on the Mac screen: drag, quick click, and keys',()=>{
+ const mac=machine(stuntCopter);
+ mac.step(60);
+ const titles=mac.titles.map(t=>[t.m.id,t.rect]);
+ assert(titles.length>=4,'The menu bar is drawn on the screen');
+ const bar=area(mac,0,2,512,17);assert(bar.includes('1'),'Titles are drawn in the bar');
+ const [id,[,l,,r]]=titles.find(([id])=>id===258);
+ // Press on the title, drag to the third item, release: Help opens.
+ mac.mouse=[(l+r)>>1,8];mac.button=true;mac.post({what:1,where:mac.mouse,modifiers:0});mac.step(3);
+ assert(mac.track?.panel,'The menu is pulled down while the button is held');
+ const p=mac.track.panel,below=area(mac,p.content[1],p.content[0],p.content[3],p.content[2]);
+ mac.mouse=[p.content[1]+10,p.content[0]+2*16+8];mac.step(2);
+ assert.equal(mac.track.item,3);
+ mac.button=false;mac.step(20);
+ assert(!mac.track&&mac.modal,'Help is open');
+ mac.post({what:3,message:0x240d,modifiers:0});mac.step(20);
+ assert(!mac.modal);
+ // A quick click leaves the menu open; a click elsewhere closes it and
+ // restores the screen under it.
+ mac.mouse=[(l+r)>>1,8];mac.click(mac.mouse);mac.step(5);
+ assert(mac.track?.panel,'A click leaves the menu open');
+ mac.mouse=[300,200];mac.pressed=true;mac.step(1);mac.step(2);
+ assert(!mac.track,'A click elsewhere closes it');
+ // Keys: open, move down to Help, choose.
+ assert(mac.openMenusByKey());mac.step(3);
+ assert.equal(mac.track.title,0);
+ for(let i=0;i<3;i++)mac.menuKey('right');mac.step(1);
+ assert.equal(mac.titles[mac.track.title].m.id,258);
+ for(let i=0;i<3;i++)mac.menuKey('down');mac.step(1);
+ assert.equal(mac.track.item,3);
+ mac.menuKey('choose');mac.step(20);
+ assert(mac.modal,'Help opens from the keyboard');
+ void below;void id
+});

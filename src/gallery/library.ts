@@ -48,7 +48,7 @@ export function collections(){
  }).join('')}</a>
  <div class="objectCaption"><span id="previewName"></span><span id="previewMode"></span></div></div>
  <div class="pickTitles">${samples.map((r:any,i:number)=>`<a href="#item/${r.id}" class="pickLine" data-pick="${i}">
- <span class="indexNumber">0${i+1}</span><b>${label(r)}</b><small>${year(r)}</small>${symbol('right')}</a>`).join('')}</div>`;
+ <span class="indexNumber">${String(i+1).padStart(2,"0")}</span><b>${label(r)}</b><small>${year(r)}</small>${symbol('right')}</a>`).join('')}</div>`;
  const links=[...spotlight.querySelectorAll<HTMLAnchorElement>('.pickLine')];
  const pictures=[...spotlight.querySelectorAll<HTMLImageElement>('.pickCanvas img')];
  function activate(i:number){

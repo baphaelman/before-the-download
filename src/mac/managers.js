@@ -2,6 +2,7 @@ import {define,Macintosh,SCREEN,initPort,Stop,pstring} from './toolbox.js';
 import {Rgn,roundRgn} from './region.js';
 import {P,BLACK,WHITE} from './quickdraw.js';
 import {W,BAR} from './windows.js';
+import './menus.js';
 // Window, Dialog, Control and Menu Managers, DrawPicture and a few
 // utilities, written for the calls StuntCopter and Mad Menus make. Window
 // frames, push buttons and dialog text approximate the 1986 System look.
@@ -462,19 +463,11 @@ define({
  0xa9bf(){this.result(this.getResource('MENU',this.popS()),4)},// GetMenu
  0xa935(){const before=this.popS(),h=this.pop32()&0xffffff;if(this.menuBar.includes(h))return;const i=this.menuBar.findIndex(m=>this.menuInfo(m).id===before);if(i<0)this.menuBar.push(h);else this.menuBar.splice(i,0,h);this.menuChanged=true},// InsertMenu
  0xa936(){const id=this.popS();this.menuBar=this.menuBar.filter(h=>this.menuInfo(h).id!==id);this.menuChanged=true},// DeleteMenu
- 0xa937(){this.menuChanged=true},// DrawMenuBar
- 0xa934(){this.menuBar=[];this.menuChanged=true},// ClearMenuBar
  0xa94d(){this.pop32();this.pop32()},// AddResMenu: no desk accessories here
- 0xa938(){this.pop16()},// HiliteMenu
  0xa945(){const on=this.pop16()>>8,n=this.popS(),h=this.pop32()&0xffffff,it=this.itemAt(h,n);if(it){this.ram[it.data+2]=on?18:0;this.menuChanged=true}},// CheckItem
  0xa939(){const n=this.popS(),h=this.pop32()&0xffffff;this.setFlag(h,n,true)},// EnableItem
  0xa93a(){const n=this.popS(),h=this.pop32()&0xffffff;this.setFlag(h,n,false)},// DisableItem
  0xa946(){const p=this.pop32()&0xffffff,n=this.popS(),h=this.pop32()&0xffffff,it=this.itemAt(h,n);this.setString(p,it?this.str(it.at):'')},// GetItem
- 0xa93d(){// MenuSelect
-  this.pop32();
-  const choice=this.lastMenu||0;this.lastMenu=0;
-  this.result(choice,4)
- },
  0xa93e(){// MenuKey
   const ch=String.fromCharCode(this.pop16()&255).toUpperCase();
   for(const h of this.menuBar){const m=this.menuInfo(h);const i=m.items.findIndex(x=>x.key&&String.fromCharCode(x.key).toUpperCase()===ch);if(i>=0&&m.enabled&&m.items[i].enabled){this.result(((m.id<<16)|(i+1))>>>0,4);return}}

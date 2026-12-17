@@ -243,7 +243,7 @@ function installments(){
   </div>
   <p>Read the end of February’s column: “This superb game is too long to fit in one installment, so we’re giving you part one this month and part two next month. When you convert it to disk, you’ll need both pages.” March picks up with “the rest of StuntCopter 1.2.”</p>
   <p>It was one file of 28,800 bytes, cut where the page ran out rather than between parts of the game. The numbers above the strips carry on from one issue to the next.</p>
-  <p>February’s three strips held the start of the file and 9,236 of the 14,818 bytes of the game’s main code. Everything else came in March: the rest of that code, all five menus, the Help and About boxes, the six pictures the game draws from, three of them named CloudOne, CloudTwo and CloudThree, and the icon. February’s half couldn’t run on its own. A reader had nothing to play until the next issue arrived.</p>
+  <p>The cut even falls inside a single instruction. February’s three strips stop 9,236 bytes into the game’s 14,818 bytes of code, halfway through the test at the end of each level: compare the number of stuntmen who landed in the hay with 5, and end the game if it’s fewer. February printed “compare”. March began with the 5, and brought everything that moves during play, the menus, the Help and About boxes and every picture.</p>
   <p class="note">Duane Blehm finished version 1.2 in November 1986. The preserved file is dated 7 and 29 November. Its About box, printed in March, gives the address of his own HomeTown Software in Ulysses, Kansas. Copies of 1.2 on 1990s CDs are a later UpTime reissue with a different About box.</p>
  </article>`
 }
