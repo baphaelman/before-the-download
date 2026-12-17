@@ -34,8 +34,7 @@ export function playMachine(r:any,files:DiskFile[],focus:boolean){
   root.innerHTML=`<div class="booting"><div class="monitorText" role="status"><div class="bootMessage">
    <div class="over">Apple II · ${esc(r.title)}</div>
    <p>${r.id==='demo'&&!local?'Reading the listing from the Internet Archive and Apple II files from the Apple II mirror…':system||local?'Starting the Apple II…':'Reading Apple II system files from the Apple II mirror…'}</p>
-   <span>${local?'Stored on this device':r.id==='demo'?'3.7 MB · Kept in this tab':'25 KB · Kept in this tab'}</span></div></div>
-   <p class="loadHint"><strong>First move</strong> ${esc(r.hint)}</p></div>`;
+   <span>${local?'Stored on this device':r.id==='demo'?'3.7 MB · Kept in this tab':'25 KB · Kept in this tab'}</span></div></div></div>`;
   try{
    if(!system){
     const offline=local?{system:bytes(local.system.system),controller:bytes(local.system.controller),boot:bytes(local.system.boot)}:undefined;

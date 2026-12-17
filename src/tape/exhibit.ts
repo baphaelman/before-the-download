@@ -63,7 +63,7 @@ export function mountTape(r:any,direct:boolean,launch:(file:Uint8Array)=>Promise
  <audio id="tapeAudio" aria-label="Program data tones" controls preload="metadata"></audio>
  <p class="note" id="tapeCredit">${personal?'Cassette photo and recording from':'Cassette photo from'} <a href="https://www.brutaldeluxe.fr/projects/cassettes/apple/" target="_blank" rel="noreferrer">Brutal Deluxe</a>.</p>`;
  work.innerHTML=`<section class="tapeStart"><div class="over">Cassette · 1979</div>
- <h2>${e(r.title)}</h2><p>${e(r.hint)}</p>
+ <h2>${e(r.title)}</h2>
  <button class="cta" id="loadTape">Load &amp; run ${icon('right')}</button><p id="diskStatus" role="status">${tapeHost()}</p></section>`;
  const select=$('loadTape') as HTMLButtonElement;
  const audio=$('tapeAudio') as HTMLAudioElement,picture=$('tapePhoto') as HTMLImageElement;

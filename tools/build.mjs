@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import {logo} from '../src/gallery/identity.mjs';
 import {symbol} from '../src/gallery/marks.mjs';
 import {emulator} from './bbc.mjs';
+import {howToHTML} from '../src/gallery/howto.mjs';
 process.chdir(resolve(dirname(fileURLToPath(import.meta.url)),'..'));
 const file=p=>readFileSync(p,'utf8'),object=p=>JSON.parse(file(p)),b64=p=>readFileSync(p).toString('base64');
 const safeJSON=d=>JSON.stringify(d).replace(/</g,'\\u003c');
@@ -46,6 +47,7 @@ const siteData={
  notices:licenses.concat([['cpu6502 and Apple2js',file('vendor/cpu6502/LICENSE')],['Mozilla PDF.js · JBIG2',file('vendor/jbig2/LICENSE')],['JPEG 2000',file('vendor/JPEG2000-LICENSE')]])
 };
 siteData.introductions=object('src/gallery/introductions.json');
+siteData.howto=object('src/gallery/howto.json');
 siteData.outputs={};
 for(const [id,sample] of Object.entries(object('assets/output/manifest.json'))){
  const record=siteData.entries.find(r=>r.id===id);
@@ -121,7 +123,9 @@ for(const r of routes){
   if(!text)throw Error('Missing program introduction for '+id);
   const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
   const opening='<header class="exhibitHead"><div><h1>'+escape(r.headline)+'</h1></div><p class="programIntro">'+escape(text)+'</p></header>';
-  out=out.replace('<div id="programHeader"></div>',()=>'<div id="programHeader">'+opening+'</div>')
+  out=out.replace('<div id="programHeader"></div>',()=>'<div id="programHeader">'+opening+'</div>');
+  if(!siteData.howto[id]?.length&&!preview)throw Error('Missing How to use it for '+id);
+  out=out.replace('<div id="howTo"></div>',()=>'<div id="howTo">'+howToHTML(siteData.howto[id])+'</div>')
  }
  if(/@@[A-Z]+@@|museum-work|file:\/\//.test(out))throw Error('Check public markup '+r.path);
  writeFileSync(docs+r.path+'index.html',out)

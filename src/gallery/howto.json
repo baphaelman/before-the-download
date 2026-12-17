@@ -1,0 +1,636 @@
+{
+  "add-in-out": [
+    "Press Read & run on the printed page above. The Apple II loads the In & Out extension from the strip and stops at the ] prompt.",
+    "Press Compare word wrap under the screen. It types one sentence twice: first with PRINT, then with &PRINT.",
+    "Look at the end of each line. Plain PRINT breaks the last word in two; &PRINT carries the whole word down to the next line.",
+    "Try your own: type &PRINT \"…\" with any sentence and press [[Return]]. Every other BASIC command works at the ] prompt too."
+  ],
+  "addition": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type your first name and press [[Return]].",
+    "Press [[Y]] for instructions or [[N]] to start practising. The instructions walk you through one sum: press [[2]], then [[1]], when the screen asks.",
+    "Answer the questions about columns, rows and the number of problems, each with [[Return]]. This sampler edition always gives a sum of 3 columns and 3 rows.",
+    "Fill in the sum one digit at a time, right to left, with no Return. Type the carry above each column too, even when it is 0.",
+    "Press [[*]] to stop a set early. At the end, [[M]] goes back to the menu and [[P]] gives more problems."
+  ],
+  "albers": [
+    "Press Read & run on the printed page above. No keys needed: the program draws three sets of nested squares in Albers’s colors, then prints THE END.",
+    "Pause holds the picture; Speed under the screen draws it slower or faster.",
+    "Restart draws it again from the beginning."
+  ],
+  "algebra": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type your name and press [[Return]].",
+    "Press [[Y]] for the lesson’s worked example or [[N]] to practise, then a digit from [[1]] to [[9]] for how many problems.",
+    "For each equation, choose the rule to use next with a number from the list on the screen. Then type the term or side it asks for and press [[Return]]. Write X for the unknown and / for a fraction.",
+    "The lesson checks each step and explains a wrong one. Press [[*]] at the list of rules to quit."
+  ],
+  "amazing": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a width and a length separated by a comma, such as 7,5, and press [[Return]].",
+    "Wait while the maze is drawn row by row in dots, dashes and I’s. The gap in the top edge is the way in and the gap in the bottom edge the way out.",
+    "The program stops after one maze. Press Restart for another."
+  ],
+  "ant-race": [
+    "Press Read & run on the printed page above. The title shows the high-score board. Press [[Return]] to go on.",
+    "Type how many players will bet (one is fine) and press [[Return]].",
+    "Each player picks an ant from 1 to 8 and a wager, each followed by [[Return]]. The odds are in the Antville Times on screen.",
+    "Watch the ants race along the top of the screen. Winnings are added to each player’s money.",
+    "Press [[Space]] for another race or [[Q]] to finish. A high score asks for three initials, one letter at a time."
+  ],
+  "apple-badminton": [
+    "Press Read & run on the printed page above and press any key at the title.",
+    "Type the first player’s name, the second player’s name and the year (four digits), each with [[Return]].",
+    "Call the coin toss with [[H]] or [[T]].",
+    "Two people share the keyboard, standing in for the two game paddles: the left player moves with [[A]] and [[D]] and hits with [[F]]; the right player moves with [[J]] and [[L]] and hits with [[K]].",
+    "Press [[F]] or [[K]] to begin. The blinking player serves. The program announces the tournament winner at the end."
+  ],
+  "bar-graph": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type three numbers from 0 to 39 for the three months, separated by commas (for example 8,22,35), and press [[Return]].",
+    "The three bars appear in color, with the months numbered underneath.",
+    "Type [[Y]] and [[Return]] for another graph, or [[N]] and [[Return]] to finish."
+  ],
+  "beep-customizer": [
+    "Press Read & run on the printed page above. The menu shows the length and tone of the Apple’s beep.",
+    "Press [[B]] to hear the current beep. If nothing sounds, press Sound off under the screen to turn sound on.",
+    "Press [[A]] to change it: type a new length and press [[Return]], then a new tone and [[Return]]. [[Return]] on its own keeps a value.",
+    "Press [[C]] to save your beep on this program’s disk and quit, or [[D]] to quit without saving."
+  ],
+  "big-zeez": [
+    "Press Read & run on the printed page above. No keys needed: the program fills the screen with repeated zigzag shapes.",
+    "Pause holds the picture; Speed under the screen draws it slower or faster.",
+    "Restart draws it again from the beginning."
+  ],
+  "black-mask": [
+    "Press Read & run on the printed page above. No keys needed: the program draws a black mask on orange, then moves the eyes and blinks, over and over.",
+    "Pause holds the picture; Speed under the screen draws it slower or faster.",
+    "Restart draws it again from the beginning."
+  ],
+  "bongo-bash": [
+    "Press Read & run on the printed page above and press a key at each of the two title screens.",
+    "Press [[Space]] for the game’s own instructions, or [[Return]] to start. Choose a difficulty: level 6 is the easiest.",
+    "Move Bongo with the arrow keys. [[Space]] drops a tree to block a robot; [[Return]] picks it up again.",
+    "Clear the maze for a new one. [[Ctrl+Q]] ends a run. When Bongo is caught, press [[Q]] to quit or any other key to play again."
+  ],
+  "brians-theme": [
+    "Press Load & run beside the cassette. The program loads from the tape’s data, then shows its title.",
+    "Press [[Return]] to start drawing. Each picture of black and white lines has a new center and spacing, shown at the bottom of the screen.",
+    "Press [[Esc]] to stop. Restart runs it again from the title."
+  ],
+  "bubble-sort": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press [[Return]] at each PRESS <RETURN> to read the explanation of a bubble sort.",
+    "At the menu, type a number and press [[Return]]: [[3]] sorts a row of colors; [[5]] opens the menu for sorting numbers.",
+    "Choose normal or slow speed and the direction of the sort, each with [[Return]]. Watch the items swap until nothing moves.",
+    "Type [[Y]] and [[Return]] to sort another list, or [[N]] to finish."
+  ],
+  "car-cost": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Answer each question with a number and [[Return]]: miles a year (no commas), miles per gallon, price of a gallon, monthly loan payment (0 for none), a year’s insurance, then the yearly costs it lists.",
+    "Leave out $ signs and commas. The program then shows what the car costs a year, a month and per mile.",
+    "Press Restart to work out another car."
+  ],
+  "cash-budget": [
+    "Press Read & run on the printed page above. The program opens on a menu of six choices: press a digit, no Return needed.",
+    "Press [[1]] to create budgets. Type the number of periods (1 to 20; try 3), the starting cash and the least cash you want to keep, each with [[Return]].",
+    "For each line of the budget, from cash sales to debt payments, choose how to fill it in, then type the amounts with [[Return]]. [[2]] asks for every period’s amount; [[1]] leaves the line empty.",
+    "Back at the menu, [[3]] shows a period’s budget. [[5]] prints it: press Paper under the screen to read the printout.",
+    "[[4]] stores the budgets on this program’s disk: answer slot [[6]], drive [[1]] and a short name such as BUDGET. [[2]] reopens them; [[6]] ends."
+  ],
+  "castle-game": [
+    "Press Read & run on the printed page above and press any key at the title.",
+    "Press [[1]] to name shapes or [[2]] to name their area formulas.",
+    "Watch the castle being built from rectangles, squares, triangles, trapezoids, circles and a flag. It takes about half a minute.",
+    "For each shape the program colors in, type the number of the matching answer and press [[Return]]. Type 8 for help.",
+    "At the end it tells you how many you missed."
+  ],
+  "catalog-plus": [
+    "Press Read & run on the printed page above. The disk lists its two files as it starts.",
+    "Type BRUN CATALOG.PLUS and press [[Return]]. That installs the new commands, as the article says.",
+    "Type CATALOGB and [[Return]] to list only binary files, CATALOGT for text files, CATALOGA for Applesoft programs or CATALOGI for Integer BASIC.",
+    "Plain CATALOG still lists everything."
+  ],
+  "cauzin-demo": [
+    "Press Read & run on the printed page above. Cauzin’s own demonstration greets you on two welcome pages: press any key on each.",
+    "Next comes a menu of eight one-line programs from Nibble. Press a digit from [[1]] to [[8]], no Return needed: [[4]] draws an apple, [[2]] plays saucer sounds, [[3]] is an alarm timer.",
+    "Some pictures take a while to draw. Press any key to go back to the menu.",
+    "Space Pilot ([[7]]) is steered with the left and right arrow keys."
+  ],
+  "cider-zap": [
+    "Press Read & run on the printed page above and press any key at the title. A menu of eight disk tools appears; choose one with a digit.",
+    "Try recovering the practice note we put on this program’s disk: press [[5]] (restore deleted files), then [[Return]] twice to accept slot 6 and drive 1.",
+    "When PAPER WAS DELETED appears, press [[R]] to restore it, then any key when the directory is finished.",
+    "Or press [[1]] to read a sector: track 17, sector 15 holds the disk’s directory. [[2]] shows it in hex, decimal or letters, and [[3]] prints it: press Paper under the screen to read the printout.",
+    "The disk lives only in this tab: Restart keeps it, reloading the page brings back a fresh one. [[8]] quits."
+  ],
+  "circle": [
+    "Press Read & run on the printed page above. No keys needed while it draws: lines build up into a circle pattern.",
+    "When the picture is finished, press any key to clear it and go back to text.",
+    "Pause and Speed under the screen hold or change the drawing. Restart draws it again."
+  ],
+  "codes-master": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type [[1]] and [[Return]] to put a message into code, or [[2]] and [[Return]] to decode one.",
+    "Type a secret code number (a whole number such as 4) and press [[Return]]. Keep it: you need the same number to decode.",
+    "Type your message on one line, without commas, and press [[Return]]. The coded or decoded message appears below.",
+    "Press [[Return]] to continue and start again."
+  ],
+  "color-demosoft": [
+    "Press Load & run beside the cassette. The program loads from the tape’s data and shows Apple’s menu of four demonstrations.",
+    "Type a number from [[1]] to [[4]] and press [[Return]]: 1 shows the color names, 2 the color numbers, 3 a kaleidoscope and 4 a sketching screen.",
+    "On the sketching screen the arrow keys stand in for the two game controls; Clear (X) and Change color (C) under the screen are the two buttons.",
+    "Press [[Return]] to stop a demonstration and go back to the menu, as the program’s own instructions say."
+  ],
+  "comet-halley": [
+    "Press Read & run on the printed page above and press [[Return]] when the title has drawn.",
+    "Press [[Y]] for a color screen or [[N]] for a monochrome one.",
+    "Choose from the menu with a digit, no Return needed: the comet’s orbit, its path among the stars, a slide show about the comet, and a log of your own sighting. [[6]] quits.",
+    "In the drawings, press [[D]] to draw when offered, [[Return]] to go on or [[Esc]] to go back.",
+    "For the sighting log, [[A]] reads the saved sighting and [[B]] writes a new one: your name, the date as four digits, month first (0512 for 12 May), the brightness and the sky."
+  ],
+  "comet-quiz": [
+    "Press Read & run on the printed page above. Press [[Return]] at the title.",
+    "Each question has four answers: press [[A]], [[B]], [[C]] or [[D]].",
+    "After a right answer, press [[Return]] and land the module on the arrow: steer with the arrow keys (the program’s own keys are I, J, K and M). A safe landing scores 1,000 points.",
+    "Press [[Esc]] to end. The final results list the questions you missed; then [[Y]] plays again."
+  ],
+  "comp-bio": [
+    "Press Read & run on the printed page above. The menu offers [[1]] your position in each cycle, [[2]] a composite chart for a month and [[3]] quit. Press a digit.",
+    "Type a first name and press [[Return]].",
+    "Type your birth month (1 to 12), day and year (last two digits only), each with [[Return]].",
+    "Type a personality type in capitals and press [[Return]]: INT (intellectual), EMO (emotional), PHY (physical) or AVG (average).",
+    "Type the target month, day and two-digit year, each with [[Return]]. Option 2 draws the month’s chart; it takes a moment while WORKING flashes."
+  ],
+  "compuglory": [
+    "Press Read & run on the printed page above. No keys needed: the program keeps drawing changing shapes.",
+    "Pause holds the picture; Speed under the screen draws it slower or faster.",
+    "Restart draws it again from the beginning."
+  ],
+  "concentration": [
+    "Press Read & run on the printed page above and press any key at the title.",
+    "Type the two players’ names (they must differ) and a level from 1 to 3, each with [[Return]].",
+    "Players take turns choosing two squares by letter and number, such as A1 and then B2, each with [[Return]]. Matching squares stay open.",
+    "A matched pair hides a math problem: type the answer and press [[Return]] before the timer runs out."
+  ],
+  "demo": [
+    "Press Read & run on the printed page above. The Hi-res Packer menu appears: P packs a picture, U unpacks one, [[Esc]] quits.",
+    "Press [[P]], type PAGE (the author’s half-black, half-white example) or PICTURE (our colored rings) and press [[Return]].",
+    "Press [[Y]] to save the packed picture on this program’s disk. The screen tells you how much smaller it got.",
+    "To unpack, press [[U]], type the same name and [[Return]], then [[Y]]. The picture fills the screen for a moment; press [[Return]] when you have seen it."
+  ],
+  "digital-diamond": [
+    "Press Read & run on the printed page above. After the anthem it’s PLAY BALL: you bat against the computer.",
+    "When it asks for the next batter, press the number of one of your available players. No Return needed.",
+    "Give the Apple II a moment to play out the at-bat. It reports the inning, the score, the outs and who is on base, then lists your players again.",
+    "The game ends with the final score. Press Restart to play again."
+  ],
+  "dino-math": [
+    "Press Read & run on the printed page above and press any key at the title.",
+    "Choose with a digit: [[0]] counts dinosaurs, [[1]] adds, [[2]] subtracts, [[3]] mixes both, [[4]] exits.",
+    "Answer with one digit, no Return needed. A right answer plays a tune and moves on; a wrong one sounds an alert and lets you try again.",
+    "Press [[Esc]] to go back to the menu."
+  ],
+  "disk-doctor": [
+    "Press Read & run on the printed page above. The menu lists the doctor’s tools; type a number and press [[Return]].",
+    "Try recovering the practice note we put on this program’s disk: type [[3]] and [[Return]], then PAPER and [[Return]].",
+    "Or type [[1]] and [[Return]] to read a sector: track 17 and sector 15, each with [[Return]], hold the disk’s directory. Answer Y and [[Return]] for a printout, then press Paper under the screen to read it.",
+    "The disk lives only in this tab: Restart keeps it, reloading the page brings back a fresh one."
+  ],
+  "ecto-blaster": [
+    "Press Read & run on the printed page above. The game starts straight away, without a title screen.",
+    "Aim the target at the ghosts with the arrow keys; they stand in for the joystick.",
+    "Hold [[Space]] to fire the blaster. Each hit drives a ghost away and a new one appears.",
+    "When the game ends, press [[Space]] again to restart."
+  ],
+  "electric-abacus": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a whole number of up to nine digits, without commas, and press [[Return]]. The beads move to show it.",
+    "Choose an operation by letter and press [[Return]]: [[A]] add, [[S]] subtract, [[M]] multiply, [[D]] divide, [[C]] clear, [[Q]] quit.",
+    "Type the second number and press [[Return]]. Watch the beads slide to the result. Keep it positive and don’t divide by zero."
+  ],
+  "fastermind": [
+    "Press Read & run on the printed page above and press any key to begin.",
+    "Guess the computer’s four-digit code: type four digits from 1 to 9 (a digit may repeat) and press [[Return]].",
+    "After each guess it tells you how many digits are right and in the right place, and how many are right but in the wrong place.",
+    "You have eight guesses, even though the introduction promises nine. Press Restart for a new code."
+  ],
+  "flash-math": [
+    "Press Read & run on the printed page above. Press [[1]] or [[2]] for the kind of display.",
+    "Pick an operation, then type the lowest and highest numbers to use, each with [[Return]].",
+    "Choose a timer from [[1]] to [[9]] seconds, or [[0]] for no limit, then [[1]] for flashcards or [[2]] for a quiz of ten questions.",
+    "Type each answer and press [[Return]]; press a key when ready for the next problem. The quiz ends with your score. In flashcards, [[Esc]] ends practice."
+  ],
+  "floppy-dress": [
+    "Press Read pages & load Apple BASIC. The program is read from pages 79 and 80, and Apple Integer BASIC (12 KB) is loaded from the Apple II mirror.",
+    "Press Load & print. The Apple II draws a dress-pattern piece on a 132-column printer, its edges made of letters and punctuation.",
+    "Switch between Apple II and Printout above the screen. Enlarge and Save text help you look at the sheet."
+  ],
+  "floppy-letters": [
+    "Press Read page 94 & run. The program is read from the table of numbers printed on page 94 and runs.",
+    "Type a title and a name, such as Dr Ada Hart, and an address, one line at a time. Leave one blank line between addresses.",
+    "The letter is printed with your name on the envelope. Save text keeps a copy; Restore example brings back the magazine’s.",
+    "Have the original record as a ZIP file? Choose record ZIP reads the program from its sound instead."
+  ],
+  "golden-days": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Try a made-up birthday: type the month (1 to 12), the day and the four-digit year, each with [[Return]].",
+    "Then type the month and year you want charted, each with [[Return]].",
+    "Press any key to print the chart, then press Paper under the screen to read it: a month of physical, emotional and mental cycles.",
+    "Go back to Screen and press a key. [[Y]] charts another date, [[N]] finishes."
+  ],
+  "grand-prix": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "You race thirty sections of track, each with its own top speed. For each section, type a gear and press [[Return]]: start in gear 1, then stay or move one gear up or down.",
+    "Type the acceleration and press [[Return]]; from a standstill try 40. Too little stalls the car.",
+    "Type the brake pressure, 0 to 2, and press [[Return]]. Go faster than a section allows and you crash; rev too hard and the engine blows up.",
+    "At the finish it gives your position and average speed."
+  ],
+  "hammurabi": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "You rule Sumeria for ten years. Each year the steward reports on the people, the land and the harvest.",
+    "Answer each question with a number and [[Return]]: acres to buy (0 to skip), acres to sell, bushels to feed the people, then acres to plant.",
+    "Each person needs 20 bushels a year and each acre takes seed; starve too many and you are thrown out.",
+    "After ten years it judges your rule. Press Restart to govern again."
+  ],
+  "happy-birthday": [
+    "Press Read & run on the printed page above. Type a name of up to 20 letters and press [[Return]].",
+    "Press one digit for how many letters go on the first note (1 for a short name). No Return here.",
+    "Type [[F]] for flashing letters, [[I]] for inverse or [[N]] for normal, and press [[Return]]. The Apple sings the name in lights and sound; press Sound off under the screen if you hear nothing.",
+    "Press [[Y]] to save the tune on this program’s disk or [[N]] to finish. A saved tune plays again with BRUN and its name, such as BRUN ADA.BDAY."
+  ],
+  "heading": [
+    "Press Read & run on the printed page above. Type the heading you want above the disk’s catalog, 11 characters or fewer, and press [[Return]].",
+    "Type CATALOG and press [[Return]]: your words replace DISK VOLUME at the top.",
+    "With exactly 12 characters, the printed program drops the first letter: that’s how it was printed."
+  ],
+  "home-on-range": [
+    "Press Read & run on the printed page above. Press Play to hear the Apple II play Home on the Range.",
+    "The notes appear as the tune goes. Click or tap a note to listen from there.",
+    "Pause and Play under the screen stop and start it."
+  ],
+  "hour-glass": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a number of minutes (try 1) and press [[Return]].",
+    "Choose a desert for the color of the sand: [[M]], [[N]], [[G]] or [[S]]. The timer starts at once and the sand runs down.",
+    "The minute is approximate; Speed under the screen changes how long it lasts."
+  ],
+  "i-ching": [
+    "Press Read & run on the printed page above. Press any key to toss six coins: the results appear as six colored bars, a hexagram.",
+    "Press another key for a new one.",
+    "Press [[Ctrl+C]] (or the Ctrl+C button under the screen) to end the program."
+  ],
+  "jumble": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type any whole number except 0 and press [[Return]]. It chooses the word.",
+    "A scrambled word appears for 30 seconds, then disappears. Wait until it has gone.",
+    "Type your guess in capitals and press [[Return]]. It tells you if you’re right, or gives the answer.",
+    "Type [[Y]] and [[Return]] to try another, or [[N]] to finish."
+  ],
+  "jumping-fallout": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "The board has rows of # blocks, numbered 1 to 8. Press the number of the row you want to move. No Return needed.",
+    "Press a single digit for how many places to shift that row to the left. Your score drops with each move.",
+    "Keep going until you clear the board. A new high score asks for your name; then [[Y]] and [[Return]] plays again."
+  ],
+  "kaleidoscope": [
+    "Press Read & run on the printed page above. No keys needed: colored squares keep changing in an ever-changing quilt.",
+    "Pause holds a pattern; Speed under the screen draws it slower or faster.",
+    "Restart starts it again."
+  ],
+  "kentucky-derby": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Two players take turns. Type the first player’s name and the second player’s, each with [[Return]].",
+    "For each race, each player picks a horse from 1 to 5 and a bet within their bank (no $ sign), each with [[Return]]. The money is made up.",
+    "Watch the race. Press any key for the next race, or [[Q]] to leave the meeting."
+  ],
+  "ladybug": [
+    "Press Read & run on the printed page above. Steer the ladybug with the arrow keys; it leaves a trail of color behind it.",
+    "[[Space]] changes the color, [[-]] (minus) changes the stamp shape.",
+    "[[Return]] clears the picture and [[Esc]] exits."
+  ],
+  "loan-reduction": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Answer each question with a number and [[Return]]. For the article’s example: 3000 as the largest loan, 250 as the step between amounts, 12 as the highest rate in percent, .25 as the step between rates, and 36 months.",
+    "Type [[N]] and [[Return]] to see the table of monthly payments, [[Y]] to change one of the settings first, or END to finish.",
+    "Press any key at the table to go back to the settings."
+  ],
+  "love": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a message of up to 60 characters, without commas, and press [[Return]]. Or press Use page text for the message printed on page 60.",
+    "Press any key to print. Then press Paper under the screen: your message repeats across the page and the gaps spell LOVE.",
+    "Save printout keeps the paper as a text file. Restart makes another."
+  ],
+  "lunatic": [
+    "Press Read & run on the printed page above and press a key to launch.",
+    "The arrow keys stand in for the two game paddles: left and right steer, up and down change the thrust.",
+    "Bring the lander down gently on the flat landing pad. Watch your speed, direction and fuel at the top of the screen."
+  ],
+  "m-battleship": [
+    "Press Read & run on the printed page above. Two Apple IIs start, joined by virtual modems inside this tab; two people take turns on this one screen. No call is placed.",
+    "Place your ships: aim with the arrow keys and press [[K]] on the first and last square of each ship, in a straight line. Confirm with [[Y]].",
+    "When the screen says so, pass it to the other player, who places their ships the same way.",
+    "Take turns firing three shots: aim with the arrows and press [[K]] for each shot. Hits and misses show on both boards.",
+    "When a fleet is sunk, press a key to offer a rematch ([[Y]] accepts and changes who starts) or [[Q]] to disconnect both computers."
+  ],
+  "mad-menus": [
+    "Nothing to press: Mad Menus runs by itself from the bytes on the strip. Its menus open one after another and spell out a message, a word at a time.",
+    "The program never reads the keyboard; it was a joke for the Mac’s menu bar. Our keys only control the playback: [[Space]] pauses and resumes, [[→]] and [[←]] step one word forward or back, [[R]] runs it again.",
+    "Run with the button held skips the pauses between words, as holding the mouse button did on a 1985 Mac.",
+    "To make it say something else, edit the words under “The words inside the program” and press Run with these words (or [[⌘]] [[Return]] in the text). The code stays the same."
+  ],
+  "mailing-list": [
+    "Press Read & run on the printed page above. The menu lists what the program does; press a digit.",
+    "Press [[1]] to create a list. Type made-up names and addresses, one line at a time, each with [[Return]]. A blank name finishes the list.",
+    "The list is saved on this program’s disk. Other menu choices find, change and delete entries.",
+    "Press [[4]] to print addresses on envelopes, then press Paper under the screen to see them."
+  ],
+  "marble-mania": [
+    "Press Read & run on the printed page above. The board is full of marbles except the center hole.",
+    "Move the cursor with the arrow keys (the program’s own keys are [[I]] up, [[J]] left, [[K]] right, [[M]] down) and press [[Space]] to pick a marble.",
+    "Choose the direction to jump with the same keys. The marble jumps over its neighbor into an empty hole, and the jumped marble disappears.",
+    "Keep jumping until a single marble is left, ideally in the center. [[Esc]] restarts the board."
+  ],
+  "masterguess": [
+    "MasterGuess runs by itself in a simulated Macintosh window. You guess a hidden pattern of five pegs.",
+    "Choose a peg for each of the five places: drag a peg or tap a pattern, or use the keys [[1]] to [[8]] and the arrow keys. Press OK (or [[Return]]) to guess.",
+    "A black mark means a peg of the right pattern in the right place; a white mark means the right pattern in another place.",
+    "The Game menu changes who guesses: you can set a pattern and let the Macintosh try to find it."
+  ],
+  "menumaker": [
+    "Press Read & run on the printed page above. Press [[Return]] to see this disk’s directory.",
+    "Type [[1]] and [[Return]]: there is one program to put in the menu. Type its name, MENUMAKER, and [[Return]].",
+    "At the ] prompt, type RUN MENU and press [[Return]]. Your new menu appears; press a title’s letter to launch it."
+  ],
+  "moire": [
+    "Press Read & run on the printed page above. No keys needed: fans of colored lines overlap and ripple like watered silk.",
+    "Pause holds a pattern; Speed under the screen draws it slower or faster.",
+    "Press [[Esc]] (or the Esc button) to end and go back to text."
+  ],
+  "mouse-busters": [
+    "Press Read & run on the printed page above. Press [[M]] for Mouse Buster or [[T]] for Trap Attack.",
+    "Steer the snake with the arrow keys (or [[A]] up and [[Z]] down). A new direction replaces the last one; the snake keeps moving.",
+    "In Mouse Buster, catch ten mice against the clock. In Trap Attack, dodge the mousetraps.",
+    "[[Ctrl+R]] restarts."
+  ],
+  "mugwump": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Four Mugwumps hide on a 10 by 10 grid. Type a guess as two digits from 0 to 9 with a comma, such as 4,5 (across, then up), and press [[Return]].",
+    "For each Mugwump you haven’t found, it tells you how far away it is. Use the distances to narrow your next guess.",
+    "You have ten turns to find all four."
+  ],
+  "music-composer": [
+    "Press Read & run on the printed page above. Play notes with the three rows of letter keys on your keyboard, one octave per row, or with the keys drawn under the screen.",
+    "Each key holds its note for a moment, as on the Apple II.",
+    "If you hear nothing, press Sound off under the screen to turn sound on."
+  ],
+  "one-liners": [
+    "Press Read & run on the printed page above. Nibble’s menu of eight one-line programs appears. Press a digit from [[1]] to [[8]], no Return needed.",
+    "Try [[4]] for a picture of an apple or [[2]] for saucer sounds. Some take a while to draw (Hi-res Kaleido says “be patient”).",
+    "The alarm timer ([[3]]) asks for hours, minutes and seconds, each with [[Return]]; try 0, 0 and 3. Space Pilot ([[7]]) steers with the left and right arrow keys.",
+    "Press any key to go back to the menu."
+  ],
+  "organ-apple": [
+    "Press Read & run on the printed page above and press a key to open the organ.",
+    "Play the notes marked on the screen with your keyboard: the bottom row [[Z]] [[X]] [[C]] … and the top row [[Q]] [[W]] [[E]] …, or the keys under the screen.",
+    "[[Space]] silences the organ (a rest). Turn sound on with the Sound button if you hear nothing.",
+    "Press [[Esc]], then [[Y]] to quit or [[N]] to go back to the organ."
+  ],
+  "orrery": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Choose the innermost and outermost planets to show, by number from 1 (Mercury) to 9 (Pluto), each with [[Return]].",
+    "Type a start date as year, month, day with commas, such as 1986,5,12, and press [[Return]].",
+    "Type how many days to cover, such as 365, then the step in days, such as 7, each with [[Return]]. The planets move around the sun.",
+    "Press a key to stop the motion. It then asks whether to run again."
+  ],
+  "paint-brush": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type [[S]] and press [[Return]] to start painting on the 40 by 40 grid.",
+    "Move the brush with [[U]] (up), [[D]] (down), [[L]] (left) or [[R]] (right), each with [[Return]]. [[W]] shows where the brush is.",
+    "Type [[P]] and [[Return]] to paint, then pick a color from the swatches under the screen or type its number from 0 to 15 and press [[Return]]. 1 is crimson; 0 erases."
+  ],
+  "perpetual-calendar": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a date as month, day and year with commas, such as 12,25,1985, and press [[Return]]. Years from 1801 to 2399 work.",
+    "It shows the weekday and the month’s calendar.",
+    "Press any key to try another date, or [[Q]] to quit."
+  ],
+  "polar-coords": [
+    "Press Read & run on the printed page above and press any key to start.",
+    "Press [[Y]] for a complex pattern or [[N]] for a simpler one.",
+    "Press a digit for the drawing speed, from [[0]] (fastest) to [[9]] (slowest). No Return needed.",
+    "When the drawing is done, press [[S]] to stop, or another key for a new one. Different keys can give different drawings."
+  ],
+  "polar-hex-sign": [
+    "Press Read & run on the printed page above and press any key to begin drawing.",
+    "Circles and looping figure eights build up into a hex sign. Pause and Speed under the screen hold or change the drawing.",
+    "Restart draws it again."
+  ],
+  "poster-printer": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Answer the printer questions: a printer slot, then how tall and how wide each letter should be, each with [[Return]]. Every slot leads to our paper preview.",
+    "Type your message and press [[Return]].",
+    "Press Paper under the screen: the message is printed sideways in big letters made of asterisks, the way a 1980s printer made banners. Save printout keeps it."
+  ],
+  "prepayment-plan": [
+    "Press Read & run on the printed page above. The disk types the program in from its printed listing as it starts; this takes about ten seconds.",
+    "At the ] prompt, type RUN and press [[Return]].",
+    "Answer with numbers and [[Return]]: the loan (try 100000), the yearly interest as a decimal (.12), the years (30) and the monthly payment (1028.61).",
+    "Type an extra amount to pay each month (try 100) and press [[Return]], then choose [[1]] to see how much sooner the loan is paid off and how much interest it saves."
+  ],
+  "pyramid": [
+    "Press Read & run on the printed page above. Wait while the computer calculates the angles: it takes a moment.",
+    "At READY, press [[Return]] to start the rotation. The pyramid turns in three dimensions, with its back edges hidden.",
+    "Pause, Speed and Restart are under the screen."
+  ],
+  "r-for-red": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Choose a skill level from 1 to 5.",
+    "Watch the colors flash, each with its own note. Repeat the sequence with [[B]] (blue), [[G]] (green), [[Y]] (yellow) and [[R]] (red), or the color buttons under the screen.",
+    "Each round adds one color. A wrong key ends the round and goes back to the skill menu. Press Sound off to turn sound on."
+  ],
+  "red2blue": [
+    "Red to Blue runs here as soon as the page opens. Its box holds two lines of Apple text, Greetings from 1986!",
+    "Press Convert text: the original 1986 utility adds the PC line breaks the Apple file lacked, and shows the result under the box.",
+    "Watch the byte count change while the words stay the same. Type your own lines in the box and convert again."
+  ],
+  "robot-minefield": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Move one square at a time with [[N]], [[S]], [[E]] or [[W]] (north, south, east, west). No Return needed.",
+    "The robots move first, toward you. Lure them into the mines and don’t step on one yourself.",
+    "If they catch you, press any key to play again."
+  ],
+  "rotating-fan": [
+    "Press Read & run on the printed page above. No keys needed: lines sweep across the screen in a fan of randomly sized, colored segments.",
+    "Pause holds a pattern; Speed under the screen draws it slower or faster.",
+    "Restart starts it again."
+  ],
+  "scramble": [
+    "Press Read & run on the printed page above. Press [[Y]] for instructions or [[N]] to go straight to the game.",
+    "Choose a level with [[1]], [[2]] or [[3]]. The computer takes a few seconds to shuffle the tiles.",
+    "Type the number of a tile next to the gap and press [[Return]] to slide it in. Or type BU, BD, BL or BR (blank up, down, left or right) and [[Return]].",
+    "Put the fifteen tiles back in order. The counter shows how many moves it took."
+  ],
+  "scroll-demo": [
+    "Press Read & run on the printed page above. Watch the whole screen of text slide down, left and right.",
+    "At the first flashing prompt, press any key: the text slides away and the program shows its own listing."
+  ],
+  "sheep-station": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "You run a sheep station. Each season, answer each question with a whole number and [[Return]]: acres of land to buy or sell, sheep to trade ([[Y]] or [[N]]), acres to graze, food to give, acres to sow and grain to plant.",
+    "At the first land question, 666 shows the game’s help and 999 quits.",
+    "Avoid typing 666 at the food question: the original program can get stuck there."
+  ],
+  "slinky": [
+    "Press Read & run on the printed page above. No keys needed: lines join random dots, then pull together toward one point like a spring, over and over.",
+    "Pause holds a frame; Speed under the screen draws it slower or faster.",
+    "Restart begins again with new dots."
+  ],
+  "snowflake": [
+    "Press Read & run on the printed page above. No keys needed while it draws: one square, spun at different sizes, builds four snowflake designs.",
+    "When the picture is finished, press any key to clear it and go back to text.",
+    "Pause and Speed under the screen hold or change the drawing. Restart draws it again."
+  ],
+  "softball-stats": [
+    "Press Read & run on the printed page above. The menu lists what the program does; press a digit.",
+    "Press [[4]] to create a team. Type the team’s name and each player’s name, each with [[Return]], and confirm with [[Y]]. A blank name ends the roster.",
+    "After each game, choose the menu item for entering a game and type each player’s results.",
+    "Print the batting and fielding averages: use printer slot 1, then press Paper under the screen to read them. The team is saved on this program’s disk."
+  ],
+  "sound-of-pascal": [
+    "Press Read & play. The four music strips are read from the October page, and the program’s window opens.",
+    "Choose a piece with the buttons above the window, or open the window’s File menu, as on a 1986 Mac: Play Music is a seven-second tune for one voice; Crab Canon has two voices.",
+    "Listen for the canon turning back on itself at 24 seconds. The notes scroll by under the window; click them, or use the arrow keys, to jump to a moment.",
+    "Quit in the File menu closes the program; Reopen program brings it back."
+  ],
+  "speed-drills": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type a starting number, such as 5, and press [[Return]]. It sets the sequence of problems.",
+    "Type [[0]] and [[Return]] to begin, or a number from 1 to 4 first to change a setting: the operation, the range of numbers, how close an estimate must be, and the time limit (100 is about three seconds; 0 is unlimited).",
+    "Type each answer before time runs out and press [[Return]]. Backspace erases a digit.",
+    "At the end, [[C]] continues, [[N]] changes the drill and [[S]] shows your score, each with [[Return]]."
+  ],
+  "spinner-demo1": [
+    "Press Read & run on the printed page above. A message spins around the edges of the screen like a theater marquee.",
+    "Press [[Space]] to go on to the next border animation: two, four, 31 and 62 characters long.",
+    "The last part, a floating title, takes a few moments to start."
+  ],
+  "stack-attack": [
+    "Press Read & run on the printed page above. Press [[Y]] to go first or [[N]] to let the computer start.",
+    "The board is four 4 by 4 boards stacked up. Pick a square with three digits, each from [[1]] to [[4]]: the level, the column, then the row. No Return needed.",
+    "Get four in a row before the computer does, on one board or straight through the stack. Give it time to think: its first reply takes about 18 seconds, or raise Speed under the screen."
+  ],
+  "starwatch": [
+    "Press Read & run on the printed page above. Choose from the menu with a letter.",
+    "[[B]] draws the constellations: press [[Return]] to step from one to the next, or [[Esc]] to go back to the menu.",
+    "[[C]] is a quiz on the constellations; [[D]] follows Halley’s Comet across the sky."
+  ],
+  "stuntcopter": [
+    "StuntCopter starts by itself on the Mac screen. Click BEGIN, or press [[B]] to move the pointer onto it and [[Space]] to click.",
+    "The helicopter follows the pointer: move it with the mouse, or with the arrow keys (hold [[Shift]] to go faster).",
+    "Fly over the moving hay wagon and click, or press [[Space]], to make the stuntman jump. Jumping from higher up scores more. Hitting the driver or the horse ends the level.",
+    "Each level has five stuntmen; all five must land in the hay to reach the next level.",
+    "[[Backspace]] pauses, as the game’s own help says. [[M]] opens the menus (Help, sound, wagon speed and more): the arrow keys move through them, [[Return]] chooses, [[Esc]] closes. Restart starts again."
+  ],
+  "sunrise": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press [[Y]] for a paper copy or [[N]] for the screen only.",
+    "Type the starting date as month,day (7,4 for 4 July), then the latitude and the longitude as degrees,minutes, each with [[Return]]. North and west are positive; for south or east, put a minus sign on both numbers, like -33,-52.",
+    "Type a short name for the place and the number of days, each with [[Return]]. The table gives sunrise and sunset in GMT. With a paper copy, press Paper under the screen to read it."
+  ],
+  "surface-plane": [
+    "Press Read & run on the printed page above and press any key to begin.",
+    "The three-dimensional picture builds slowly: a flat sheet slicing through a curved surface. Choose a faster Speed under the screen to finish sooner.",
+    "Pause holds the drawing; Restart starts it again."
+  ],
+  "switch": [
+    "Switch runs by itself as a desk accessory on a simulated Macintosh desktop. Its menu lists the applications it found on the disk.",
+    "Click a name in the Switch menu. The small window on the right shows what the Mac would open next instead of the Finder.",
+    "Try MasterGuess copy: its 16-character name is one too long for Switch, which refuses it, as its author warned."
+  ],
+  "tele-psych": [
+    "Press Read & run on the printed page above. Two Apples start side by side, already joined by a phone line: the guest’s on the left, the friend’s on the right. The welcome message crosses the line at 300 baud, which takes about a minute.",
+    "Be the guest: on the left screen, type a question, end it with [[*]] and press [[Return]]. The asterisk is how Tele-Psych knows you have finished; its welcome message says so.",
+    "Be the friend: press [[Tab]] (on a phone, tap the right screen). The guest’s question appears after AGAIN?. Type [[Y]] and [[Return]]; the guest’s screen says I’M THINKING.",
+    "Type the friend’s answer and end it with [[*]]. Dots grow on the guest’s screen while you type, then the whole answer appears there at once.",
+    "Shortcuts for the friend at AGAIN?: .1 to .7 and [[Return]] send a stock reply (.4 names the president, .6 asks for a first name). NAME and [[Return]], then the guest’s name and [[Return]], makes the guest’s prompt use that name.",
+    "If the guest forgets [[Return]] after the [[*]], press [[Ctrl+X]] on the friend’s Apple to clear the line. Restart starts both Apples again."
+  ],
+  "telephone-suite": [
+    "Press Read & run on the printed page above. Press [[Esc]] to accept the settings.",
+    "Press [[2]] to open the directory, choose a letter from A to Z, then press [[1]] to add a contact. Use made-up names and numbers.",
+    "The other menu items search, change, print and remove contacts. Printouts go to the paper preview: press Paper under the screen.",
+    "Dialing only shows the commands a modem would receive. Nothing calls out."
+  ],
+  "telephones": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Type [[1]] and [[Return]] to turn a name into a phone number, [[2]] to find the words hidden in a number, or [[3]] to quit.",
+    "Type the name or the number and press [[Return]]. Start with a short number, such as 23: each extra digit can triple the list.",
+    "At the printer questions, press [[Return]] alone for the screen; type 1 and [[Return]] for the paper preview. [[Return]] also accepts 40 columns and no pauses."
+  ],
+  "temperature": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press the number of the scale you are converting from: [[1]] Celsius, [[2]] Fahrenheit, [[3]] Kelvin or [[4]] Rankine.",
+    "Type the temperature as a number, without the degree sign, and press [[Return]]. It shows the other three scales.",
+    "Press [[Y]] for another or [[N]] to finish."
+  ],
+  "text-demo": [
+    "Press Read & run on the printed page above. The first demonstration draws letters on the high-resolution screen.",
+    "Press any key to go to the next one: a sales chart, playing cards and sideways words, all drawn from one character set.",
+    "The demo ends with END OF DEMO !!"
+  ],
+  "the-monster-in-the-marsh": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press any key to begin. You are lost in a marsh with a monster somewhere near.",
+    "At each turn press [[1]] to step forward, [[2]] to wait or [[3]] to toss a rock, when it’s offered. No Return needed.",
+    "When it asks for a direction, [[1]] is left, [[2]] right and [[3]] straight ahead. Get out before the monster catches you."
+  ],
+  "tiny-typer": [
+    "Press Read & run on the printed page above. Type a line of text and press [[Return]]: it goes into your document.",
+    "A line with a single letter is a command: [[F]] files (saves) the document, [[L]] loads one, [[T]] types (prints) it and [[?]] lists all the commands. Each needs [[Return]].",
+    "Files are saved on this program’s disk. Printing goes to the paper preview: press Paper under the screen."
+  ],
+  "tornado": [
+    "Press Read & run on the printed page above. Steer the basket with the arrow keys (the program’s own keys are [[I]] up, [[J]] left, [[K]] right, [[M]] down).",
+    "Catch the three chickens and bring them back to the barn before the tornado arrives.",
+    "[[Esc]] ends play."
+  ],
+  "tower-puzzle": [
+    "Press Read & run on the printed page above. Press [[Y]] to read the instructions or [[N]] to go straight to the rings.",
+    "Type how many rings, from 1 to 10, and press [[Return]]. Try 2 or 3 for a short puzzle.",
+    "Move a ring: press the pole to take it from, then the pole to put it on, each [[1]], [[2]] or [[3]] from left to right. A larger ring can’t go on a smaller one.",
+    "Move the whole tower to another pole. The program scores your efficiency; [[Q]] at the first pole question quits."
+  ],
+  "triangle": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press any key, then answer three questions, each with [[Return]]: the spacing between triangles (a decimal between 0 and 1; try 0.15), a color from 0 to 7 (2 is violet, 6 is blue; 0 and 4 draw black), and a size above 10 (try 25).",
+    "Press any key to start drawing. Each triangle spirals inside the last.",
+    "Press a key at the end to clear the picture."
+  ],
+  "tv-plot": [
+    "Press Read & run on the printed page above. The program invents the premise of an improbable TV show.",
+    "Press [[Y]] for another one or [[N]] to end."
+  ],
+  "typeright": [
+    "Press Read & run on the printed page above. Choose a speed from [[1]] to [[4]], then a level from [[1]] to [[4]]. No Return needed.",
+    "Press [[Space]] to start. Letters fall from the top of the screen.",
+    "Type each letter before it reaches the bottom. At the end it tallies your hits and misses."
+  ],
+  "typing-trainer": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Press [[1]], [[2]] or [[3]] for beginner, intermediate or expert.",
+    "A line of letters grows across the screen. Type the leftmost letter to clear it; a wrong key leaves it in place.",
+    "When the line fills, the round ends. Type [[Y]] and [[Return]] to play again or [[N]] to finish."
+  ],
+  "vortex": [
+    "Press Read & run on the printed page above. No keys needed while it draws: one shape turns, grows and shrinks into a swirling whirlpool.",
+    "When the picture is finished, press any key to clear it.",
+    "Pause and Speed under the screen hold or change the drawing. Restart draws it again."
+  ],
+  "word-search": [
+    "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
+    "Answer the setup questions, each with [[Return]]: the width of the paper (try 80), [[Y]] or [[N]] for an answer key, then the grid’s width and rows (try 12 and 12) and the most words to hide (try 3).",
+    "Type a title, then the words one at a time, each with [[Return]]. A period on its own ends the list.",
+    "Type how many copies to print and press [[Return]], then press a key for each printout. Press Paper under the screen to see the puzzle."
+  ]
+}

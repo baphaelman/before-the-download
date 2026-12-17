@@ -7,6 +7,7 @@ import {supports,readable} from './capabilities';
 import {availableMagazine,needsSet,linkedPages} from '../magazine/index';
 import {isLesson} from '../lessons/index';
 import {icon} from '../icons';
+import {howToHTML} from '../gallery/howto.mjs';
 import {inPlayer,galleryControls,openExhibit} from '../gallery/visitor';
 import {mountSource} from '../print/view';
 import {printInfo,localPages,stored,refs} from '../print/sources';
@@ -261,7 +262,7 @@ function startPanel(r:any,direct:boolean){
  <p id="archiveStatus">${direct||page.embedded?loading:'Choose “Read &amp; run” on the printed page to start.'}</p>
  <span>${e(source)}</span>
  </div></div>
- <p class="loadHint"><strong>First move</strong> ${e(r.hint)}</p>${ownFile(r)}</div>`
+ ${ownFile(r)}</div>`
 }
 function notHere(r:any){
  return `<section class="review notHere"><div class="over">Page only · Not runnable here</div><h2>Why it doesn’t run here</h2>
@@ -293,6 +294,7 @@ let generation=0;
 export function record(r:any,direct=false,firstStrip=0,back='library',printing=0){
  const token=++generation,live=()=>token===generation&&!$('record').hidden;
  $('programHeader').innerHTML=head(r,back,printing);$('facts').innerHTML=credits(r);openExhibit(r);
+ $('howTo').innerHTML=howToHTML(data.howto?.[r.id]);
  show('play',false);show('work',true);
  const canPlay=supports(r)&&!inPlayer(r);
  const start=(focus=false)=>{
