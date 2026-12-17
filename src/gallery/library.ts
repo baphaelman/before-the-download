@@ -28,15 +28,17 @@ const isIn=(r:any,filter:string)=>{
 // Broadcast programs run in the Over the Air room, not in the program player.
 // They count in the library and open their room.
 const aired=[
- {id:'bubbles',title:'Bubbles',platform:'BBC Micro',category:'Art',author:'Ian Trill and Peter Vince',year:1985,source:'BBC1 Ceefax, page 710',href:'#air/bubbles',image:'ceefax-0.png',caption:'Ceefax page',description:'A Christmas toast that fills, drains and refills a glass, broadcast on teletext for the BBC Micro.'},
+ {id:'bubbles',title:'Bubbles',platform:'BBC Micro',category:'Art',author:'Ian Trill and Peter Vince',year:1985,source:'BBC1 Ceefax, page 710',href:'#air/bubbles',image:'ceefax-0.png',caption:'Ceefax page',screen:'bubbles-screen.png',description:'A Christmas toast that fills, drains and refills a glass, broadcast on teletext for the BBC Micro.'},
  {id:'hoofdrekenen',title:'Hoofdrekenen',platform:'BASICODE',category:'Learning',author:'Leo Janssen',year:1988,source:'Hobbyscoop · The Best of Basicode 5, left channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Mental arithmetic in Dutch, from the left channel of a radio CD track.'},
  {id:'bingo-75',title:'Bingo 75',platform:'BASICODE',category:'Game',author:'Frans Verberkt',year:1988,source:'Hobbyscoop · The Best of Basicode 5, right channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Bingo cards and a number draw in Dutch, from the right channel of the same track.'}
 ];
 const airIn=(filter:string)=>filter==='all'||filter==='air';
-function airTile(a:typeof aired[number]){
+function airTile(a:typeof aired[number]&{screen?:string}){
+ // A program that ran shows its own screen; Originals shows what carried it.
+ const shown=view!=='object'&&a.screen,image=shown||a.image,caption=shown?'Program screen':a.caption;
  return `<article class="programTile airTile">
   <a class="cardLink" href="${a.href}">
-   <div class="cardFace showLeaf"><img loading="lazy" src="${excerpt(a.image as any)}" alt="${a.caption} for ${e(a.title)}"><small>${a.caption}</small></div>
+   <div class="cardFace ${shown?'showOut':'showLeaf'}"><img loading="lazy" src="${excerpt(image as any)}" alt="${caption} for ${e(a.title)}"><small>${caption}</small></div>
    <div class="tileMeta">${a.year} <i>/</i> ${e(a.platform)}</div>
    <h3>${e(a.title)} ${symbol('right')}</h3>
    <p>${e(a.author)}</p><span class="cardOrigin">${e(a.source)}</span>

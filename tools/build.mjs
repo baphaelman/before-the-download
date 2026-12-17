@@ -5,6 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {logo} from '../src/gallery/identity.mjs';
 import {symbol} from '../src/gallery/marks.mjs';
+import {emulator} from './bbc.mjs';
 process.chdir(resolve(dirname(fileURLToPath(import.meta.url)),'..'));
 const file=p=>readFileSync(p,'utf8'),object=p=>JSON.parse(file(p)),b64=p=>readFileSync(p).toString('base64');
 const safeJSON=d=>JSON.stringify(d).replace(/</g,'\\u003c');
@@ -64,6 +65,8 @@ for(const [name,digest] of Object.entries(object('src/gallery/finds-media.json')
  images.set('/art/finds/'+name,bytes)
 }
 siteData.notices.push(['BASICODE · Rob Hagemans',file('vendor/basicode/LICENSE')]);
+// Bubbles runs on jsbeeb, built into its own bundle that loads only when a visitor presses Watch Bubbles.
+siteData.notices.push(['jsbeeb 3.4.0 · Matt Godbolt and contributors','jsbeeb, a BBC Micro emulator, by Matt Godbolt and contributors.\nSource: https://github.com/mattgodbolt/jsbeeb (version 3.4.0)\n\nLicensed under the GNU General Public License, version 3 or later. The full text is at https://beforethedownload.org/bbc/LICENSE.txt.\n\nThe BBC Micro bundle in /bbc/ is compiled from jsbeeb 3.4.0 by tools/bbc.mjs in this site\u2019s public source. It compiles the 6502 instructions ahead of time and leaves out the WebAssembly video drain. The bundle is distributed under the same license.\n\nThe BBC\u2019s operating system and BASIC ROMs are not covered by this license and are not part of this site. Your browser fetches them from bbc.xania.org/roms/ when you press Watch Bubbles.']);
 const docs=preview||'docs/',brand='assets/brand/',app='src/gallery/';
 const read=name=>file(app+name);
 const routes=object(brand+'paths.json');
@@ -77,9 +80,11 @@ const ink=part('<section class="howgrid"','  <div class="essays">');
 const built=await build({entryPoints:[app+'main.ts'],bundle:true,target:'es2022',platform:'browser',format:'iife',write:false,minify:true,legalComments:'none'});
 const code='window.galleryCatalog='+safeJSON(siteData)+';\n'+built.outputFiles[0].text;
 const js='/gallery-'+hash(code).slice(0,12)+'.js';
+const bbcCode=await emulator(app+'bbc-machine.ts');
+const bbcJS='/bbc/bbc-'+hash(bbcCode).slice(0,12)+'.js';
 const grain='<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".79" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#n)" opacity=".96"/></svg>';
 
-const policy="default-src 'none'; img-src 'self' data: blob: https://archive.org https://*.archive.org https://www.brutaldeluxe.fr/projects/cassettes/apple/; font-src data:; media-src data: blob:; connect-src 'self' https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05L_Hoofdrekenen.bc2 https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05R_Bingo75.bc2 https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/apple.rom https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/Apple%20Disk%20II%2016%20Sector%20Interface%20Card%20ROM%20P5%20-%20341-0027.bin-with-D4-D7%20data%20bits%20swapped.bin https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/Apple%20DOS%203.3%20August%201980.dsk https://iiif.archive.org/image/iiif/3/ https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; frame-src 'none'";
+const policy="default-src 'none'; img-src 'self' data: blob: https://archive.org https://*.archive.org https://www.brutaldeluxe.fr/projects/cassettes/apple/; font-src data:; media-src data: blob:; connect-src 'self' https://bbc.xania.org/roms/os.rom https://bbc.xania.org/roms/BASIC.ROM https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05L_Hoofdrekenen.bc2 https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/05R_Bingo75.bc2 https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/apple.rom https://mirrors.apple2.org.za/ftp.apple.asimov.net/emulators/rom_images/Apple%20Disk%20II%2016%20Sector%20Interface%20Card%20ROM%20P5%20-%20341-0027.bin-with-D4-D7%20data%20bits%20swapped.bin https://mirrors.apple2.org.za/ftp.apple.asimov.net/images/masters/Apple%20DOS%203.3%20August%201980.dsk https://iiif.archive.org/image/iiif/3/ https://mirrors.apple2.org.za/ftp.apple.asimov.net/documentation/hardware/io/cauzin_softstrip/; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; frame-src 'none'";
 const common=['style','print/exhibit','museum/gallery','museum/entrance','pascal/style','tape/style','machine/style','mac/accessory','mac/style','records/dress','records/style'].map(n=>file('src/'+n+'.css')).join('\n');
 const ui=['museum','rooms','vinyl','detail','analog-gallery','finish','object','launch','print','issue','web','structure'].map(n=>read(n+'.css')).join('\n');
 const star=Array.from({length:36},(_,i)=>{const a=i*Math.PI/18,q=i%2?42:50;return (50+q*Math.cos(a)).toFixed(2)+'% '+(50+q*Math.sin(a)).toFixed(2)+'%'}).join(',');
@@ -91,6 +96,7 @@ for(const [key,text] of Object.entries({HOME:read('home.html'),ROOMS:read('rooms
 }
 const aliases={'MacUser8612December1986':'mac','byte-magazine-1986-08':'byte','inCider_1986-05':'inc','byte-page':'byte7-187',mac10:'mac10-171'};
 const paperCount=siteData.entries.filter(r=>!r.medium).length;
+html=html.replaceAll('@@BBC@@',bbcJS);
 html=html.replaceAll('@@COUNT@@',String(siteData.entries.length+3)).replaceAll('@@PAPER@@',String(paperCount));
 html=html.replaceAll('{{mark}}',logo).replace(/\{\{([a-zA-Z]+)\}\}/g,(_,n)=>symbol(n));
 html=html.replace(/src="@@[AV]@@([a-zA-Z0-9_-]+)\.jpe?g"/g,(_,n)=>'data-photo-src="'+(aliases[n]||n)+'"');
@@ -98,7 +104,7 @@ const manifest=object(app+'photos.json');
 for(const [,key] of html.matchAll(/data-photo-src="([^"]+)"/g))if(!manifest[key])throw Error('Missing source '+key);
 const dirs=new Set(routes.map(r=>r.route));
 for(const r of siteData.entries)if(!dirs.has('item/'+r.id))throw Error('Missing route '+r.id);
-for(const [path,body] of [[js,code],[cssPath,css],...images]){
+for(const [path,body] of [[js,code],[cssPath,css],[bbcJS,bbcCode],['/bbc/LICENSE.txt',file('node_modules/jsbeeb/LICENSE')],...images]){
  folder(dirname(docs+path.slice(1)));
  writeFileSync(docs+path.slice(1),body)
 }
@@ -135,10 +141,12 @@ writeFileSync(docs+'404.html','<!doctype html><html lang="en"><title>Page missin
 const old=readdirSync(docs,{withFileTypes:true}).filter(f=>f.isFile()
  && /^(?:gallery-[a-f0-9]{12}\.js|site-[a-f0-9]{12}\.css)$/.test(f.name)
  && '/'+f.name!==js && '/'+f.name!==cssPath);
+const oldBBC=readdirSync(docs+'bbc').filter(n=>/^bbc-[a-f0-9]{12}\.js$/.test(n)&&'/bbc/'+n!==bbcJS).map(n=>({name:'bbc/'+n}));
+old.push(...oldBBC);
 if(old.length){
  folder('local');
  const backup=mkdtempSync('local/previous-build-');
- for(const {name} of old)renameSync(docs+name,backup+'/'+name);
+ for(const {name} of old)renameSync(docs+name,backup+'/'+name.replace('/','-'));
  console.log('Preserved',old.length,'previous assets in',backup)
 }
 console.log('Compiled',routes.length,'pages for',siteData.entries.length,'programs',js,cssPath)
