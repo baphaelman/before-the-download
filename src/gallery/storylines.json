@@ -94,5 +94,18 @@
    "kentucky-derby",
    "stuntcopter"
   ]
+ },
+ {
+  "slug": "memory",
+  "title": "What ran out first?",
+  "ids": [
+   "kaleidoscope",
+   "big-zeez",
+   "floppy-letters",
+   "floppy-dress",
+   "masterguess",
+   "algebra",
+   "stuntcopter"
+  ]
  }
 ]

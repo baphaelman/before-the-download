@@ -1048,6 +1048,14 @@
     "card": "share/shelf-stories-readers-531d70c47f36.png"
   },
   {
+    "path": "/stories/memory/",
+    "route": "stories/memory",
+    "head": "metadata/shelf-stories-memory.html",
+    "headline": "What ran out first?",
+    "description": "Was it the computer’s memory that shaped these programs? We measured all 111. By the 1980s the tighter limit was the page, the airtime and the picture.",
+    "card": "share/shelf-stories-memory-5205c5169ede.png"
+  },
+  {
     "path": "/stories/sharing/",
     "route": "stories/sharing",
     "head": "metadata/shelf-stories-sharing.html",
