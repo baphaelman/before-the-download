@@ -36,7 +36,7 @@ function mount(host,fork){
   <button type="button" class="secondary macRestart">Restart</button>
  </div>
  <p class="note macInfo">Keys: the arrow keys move the pointer (hold Shift to move faster), Space clicks, and Backspace pauses, as the game’s own help says. A mouse or finger on the screen works as the Macintosh mouse. The buttons above click the game’s own on-screen buttons for you.</p>
- <p class="note">The original 68000 code of StuntCopter 1.2 runs in a small simulated Macintosh with no Apple ROM or System file. The game paces itself on the Mac’s 60 ticks a second; a 1986 Mac may have drawn some moments more slowly. Window frames, buttons, the pointer and letter shapes are approximations, since the System file and Chicago font are not included. Sound comes from the game’s own four-tone waves.</p>`;
+ <p class="note">The original 68000 code of StuntCopter 1.2 runs in a small simulated Macintosh with no Apple ROM or System file. The game paces itself on the Mac’s 60 ticks a second; a 1986 Mac may have drawn some moments more slowly. Window frames, buttons, the pointer and letter shapes are approximations, since the System file and Chicago font are not included. Sound comes from the game’s own waveforms, played through a simulated Sound Driver.</p>`;
  host.replaceChildren(root);
  const q=s=>root.querySelector(s),canvas=q('canvas'),bar=q('.macBar'),status=q('.macStatus'),pointer=q('.macPointer');
  const targets=q('.macTargets'),soundBtn=q('.macSound');
