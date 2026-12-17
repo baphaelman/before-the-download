@@ -981,7 +981,7 @@
     "head": "metadata/shelf-air.html",
     "headline": "Over the Air",
     "description": "Programs that came through the television and the radio: a Christmas greeting hidden in BBC Ceefax and two programs sharing one track of a Dutch radio CD.",
-    "card": "share/shelf-finds-3223265f59b1.png"
+    "card": "share/shelf-air-7f7ca19499ef.png"
   },
   {
     "path": "/air/bubbles/",
@@ -989,7 +989,7 @@
     "head": "metadata/shelf-air-bubbles.html",
     "headline": "Bubbles on BBC1",
     "description": "A Christmas toast for the BBC Micro was hiding on Ceefax page 710. See the original pages and watch the recovered greeting.",
-    "card": "share/shelf-finds-bubbles-c421d0ac8b29.png"
+    "card": "share/shelf-air-bubbles-325d99a519ca.png"
   },
   {
     "path": "/air/stereo/",
@@ -997,7 +997,7 @@
     "head": "metadata/shelf-air-stereo.html",
     "headline": "A program in each ear",
     "description": "Hear two introductions at once on a Dutch CD from 1988. Separate the channels, then run the maths lesson on the left or bingo on the right.",
-    "card": "share/shelf-finds-stereo-2b8621bcbb0b.png"
+    "card": "share/shelf-air-stereo-1105e2cd5e41.png"
   },
   {
     "path": "/cards/",
@@ -1005,7 +1005,7 @@
     "head": "metadata/shelf-cards.html",
     "headline": "Punch Cards",
     "description": "Not every program ran on a computer. A Brother knitting machine read this card one row of holes at a time.",
-    "card": "share/shelf-finds-flower-01f14a86e555.png"
+    "card": "share/shelf-cards-66978619255f.png"
   },
   {
     "path": "/cards/flower/",
@@ -1013,7 +1013,7 @@
     "head": "metadata/shelf-cards-flower.html",
     "headline": "Who told the flower to turn red?",
     "description": "The 373 holes in a Brother knitting card tell the machine which needles to use. One star in the margin is a message for the person knitting.",
-    "card": "share/shelf-finds-flower-01f14a86e555.png"
+    "card": "share/shelf-cards-flower-db52e38aaf09.png"
   },
   {
     "path": "/stories/",
@@ -1021,7 +1021,7 @@
     "head": "metadata/shelf-stories.html",
     "headline": "Stories",
     "description": "Stories that cross the museum’s rooms: programs that printed and knitted, adverts that carried software, a reader’s own disk, and how much fits on one record.",
-    "card": "share/shelf-finds-3223265f59b1.png"
+    "card": "share/shelf-stories-2bb844b78157.png"
   },
   {
     "path": "/stories/analog/",
@@ -1029,7 +1029,7 @@
     "head": "metadata/shelf-stories-analog.html",
     "headline": "Back into the analog world",
     "description": "Programs that ended on paper, in envelopes and in wool: a dress pattern from a 1978 record, posters from magazine strips and a knitted flower.",
-    "card": "share/shelf-records-f302090b22f7.png"
+    "card": "share/shelf-stories-analog-7123704a18c8.png"
   },
   {
     "path": "/stories/adverts/",
@@ -1037,7 +1037,7 @@
     "head": "metadata/shelf-stories-adverts.html",
     "headline": "Who paid for the page?",
     "description": "Most printed programs in this museum came inside adverts for the reader that scanned them. The pages say so themselves.",
-    "card": "share/shelf-sources-d9d1bd5698a4.png"
+    "card": "share/shelf-stories-adverts-ade3ae8a9b39.png"
   },
   {
     "path": "/stories/readers/",
@@ -1045,7 +1045,7 @@
     "head": "metadata/shelf-stories-readers.html",
     "headline": "Somebody really did this",
     "description": "A 1980s reader’s floppy holding programs from magazine strips, and BBC Ceefax pages saved on a home video tape.",
-    "card": "share/shelf-finds-disk-fd458f9e2a59.png"
+    "card": "share/shelf-stories-readers-531d70c47f36.png"
   },
   {
     "path": "/stories/sharing/",
@@ -1053,6 +1053,6 @@
     "head": "metadata/shelf-stories-sharing.html",
     "headline": "How much fits on one thing?",
     "description": "Two programs on one stereo track, two computers on one record, three games on two strips, and one game spread over two months.",
-    "card": "share/shelf-finds-stereo-2b8621bcbb0b.png"
+    "card": "share/shelf-stories-sharing-38eb70e03cd7.png"
   }
 ]

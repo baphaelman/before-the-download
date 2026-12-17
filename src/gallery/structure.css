@@ -25,6 +25,8 @@
 .storyFigure img{width:100%;aspect-ratio:.78;object-fit:cover;object-position:50% 0;background:#ece3cc;box-shadow:1px 2px 4px #361e1333}
 .storyFigure span{font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#9d301d}
 .storyFigure:is(:hover,:focus-visible) span{text-decoration:underline}
+.storyFigure img.whole{aspect-ratio:auto;object-fit:contain;background:none}
+.storyObjects:has(>.storyFigure:only-child){grid-template-columns:minmax(0,.7fr)}
 .storyFigure.contrast img{outline:3px solid var(--rust);outline-offset:-3px}
 .storyShelf{grid-area:shelf;margin-top:clamp(28px,2.6vw,42px)}
 .storyShelf h3{font:600 clamp(17px,1.42vw,23px)/1.18 var(--sans);letter-spacing:-.038em;margin:0 0 16px}

@@ -246,12 +246,12 @@ function route(explicit=false){
   const parts=storylines.filter(s=>s.ids.includes(r.id));
   if(parts.length){
    const line=document.createElement('p');line.className='partOf';
-   line.append(parts.length>1?'Part of the stories ':'Part of the story ');
+   line.append(parts.length>1?'Part of the stories: ':'Part of the story: ');
    parts.forEach((s,i)=>{
     const a=document.createElement('a');a.href='#stories/'+s.slug;a.textContent=s.title;
     if(i)line.append(i===parts.length-1?' and ':', ');line.append(a)
    });
-   line.append('.');$('facts').append(line)
+   $('facts').append(line)
   }
   $('facts').append(author);
   if(r.id==='bongo-bash'){
