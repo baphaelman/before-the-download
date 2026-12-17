@@ -1,4 +1,4 @@
-import {local,bytes,escape as esc,download} from '../settings';
+import {local,bytes,escape as esc,download,readingStarted} from '../settings';
 import {icon} from '../icons';
 import {detokenize} from '../interpreter/index.js';
 import {Apple,hz,makeDisk,type Parts,type DiskFile} from './computer';
@@ -70,7 +70,7 @@ export function playMachine(r:any,files:DiskFile[],focus:boolean){
   root.innerHTML=`<div class="booting"><div class="monitorText"><div class="bootMessage">
    <p>The strip is ready. Start the Apple II using system files from the Apple II mirror${r.id==='demo'?' and three listing pages from the Internet Archive':''}.</p>
    <button class="cta" type="button">Read &amp; run</button></div></div></div>`;
-  root.querySelector('button')!.onclick=()=>{focus=true;void begin()}
+  root.querySelector('button')!.onclick=ev=>{readingStarted(ev);focus=true;void begin()}
  }else void begin();
  return {dispose(){dead=true;task.abort();session?.dispose();closeListing?.()}}
 }

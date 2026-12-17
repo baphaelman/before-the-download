@@ -189,6 +189,14 @@ const headings:Record<string,string>={
 };
 let previous='',returnTo='library',y=0,lastViewed='',serial=0;
 let trigger:HTMLElement|null=null;
+// The program on screen, so a start button pressed on a shared link plays
+// the same opening as a click from inside the site.
+let opened:{r:any,alt:boolean}|null=null;
+window.addEventListener('medium-read',()=>{
+ const film=$('objectFilm') as HTMLDialogElement|null;
+ if(!opened||$('record').hidden||document.body.dataset.program!==opened.r.id||film?.open)return;
+ handleObject(opened.r,opened.alt).finish()
+});
 history.scrollRestoration='manual';
 const rooms=Array.from(document.querySelectorAll<HTMLElement>('[data-room]'));
 const part=(room:string,slug:string)=>document.querySelector<HTMLElement>('#'+room+' [data-slug="'+slug+'"]');
@@ -215,7 +223,7 @@ function route(explicit=false){
  previous=path;
  window.dispatchEvent(new Event('gallery-leave'));fold();
  for(const d of document.querySelectorAll<HTMLDialogElement>('dialog[open]'))d.close();
- stopSource();dispose();three?.leave();ink?.leave();
+ stopSource();dispose();three?.leave();ink?.leave();opened=null;
  const pane=root==='exhibits'?'home':root;
  document.body.classList.toggle('subpage',pane!=='home');
  document.body.dataset.program=r?.id||'';showOnly(pane);
@@ -236,7 +244,7 @@ function route(explicit=false){
  if(r){
   lastViewed=r.id;
   const alt=strip==='reprint'&&['sound-of-pascal','red2blue'].includes(r.id);
-  const film=explicit?handleObject(r,alt):undefined;
+  const film=explicit?handleObject(r,alt):undefined;opened={r,alt};
   record(r,explicit,r.id==='grand-prix'&&strip==='2'?1:0,returnTo,alt?1:0);
   if(r.id==='sound-of-pascal')otherStrip();
   const author=document.createElement('p');author.className='makerLink';

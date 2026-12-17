@@ -1,4 +1,4 @@
-import {$,set,show,bytes,local,escape as e} from '../settings';
+import {$,set,show,bytes,local,escape as e,readingStarted} from '../settings';
 import {printInfo} from '../print/sources';
 import {noteGraph} from '../museum/notes';
 import {icon} from '../icons';
@@ -25,7 +25,7 @@ export function pascalPlayer(host:HTMLElement,r:any,onPhoto:(file:File)=>Promise
    <button id="openPascal" class="secondary">Choose saved image</button>
   </details></section>`;
   const picker=$('pascalInput') as HTMLInputElement;
-  $('readPascal').onclick=request;
+  $('readPascal').onclick=ev=>{readingStarted(ev);request()};
   $('openPascal').onclick=()=>picker.click();
   picker.onchange=()=>{const f=picker.files?.[0];if(f)void accept(f,true);picker.value=''}
  }

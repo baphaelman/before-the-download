@@ -399,9 +399,12 @@ summary:hover{color:var(--blue)}
 .plateWindow{position:relative;border-radius:8px;overflow:hidden;background:#ece8dc;border:1px solid #cfcbbb}
 .plateStage{height:var(--plate-height);width:100%;position:relative;isolation:isolate;display:flex;justify-content:center;align-items:center;gap:5%;container-type:size;padding:13px 20px;overflow:hidden}
 .plateStage:before{position:absolute;content:"";inset:0;background:radial-gradient(#8a7e693b .8px,transparent .9px) 0 0 / 7px 7px;z-index:-1}
-.plateWindow.pending:after{content:"";position:absolute;left:0;right:0;height:2px;top:0;background:#ff6330;box-shadow:0 2px 8px #ff562583;pointer-events:none;z-index:4;animation:paperPass .95s ease-in-out}
-.plateWindow.pending:after{animation-iteration-count:infinite}
-@keyframes paperPass{0%{top:0}100%{top:100%}}
+.stripReading{display:none;position:absolute;pointer-events:none;z-index:2}
+.plateWindow.pending .stripReading{display:block}
+.stripReading i{position:absolute;opacity:0;outline:1.5px solid #ff6330;outline-offset:1px;background:#ff63301c}
+.stripReading b{position:absolute;left:-18%;right:-18%;top:0;height:2px;margin-top:-1px;background:#ff6330;box-shadow:0 0 7px 1px #ff562583}
+.stripReading i[data-turn="90"] b,.stripReading i[data-turn="270"] b{left:0;top:-18%;bottom:-18%;right:auto;width:2px;height:auto;margin:0 0 0 -1px}
+@media(prefers-reduced-motion:reduce){.stripReading i{opacity:1}.stripReading b{display:none}}
 .plateStage .sheet{width:min(94cqh,98cqw);flex:0 0 auto;max-width:none;position:relative;padding:min(3cqh,3cqw);overflow:hidden}
 .plateStage .sheet .coverTitle{font-size:17cqw}
 .plateStage .printCode{position:relative}

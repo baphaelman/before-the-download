@@ -1,4 +1,4 @@
-import {data,escape as esc,$,local,entries} from '../settings';
+import {data,escape as esc,$,local,entries,readingStarted} from '../settings';
 import {fileBands,focusPoint,issueKey,join,letterPin,stripColor} from '../magazine/passage';
 import {icon} from '../icons';
 import {printInfo,refs,fetchPrinting,stored,localPages,ownPage} from './sources';
@@ -8,6 +8,45 @@ export function pagesOf(r:any){
  return localPages(r)?.length || refs(r).length || 1
 }
 export const external=(r:any)=>!!printInfo(r)&&!printInfo(r).embedded&&!localPages(r);
+// While a page is still on its way from the archive, the preview shows the
+// reader passing along this program's strips one at a time, as the opening
+// does. Without measured strips it stays still.
+const tidy=new WeakMap<HTMLElement,()=>void>();
+function stripMarks(host:HTMLElement,img:HTMLImageElement,page:any){
+ const boxes:number[][]=page?.boxes||[];
+ if(!boxes.length)return;
+ const layer=document.createElement('div');layer.className='stripReading';layer.setAttribute('aria-hidden','true');
+ for(const [j,[x,y,w,h]] of boxes.entries()){
+  const turn=page.key==='magazine-3'?270:page.rotations?.[j]||0;
+  const mark=document.createElement('i');
+  mark.dataset.turn=String(turn);
+  Object.assign(mark.style,{left:x*100+'%',top:y*100+'%',width:w*100+'%',height:h*100+'%'});
+  mark.append(document.createElement('b'));layer.append(mark)
+ }
+ img.after(layer);
+ const fit=()=>{
+  const nw=img.naturalWidth,nh=img.naturalHeight,cw=img.clientWidth,ch=img.clientHeight;
+  if(!nw||!nh||!cw||!ch)return;
+  const scale=Math.min(cw/nw,ch/nh),dw=nw*scale,dh=nh*scale;
+  Object.assign(layer.style,{left:img.offsetLeft+(cw-dw)/2+'px',top:img.offsetTop+(ch-dh)/2+'px',width:dw+'px',height:dh+'px'})
+ };
+ const watch=new ResizeObserver(fit);watch.observe(img);
+ img.addEventListener('load',fit);fit();
+ tidy.set(host,()=>watch.disconnect())
+}
+function paceStrips(host:HTMLElement,loading:boolean){
+ const marks=Array.from(host.querySelectorAll<HTMLElement>('.stripReading i'));
+ for(const m of marks)for(const a of m.getAnimations({subtree:true}))a.cancel();
+ if(!loading||!marks.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const slot=1150,n=marks.length,end=1/n;
+ marks.forEach((mark,j)=>{
+  const timing={duration:slot*n,delay:slot*j,iterations:Infinity};
+  mark.animate([{opacity:0,offset:0},{opacity:1,offset:end*.08},{opacity:1,offset:end*.92},{opacity:0,offset:end},{opacity:0,offset:1}],timing);
+  const turn=Number(mark.dataset.turn),side=turn===90||turn===270?'left':'top',back=turn===180||turn===270;
+  const from=back?'100%':'0%',to=back?'0%':'100%';
+  mark.querySelector('b')!.animate([{[side]:from,offset:0,easing:'ease-in-out'},{[side]:to,offset:end*.92},{[side]:to,offset:1}],timing)
+ })
+}
 const graphic=(url:string,alt:string)=>{
  const img=new Image();img.referrerPolicy='no-referrer';img.decoding='async';img.alt=alt;
  img.src=url;img.draggable=false;return img
@@ -193,7 +232,7 @@ export function mountSource(root:HTMLElement,r:any,opts:{direct?:boolean,printin
   opts.pageChanged?.(current?i:-1,pending,current?.original,message);
   for(const el of mounts){
    el.querySelector('.plateNote')!.textContent=caption();
-   el.querySelector('.plateWindow')?.classList.toggle('pending',loading);
+   el.querySelector('.plateWindow')?.classList.toggle('pending',loading);paceStrips(el,loading);
    const load=el.querySelector<HTMLButtonElement>('.pullSheet');if(load){load.disabled=loading;load.textContent=loading?'Reading…':message?'Retry':runnable?'Read & run':'Show page'}
   }
  }
@@ -282,6 +321,7 @@ export function mountSource(root:HTMLElement,r:any,opts:{direct?:boolean,printin
   const slider=host.querySelector('input')!;
   const old=host.contains(document.activeElement)?(document.activeElement as HTMLElement)?.getAttribute('aria-label'):null;
 
+  tidy.get(host)?.();tidy.delete(host);
   stage.replaceChildren();sample.replaceChildren();tabs.replaceChildren();
   const rules=current?.drawn?[['page','Full strip'+(current.strips.length>1?'s':'')],['strip','Detail']]:current?.isCover?[['page','Cover'],['strip','Barcode']]:[['page','Original'],['clean','Cleaned'],['strip','Barcode']];
   if(!current){tabs.innerHTML='<strong class="smallLabel">Printed source</strong>'}
@@ -315,9 +355,12 @@ export function mountSource(root:HTMLElement,r:any,opts:{direct?:boolean,printin
       '<p>'+esc(info?.name||'Scan unavailable')+'</p><small>'+esc(hintSource(r,i))+'</small></div>';
     if(info){
       const act=button(loading?'Reading…':runnable?'Read &amp; run':'Show page',()=>load(i),'cta pullSheet');
+      act.onclick=ev=>{if(runnable&&!message)readingStarted(ev);void load(i)};
       if(!big)act.id='readArchive';act.disabled=loading;
       stage.firstElementChild!.append(act)
     }
+    const page=stage.querySelector<HTMLImageElement>('.paperPlaceholder.withPage img');
+    if(page)stripMarks(host,page,refs(r)[i])
   }else{
    if(mode==='strip'&&choice){
     const shell=document.createElement('div');shell.className='largeRoll';shell.style.aspectRatio=String(choice.ratio);
@@ -387,11 +430,12 @@ export function mountSource(root:HTMLElement,r:any,opts:{direct?:boolean,printin
      im.onclick=zoom;im.style.cursor='zoom-in'
     }
   }
+  paceStrips(host,loading);
   move(host);
   if(old)Array.from(host.querySelectorAll<HTMLElement>('button[aria-label]')).find(b=>b.getAttribute('aria-label')===old)?.focus({preventScroll:true})
  }
  shell(root,false);sync();
- closing=()=>{dead=true;abort?.abort();if(expanded)modal.close()};
+ closing=()=>{dead=true;abort?.abort();for(const el of mounts)tidy.get(el)?.();if(expanded)modal.close()};
  if(!initial&&(printInfo(r)?.embedded||opts.direct&&external(r)))void load(i);
  return {
   load,

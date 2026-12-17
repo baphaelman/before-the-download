@@ -1,4 +1,4 @@
-import {$,data,bytes,local,escape as e,show,set} from '../settings';
+import {$,data,bytes,local,escape as e,show,set,readingStarted} from '../settings';
 import {icon} from '../icons';
 import {readDisk,readRecording,dataSound,byteAt} from './read.js';
 import tapes from '../../catalog/tapes.json';
@@ -129,7 +129,7 @@ export function mountTape(r:any,direct:boolean,launch:(file:Uint8Array)=>Promise
    void run(new Uint8Array(await file.arrayBuffer()))
   }
  }
- select.onclick=()=>void run(personal?bytes(personal.zip):undefined);
+ select.onclick=ev=>{if(!started&&select.textContent!=='Retry')readingStarted(ev);void run(personal?bytes(personal.zip):undefined)};
  if(personal||direct)select.click();
  return ()=>{disposed=true;request?.abort();clear()}
 }

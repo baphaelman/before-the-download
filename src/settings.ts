@@ -3,6 +3,10 @@ export const data=(window as any).galleryCatalog;
 export const entries=data.entries as any[];
 export const local=data.local;
 export const $=(id:string)=>document.getElementById(id)!;
+// A visitor's own click on a player's start button (Read & run, Load & run,
+// Read & play) plays the same opening as arriving from inside the site:
+// the strips read one by one, or the tape turning. Scripted clicks don't.
+export const readingStarted=(e?:Event)=>{if(e?.isTrusted)window.dispatchEvent(new Event('medium-read'))};
 export const show=(id:string,vis:boolean)=>$(id).hidden=!vis;
 export const set=(id:string,text:string)=>$(id).textContent=text;
 export const escape=(t:string='')=>String(t).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]!));
