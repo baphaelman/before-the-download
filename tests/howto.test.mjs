@@ -13,10 +13,10 @@ test('every program has a How to use it list, and nothing else does',()=>{
 });
 test('steps are short plain sentences with balanced key caps',()=>{
  for(const [id,steps] of Object.entries(howto)){
-  assert.ok(Array.isArray(steps)&&steps.length>=2&&steps.length<=7,id+': 2 to 7 steps');
+  assert.ok(Array.isArray(steps)&&steps.length>=1&&steps.length<=3,id+': 1 to 3 short lines');
   for(const s of steps){
    assert.equal(typeof s,'string',id);
-   assert.ok(s.trim()===s&&s.length>10&&s.length<420,id+': '+s.slice(0,40));
+   assert.ok(s.trim()===s&&s.length>10&&s.length<=220,id+': '+s.slice(0,40));
    assert.equal((s.match(/\[\[/g)||[]).length,(s.match(/\]\]/g)||[]).length,id+': '+s);
    assert.ok(!/\n/.test(s),id+': one line per step');
    // AZERTY keyboards: the site never asks for [ ] or / as a key
@@ -29,6 +29,6 @@ test('the editor’s layout: two-space JSON with a final newline',()=>{
 });
 test('key caps become <kbd>, everything else is escaped',()=>{
  assert.equal(stepHTML('Press [[Return]] & <go>'),'Press <kbd>Return</kbd> &amp; &lt;go&gt;');
- assert.match(howToHTML(['One [[*]]','Two']),/^<section class="howTo"[^>]*><h2 id="howToTitle">How to use it<\/h2><ol><li>One <kbd>\*<\/kbd><\/li><li>Two<\/li><\/ol><\/section>$/);
+ assert.match(howToHTML(['One [[*]]','Two']),/^<section class="howTo"[^>]*><h2 id="howToTitle">How to use<\/h2><ul><li>One <kbd>\*<\/kbd><\/li><li>Two<\/li><\/ul><\/section>$/);
  assert.equal(howToHTML(undefined),'');
 });

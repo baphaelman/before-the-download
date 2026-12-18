@@ -3527,17 +3527,12 @@ footer svg{width:34px;height:auto}
  .storyRow .bylines{grid-template-columns:1fr}
  .storyRow .bylines a:before{display:none}
 }
-/* How to use it: beside the player (under the printed source), above the screen on phones. */
+/* How to use: compact basic instructions directly above the player screen, visible while interacting. */
 #howTo:empty{display:none}
-/* The printed source and the steps form one column. It stays in view beside a long player (like the plate alone did) when it fits the window. */
-.sourceColumn:has(#howTo:not(:empty)){display:block;min-width:0}
-.sourceColumn:has(#howTo:not(:empty)) .plate{position:relative;top:auto}
-@media(min-width:761px){.sourceColumn.fits:has(#howTo:not(:empty)){position:sticky;top:18px;align-self:start}}
-.howTo{margin-top:clamp(22px,2.2vw,34px);border-top:3px double var(--ink);padding-top:14px}
-.howTo h2{font:400 clamp(24px,2.1vw,30px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 12px}
-.howTo ol{list-style:none;counter-reset:step;margin:0;padding:0}
-.howTo li{counter-increment:step;display:grid;grid-template-columns:1.9em minmax(0,1fr);gap:0 6px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.45;color:var(--ink)}
-.howTo li:first-child{border-top:0;padding-top:2px}
-.howTo li::before{content:counter(step);font:500 13px/1.75 var(--mono);color:var(--rust)}
-.howTo kbd{font:500 .82em/1 var(--mono);display:inline-block;padding:3px 5px 2px;margin:0 1px;border:1px solid #a9a292;border-bottom-width:2px;border-radius:4px;background:#fffdf7;color:var(--ink);white-space:nowrap;vertical-align:.06em}
-@media(max-width:700px){.howTo{margin-top:18px}.howTo li{font-size:15.5px}}
+.howTo{margin:0 0 14px;padding:10px 14px 11px;border:1px solid var(--line);border-left:3px solid var(--rust);border-radius:4px;background:#faf6ec}
+.howTo h2{font:600 11px/1 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--rust);margin:0 0 6px}
+.howTo ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.howTo li{display:block;font-size:14.5px;line-height:1.5;color:var(--ink)}
+.howTo li+li{padding-top:4px;border-top:1px solid #211c1412}
+.howTo kbd{font:500 .82em/1 var(--mono);display:inline-block;padding:2px 5px;margin:0 1px;border:1px solid #a9a292;border-bottom-width:2px;border-radius:4px;background:#fffdf7;color:var(--ink);white-space:nowrap;vertical-align:.04em}
+@media(max-width:700px){.howTo{margin-bottom:12px;padding:9px 12px 10px}.howTo li{font-size:14px}}
