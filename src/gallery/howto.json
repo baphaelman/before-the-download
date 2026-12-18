@@ -503,7 +503,7 @@
   ],
   "sound-of-pascal": [
     "Press Read & play. The four music strips are read from the October page, and the program’s window opens.",
-    "Choose a piece with the buttons above the window, or open the window’s File menu, as on a 1986 Mac: Play Music is a seven-second tune for one voice; Crab Canon has two voices.",
+    "Choose a piece with the buttons under the window, or open the window’s File menu, as on a 1986 Mac: Play Music is a seven-second tune for one voice; Crab Canon has two voices.",
     "Listen for the canon turning back on itself at 24 seconds. The notes scroll by under the window; click them, or use the arrow keys, to jump to a moment.",
     "Quit in the File menu closes the program; Reopen program brings it back."
   ],
@@ -512,7 +512,7 @@
     "Type a starting number, such as 5, and press [[Return]]. It sets the sequence of problems.",
     "Type [[0]] and [[Return]] to begin, or a number from 1 to 4 first to change a setting: the operation, the range of numbers, how close an estimate must be, and the time limit (100 is about three seconds; 0 is unlimited).",
     "Type each answer before time runs out and press [[Return]]. Backspace erases a digit.",
-    "At the end, [[C]] continues, [[N]] changes the drill and [[S]] shows your score, each with [[Return]]."
+    "At the end, [[C]] continues, [[N]] changes the drill and [[S]] stops and shows your score, each with [[Return]]."
   ],
   "spinner-demo1": [
     "Press Read & run on the printed page above. A message spins around the edges of the screen like a theater marquee.",
@@ -527,7 +527,7 @@
   "starwatch": [
     "Press Read & run on the printed page above. Choose from the menu with a letter.",
     "[[B]] draws the constellations: press [[Return]] to step from one to the next, or [[Esc]] to go back to the menu.",
-    "[[C]] is a quiz on the constellations; [[D]] follows Halley’s Comet across the sky."
+    "[[C]] is a quiz on the constellations; [[D]] follows Halley’s Comet across the sky; [[E]] quits."
   ],
   "stuntcopter": [
     "StuntCopter starts by itself on the Mac screen. Click BEGIN, or press [[B]] to move the pointer onto it and [[Space]] to click.",
