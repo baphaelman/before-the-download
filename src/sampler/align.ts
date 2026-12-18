@@ -29,5 +29,9 @@ export async function dataStrip(id:string,file:Blob,g:Grid|undefined=calibration
   }
  }
  ctx.putImageData(aligned,0,0);
- const uri=c.toDataURL('image/webp',.95);c.width=c.height=1;return uri
+ // Encode asynchronously: a synchronous encode would freeze the reader's line.
+ const blob=await new Promise<Blob|null>(done=>c.toBlob(done,'image/webp',.95));
+ c.width=c.height=1;
+ if(!blob)return null;
+ return await new Promise<string>((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(String(r.result));r.onerror=reject;r.readAsDataURL(blob)})
 }

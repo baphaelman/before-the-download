@@ -42,9 +42,10 @@ function paceStrips(host:HTMLElement,loading:boolean){
  marks.forEach((mark,j)=>{
   const timing={duration:slot*n,delay:slot*j,iterations:Infinity};
   mark.animate([{opacity:0,offset:0},{opacity:1,offset:end*.08},{opacity:1,offset:end*.92},{opacity:0,offset:end},{opacity:0,offset:1}],timing);
-  const turn=Number(mark.dataset.turn),side=turn===90||turn===270?'left':'top',back=turn===180||turn===270;
-  const from=back?'100%':'0%',to=back?'0%':'100%';
-  mark.querySelector('b')!.animate([{[side]:from,offset:0,easing:'ease-in-out'},{[side]:to,offset:end*.92},{[side]:to,offset:1}],timing)
+  // Transform only, so the line keeps its pace while the page is being decoded.
+  const turn=Number(mark.dataset.turn),axis=turn===90||turn===270?'X':'Y',back=turn===180||turn===270;
+  const at=(p:string)=>'translate'+axis+'('+p+')',from=at(back?'100%':'0%'),to=at(back?'0%':'100%');
+  mark.querySelector('b')!.animate([{transform:from,offset:0,easing:'ease-in-out'},{transform:to,offset:end*.92},{transform:to,offset:1}],timing)
  })
 }
 const graphic=(url:string,alt:string)=>{

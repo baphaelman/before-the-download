@@ -73,8 +73,11 @@ summary:hover{color:var(--blue)}
 .stripReading{display:none;position:absolute;pointer-events:none;z-index:2}
 .plateWindow.pending .stripReading{display:block}
 .stripReading i{position:absolute;opacity:0;outline:1.5px solid #ff6330;outline-offset:1px;background:#ff63301c}
-.stripReading b{position:absolute;left:-18%;right:-18%;top:0;height:2px;margin-top:-1px;background:#ff6330;box-shadow:0 0 7px 1px #ff562583}
-.stripReading i[data-turn="90"] b,.stripReading i[data-turn="270"] b{left:0;top:-18%;bottom:-18%;right:auto;width:2px;height:auto;margin:0 0 0 -1px}
+/* The line's box spans the strip and slides by transform, so the browser moves it even while the page is busy. */
+.stripReading b{position:absolute;left:-18%;right:-18%;top:0;height:100%;will-change:transform}
+.stripReading b::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;margin-top:-1px;background:#ff6330;box-shadow:0 0 7px 1px #ff562583}
+.stripReading i[data-turn="90"] b,.stripReading i[data-turn="270"] b{left:0;top:-18%;bottom:-18%;right:auto;width:100%;height:auto}
+.stripReading i[data-turn="90"] b::before,.stripReading i[data-turn="270"] b::before{top:0;bottom:0;right:auto;width:2px;height:auto;margin:0 0 0 -1px}
 @media(prefers-reduced-motion:reduce){.stripReading i{opacity:1}.stripReading b{display:none}}
 .plateStage .sheet{width:min(94cqh,98cqw);flex:0 0 auto;max-width:none;position:relative;padding:min(3cqh,3cqw);overflow:hidden}
 .plateStage .sheet .coverTitle{font-size:17cqw}

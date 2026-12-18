@@ -79,6 +79,10 @@ const part=(first,last)=>layout.slice(layout.indexOf(first),layout.indexOf(last,
 const player=part('<section id="record"','<section id="extras"').replace('class="page exhibitPage"','class="page exhibitPage" data-room');
 const dialogs=part('<dialog id="visitorNote"','<script type="application/json"');
 const ink=part('<section class="howgrid"','  <div class="essays">');
+// The anthology page decoder runs in a worker, so readings never freeze the page.
+const readerCode=(await build({entryPoints:['src/print/decode-worker.mjs'],bundle:true,target:'es2022',platform:'browser',format:'iife',write:false,minify:true,legalComments:'none'})).outputFiles[0].text;
+const readerJS='/reader/decode-'+hash(readerCode).slice(0,12)+'.js';
+siteData.decoder=readerJS;
 const built=await build({entryPoints:[app+'main.ts'],bundle:true,target:'es2022',platform:'browser',format:'iife',write:false,minify:true,legalComments:'none'});
 const code='window.galleryCatalog='+safeJSON(siteData)+';\n'+built.outputFiles[0].text;
 const js='/gallery-'+hash(code).slice(0,12)+'.js';
@@ -106,7 +110,7 @@ const manifest=object(app+'photos.json');
 for(const [,key] of html.matchAll(/data-photo-src="([^"]+)"/g))if(!manifest[key])throw Error('Missing source '+key);
 const dirs=new Set(routes.map(r=>r.route));
 for(const r of siteData.entries)if(!dirs.has('item/'+r.id))throw Error('Missing route '+r.id);
-for(const [path,body] of [[js,code],[cssPath,css],[bbcJS,bbcCode],['/bbc/LICENSE.txt',file('node_modules/jsbeeb/LICENSE')],...images]){
+for(const [path,body] of [[js,code],[cssPath,css],[bbcJS,bbcCode],[readerJS,readerCode],['/bbc/LICENSE.txt',file('node_modules/jsbeeb/LICENSE')],...images]){
  folder(dirname(docs+path.slice(1)));
  writeFileSync(docs+path.slice(1),body)
 }

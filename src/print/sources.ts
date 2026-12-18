@@ -2,7 +2,7 @@ import index from '../../catalog/locations.json';
 import sampler from '../../catalog/sampler-pages.json';
 import {entries,local,bytes,sha} from '../settings';
 import {fetchVerified} from '../sampler/archive';
-import {renderMagazine} from './decode.mjs';
+import {renderMagazine,magazinePicture,photoPicture} from './decoder';
 import {dataStrip} from '../sampler/align';
 import {lessonPage,gridsForLesson,isLesson,recoverLesson} from '../lessons/index';
 import {calibration,recover,basicImage} from '../sampler/index';
@@ -60,11 +60,11 @@ async function linkedRenders(key:string,linked?:Linked){
  return extra
 }
 async function magazineSheet(bytes:Uint8Array,s:any,linked?:Linked){
- const page=await renderMagazine(bytes,s);
+ const {page,picture}=await magazinePicture(bytes,s);
  // Keep the page legible even when the optical reading fails. Never
  // release a partial set or sample a resized canvas or compressed preview.
  const programs=supportsPage(s.key)?await linkedRenders(s.key,linked).then(extra=>recoverMagazine(s.key,page,entries,extra)).catch(()=>null):null;
- return {...processPage(grayCanvas(page)),programs}
+ return {...(picture??processPage(grayCanvas(page))),programs}
 }
 function grayCanvas({width,height,image}:{width:number,height:number,image:Uint8ClampedArray}){
  const c=document.createElement('canvas');c.width=width;c.height=height;
@@ -105,7 +105,7 @@ export async function ownPage(r:any,file:Blob,i:number,calibrated=false){
   const item=await pageView(r,i,ref,photo);
   item.source='Your magazine PDF';remember(r,item);return item
  }
- const photo=processPage(await jpegSheet(file));
+ const photo=await sheet(file);
  const strips=calibrated?await alignedStrips(r.id,file):[];
  const item={...photo,boxes:ref?.boxes||r.pageRefs?.[i]?.area||[],strips,rotations:ref?.rotations||[],index:i,source:'Your page image',url:r.printings?.[i]?.url||r.url,isOwner:true};
  remember(r,item);return item
@@ -199,8 +199,10 @@ export async function previewPrinting(r:any,signal:AbortSignal,key?:string,fullS
  const uri=card.toDataURL('image/jpeg',.93);card.width=card.height=1;
  return uri
 }
+// The photograph and cleaned copy are drawn in the page worker when it can.
+const sheet=async(file:Blob)=>await photoPicture(file)??processPage(await jpegSheet(file));
 async function archivePicture(file:Blob){
- const picture=processPage(await jpegSheet(file));
+ const picture=await sheet(file);
  // Keep the archive JPEG for enlargement. Only the cleaned image uses a small canvas.
  picture.original=await new Promise<string>((resolve,reject)=>{
   const reader=new FileReader();
@@ -244,7 +246,7 @@ export async function fetchPrinting(r:any,n:number,signal:AbortSignal){
    if(info.embedded&&(body.length!==info.length||await sha(body)!==info.sha256))throw Error('Different local page.');
    if(info.source==='sampler'||info.iiif){
     const file=new Blob([body],{type:'image/jpeg'});
-    photo={...info.iiif?await archivePicture(file):processPage(await jpegSheet(file)),file};
+    photo={...info.iiif?await archivePicture(file):await sheet(file),file};
    }else photo=await magazineSheet(body,info,needsLinked(r,info.key)?async name=>{
     const page=ranges.get(name)??await fetchVerified({...pages[name],source:'magazine',key:name},signal);
     retain(name,page);return page
