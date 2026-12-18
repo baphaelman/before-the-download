@@ -440,7 +440,7 @@
     "Press Read & run on the printed page above. The disk types the program in from its printed listing as it starts; this takes about ten seconds.",
     "At the ] prompt, type RUN and press [[Return]].",
     "Answer with numbers and [[Return]]: the loan (try 100000), the yearly interest as a decimal (.12), the years (30) and the monthly payment (1028.61).",
-    "Type an extra amount to pay each month (try 100) and press [[Return]], then choose [[1]] to see how much sooner the loan is paid off and how much interest it saves."
+    "Type an extra amount to pay each month (try 100) and press [[Return]]. Choose [[1]] for the monthly table, [[2]] for another calculation or [[3]] to end."
   ],
   "pyramid": [
     "Press Read & run on the printed page above. Wait while the computer calculates the angles: it takes a moment.",
@@ -591,7 +591,7 @@
   ],
   "tiny-typer": [
     "Press Read & run on the printed page above. Type a line of text and press [[Return]]: it goes into your document.",
-    "A line with a single letter is a command: [[F]] files (saves) the document, [[L]] loads one, [[T]] types (prints) it and [[?]] lists all the commands. Each needs [[Return]].",
+    "A line with a single letter is a command: [[F]] files (saves) the document, [[L]] loads one, [[T]] types (prints) it, [[?]] lists all commands and [[.]] quits. Each needs [[Return]].",
     "Files are saved on this program’s disk. Printing goes to the paper preview: press Paper under the screen."
   ],
   "tornado": [
@@ -633,7 +633,7 @@
   ],
   "word-search": [
     "Press Read & run on the printed page above, then type on the Apple II screen (on a phone, tap the screen first).",
-    "Answer the setup questions, each with [[Return]]: the width of the paper (try 80), [[Y]] or [[N]] for an answer key, then the grid’s width and rows (try 12 and 12) and the most words to hide (try 3).",
+    "Answer the setup questions: the width of the paper (try 80) and [[Return]], then press [[Y]] or [[N]] for an answer key (no Return), then the grid’s width, rows (try 12 and 12) and the most words to hide (try 3), each with [[Return]].",
     "Type a title, then the words one at a time, each with [[Return]]. A period on its own ends the list.",
     "Type how many copies to print and press [[Return]], then press a key for each printout. Press Paper under the screen to see the puzzle."
   ]
