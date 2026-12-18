@@ -290,11 +290,19 @@ function ownFile(r:any){
  <p id="fileMessage" role="status"></p></details>`
 }
 export const pennants={id:'pennants',platform:'Apple II',category:'Example',title:'Paper Pennants',author:'Paper Programs',description:'Type a word and watch a short BASIC program turn it into a string of flags.',source:'2026',printings:[{publication:'Original example',printed:'2026'}]};
+// The source column (printed page and How to use it) stays in view while the player scrolls, when it fits the window.
+let fitting:ResizeObserver|undefined;
+function keepInView(){
+ const column=document.querySelector<HTMLElement>('#record .sourceColumn');
+ if(!column||fitting)return;
+ const fit=()=>{column.classList.toggle('fits',column.offsetHeight+36<=innerHeight)};
+ fitting=new ResizeObserver(fit);fitting.observe(column);addEventListener('resize',fit);fit()
+}
 let generation=0;
 export function record(r:any,direct=false,firstStrip=0,back='library',printing=0){
  const token=++generation,live=()=>token===generation&&!$('record').hidden;
  $('programHeader').innerHTML=head(r,back,printing);$('facts').innerHTML=credits(r);openExhibit(r);
- $('howTo').innerHTML=howToHTML(data.howto?.[r.id]);
+ $('howTo').innerHTML=howToHTML(data.howto?.[r.id]);keepInView();
  show('play',false);show('work',true);
  const canPlay=supports(r)&&!inPlayer(r);
  const start=(focus=false)=>{
