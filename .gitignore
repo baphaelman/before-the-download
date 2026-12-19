@@ -16,3 +16,6 @@ private/
 *.pdf
 
 !music/track.mp3
+# The one approved disk image: Mad Menus alone on a floppy, for Infinite Mac.
+!archive/mad-menus.dsk
+!docs/disks/mad-menus.dsk

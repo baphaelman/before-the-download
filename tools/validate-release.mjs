@@ -48,14 +48,18 @@ for(const [k,v] of Object.entries(embedded.files)){
 }
 assert.equal(hash(readFileSync('archive/Switch.ras')),'3bcda6182cdf5cd8acda3e0372e25ca8f25840faadaaa7fb53d45a7afb09cef4');
 const privateAsset=/data:image\/(?:jpeg|webp)|\.dsk["']|\/Users\/|\.codex\/|session-0[1-9]|@@[A-Z]+@@|paperprograms-curator-|museum-work\/|file:\/\/\//;
-for(const name of assets)assert(!privateAsset.test(read('docs/'+name).replaceAll(diskURL,'')),name);
+// The one disk image this site hosts: Mad Menus alone on a floppy, for Infinite Mac.
+const floppy='/disks/mad-menus.dsk',approved=s=>s.replaceAll(diskURL,'').replaceAll(floppy,'');
+assert.deepEqual(readdirSync('docs/disks'),['mad-menus.dsk']);
+assert.equal(hash(readFileSync('docs'+floppy)),'2ca31dca43e42b9b9bb354c863fcfb298177a0e5f3f3c6b3972d421c806bf95f');
+for(const name of assets)assert(!privateAsset.test(approved(read('docs/'+name))),name);
 const domain=read('docs/CNAME').trim();
 assert.equal(domain,'beforethedownload.org');
 const routes=json('assets/brand/paths.json'),paths=new Set();
 for(const r of routes){
  assert(!paths.has(r.path));paths.add(r.path);
  const html=read('docs'+r.path+'index.html');
- assert(!privateAsset.test(html.replaceAll(diskURL,'')),r.path);
+ assert(!privateAsset.test(approved(html)),r.path);
  assert(html.includes('<script src="/'+js+'" defer></script>'));
  assert(html.includes('href="/'+css+'"'));
  assert(html.includes('rel="canonical" href="https://'+domain+r.path+'"'));

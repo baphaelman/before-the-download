@@ -66,6 +66,11 @@ for(const [name,digest] of Object.entries(object('src/gallery/finds-media.json')
  if(hash(bytes)!==digest)throw Error('New finds excerpt mismatch '+name);
  images.set('/art/finds/'+name,bytes)
 }
+// Mad Menus can also run on a whole old Mac at Infinite Mac. Visitors drag in this
+// floppy image: an empty HFS disk with only the program printed on the strip, no Apple software.
+const floppy=readFileSync('archive/mad-menus.dsk');
+if(hash(floppy)!=='2ca31dca43e42b9b9bb354c863fcfb298177a0e5f3f3c6b3972d421c806bf95f')throw Error('Mad Menus floppy mismatch');
+images.set('/disks/mad-menus.dsk',floppy);
 siteData.notices.push(['BASICODE · Rob Hagemans',file('vendor/basicode/LICENSE')]);
 // Bubbles runs on jsbeeb, built into its own bundle that loads only when a visitor presses Watch Bubbles.
 siteData.notices.push(['jsbeeb 3.4.0 · Matt Godbolt and contributors','jsbeeb, a BBC Micro emulator, by Matt Godbolt and contributors.\nSource: https://github.com/mattgodbolt/jsbeeb (version 3.4.0)\n\nLicensed under the GNU General Public License, version 3 or later. The full text is at https://beforethedownload.org/bbc/LICENSE.txt.\n\nThe BBC Micro bundle in /bbc/ is compiled from jsbeeb 3.4.0 by tools/bbc.mjs in this site\u2019s public source. It compiles the 6502 instructions ahead of time and leaves out the WebAssembly video drain. The bundle is distributed under the same license.\n\nThe BBC\u2019s operating system and BASIC ROMs are not covered by this license and are not part of this site. Your browser fetches them from bbc.xania.org/roms/ when you press Watch Bubbles.']);
