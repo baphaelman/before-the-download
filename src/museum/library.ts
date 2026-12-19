@@ -232,7 +232,24 @@ function archive(r:any){
  const sw=r.id==='switch';
  return `<section id="macGuest" aria-label="Original Macintosh program"></section>
   <div class="archiveTrail"><p>${nibbleMac.includes(r.id)?'The program runs from the bytes printed on the strips. The printed page is for comparison.':r.id==='mad-menus'?'The program runs from the bytes printed on the strip. The printed page is for comparison.':r.id==='stuntcopter'?'The program runs from the preserved copy of the printed edition. The printed pages are for comparison.':'The program runs from the preserved file. The magazine scan is for comparison.'}</p>
-  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter',...nibbleMac].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}${r.id==='mad-menus'?link(repo+'/blob/main/archive/README.md#mad-menus--macintosh','Where each byte comes from'):''}</div>${nibbleMac.includes(r.id)?'<p class="note">Nibble Mac printed it from the Boston Computer Society’s Software Exchange Library. If you hold rights in this program, write to <a href="mailto:hello@beforethedownload.org">hello@beforethedownload.org</a>.</p>':''}</div>${r.id==='stuntcopter'?installments():''}`;
+  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter',...nibbleMac].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}${r.id==='mad-menus'?link(repo+'/blob/main/archive/README.md#mad-menus--macintosh','Where each byte comes from'):''}</div>${nibbleMac.includes(r.id)?'<p class="note">Nibble Mac printed it from the Boston Computer Society’s Software Exchange Library. If you hold rights in this program, write to <a href="mailto:hello@beforethedownload.org">hello@beforethedownload.org</a>.</p>':''}</div>${r.id==='stuntcopter'?installments():''}${r.id==='mad-menus'?oldMac():''}`;
+}
+// Mad Menus asks its reader to change its words with ResEdit. A plain link to a
+// whole old Mac at Infinite Mac (no embed) and the program alone on a floppy image.
+function oldMac(){
+ return `<article class="printingStory oldMac" aria-labelledby="oldMacTitle">
+  <h2 id="oldMacTitle">Pass it on, on an old Mac</h2>
+  <p>To change the words, the program tells you to “Use RESEDIT and CUT the current TEXT resource.” You can do just that on a whole Macintosh in your browser at Infinite Mac, Mihai Parparita’s site.</p>
+  <div class="actions">${link('https://infinitemac.org/run?disk=System+6.0.2&machine=Mac+Plus+%28Snow%29&infinite_hd=true','Open a Mac Plus at Infinite Mac')}<a href="/disks/mad-menus.dsk" download>Mad Menus floppy · 400 KB ${icon('down')}</a></div>
+  <ol>
+   <li>When the Mac’s desktop appears, drag the floppy file onto its screen, or choose More… › Load File… below the screen.</li>
+   <li>Open the Mad Menus disk, then Mad Menus. On this later system it leaves smudges on the screen when it ends. They’re harmless.</li>
+   <li>Open Infinite HD › Developer › ResEdit › ResEdit. In its Open window, click Drive until Mad Menus shows, and open it.</li>
+   <li>Open TEXT, then −32768. Select all, type your own memo, then Save and Quit.</li>
+   <li>Open Mad Menus again. The menus now pull down your words.</li>
+  </ol>
+  <p class="note">That Mac runs System 6.0.2 from 1988 with ResEdit 2.1.3 from 1994, the oldest ResEdit Infinite Mac has. The floppy holds only Mad Menus, made from the bytes on the strip. Nothing is kept when you close the tab.</p>
+ </article>`
 }
 // StuntCopter reached readers in two issues. Show both printed pages.
 function installments(){

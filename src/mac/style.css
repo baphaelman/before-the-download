@@ -93,3 +93,6 @@
 .installmentPages img{display:block;width:100%;height:auto}
 .installmentPages figcaption{display:grid;gap:2px;margin-top:8px;font-size:14px}
 .installmentPages figcaption b{font-weight:600}
+.oldMac{margin-top:28px;border-top:1px solid var(--line);padding-top:6px}
+.oldMac .actions{display:flex;flex-wrap:wrap;gap:8px 20px;margin:4px 0 14px}
+.oldMac ol{max-width:65ch;margin:0 0 12px;padding-left:1.4em;display:grid;gap:6px}
