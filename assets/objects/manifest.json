@@ -488,5 +488,15 @@
     "width": 480,
     "height": 631,
     "image": "c8889340509ea8e9613b7980f7eede09c4e5f6b997c6d4d02c270fc0db1b9d79"
+  },
+  "cvg36-cover": {
+    "width": 466,
+    "height": 640,
+    "image": "4130efd35748e04a0adce6412c8944065c0b0b94f032d4748b915c39f5afc24d"
+  },
+  "cvg36-11": {
+    "width": 466,
+    "height": 640,
+    "image": "85c7eb07e410012f25ac4da323477047bc4d8d74d7bc1f9254ce65c8e40405dc"
   }
 }

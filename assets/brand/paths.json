@@ -64,6 +64,14 @@
     "card": "share/shelf-contribute-89e740dcba24.png"
   },
   {
+    "path": "/originals/",
+    "route": "originals",
+    "head": "metadata/shelf-originals.html",
+    "headline": "Looking for originals",
+    "description": "A Thompson Twins game came on a flexi disc stuck to a 1984 magazine. The game survives as other people’s copies. Help us find a recording of the disc itself.",
+    "card": "share/shelf-originals-b6eea923190b.png"
+  },
+  {
     "path": "/how-it-works/",
     "route": "how",
     "head": "metadata/shelf-how-it-works.html",
