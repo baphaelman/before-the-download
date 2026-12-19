@@ -43,7 +43,7 @@ const siteData={
  picks:object('catalog/picks.json'),
  facsimiles,
  entries:readdirSync('catalog/editions').filter(n=>n.endsWith('.json')).sort().map(n=>object('catalog/editions/'+n)),
- files:Object.fromEntries(['switch','masterguess','red2blue','mad-menus','stuntcopter'].map(id=>[id,object('archive/'+id+'.json')])),
+ files:Object.fromEntries(['switch','masterguess','red2blue','mad-menus','stuntcopter','solitaire','world-clock','push','explorer'].map(id=>[id,object('archive/'+id+'.json')])),
  notices:licenses.concat([['cpu6502 and Apple2js',file('vendor/cpu6502/LICENSE')],['Mozilla PDF.js · JBIG2',file('vendor/jbig2/LICENSE')],['JPEG 2000',file('vendor/JPEG2000-LICENSE')]])
 };
 siteData.introductions=object('src/gallery/introductions.json');

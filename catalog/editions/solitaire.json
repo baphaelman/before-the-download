@@ -1,0 +1,34 @@
+{
+  "id": "solitaire",
+  "title": "Solitaire",
+  "platform": "Macintosh",
+  "category": "Game",
+  "source": "Nibble Mac · May/June 1986",
+  "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up",
+  "author": "Ron Aldrich",
+  "credit": "Boston Computer Society Software Exchange Library",
+  "status": "archive",
+  "permission": "exchange-library",
+  "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+  "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+  "description": "Klondike solitaire with a deck to click through and cards to drag between seven piles. Ron Aldrich dated version 1.0 on 3 May 1984, about three months after the Macintosh went on sale.",
+  "trial": "All four printed strips read and pass their checks. The file matches the copy on the Boston Computer Society’s Games 3 disk except for 42 bytes the system reserves for itself. Its original 68000 code dealt, turned and moved cards in our tests.",
+  "programHashes": [
+    "ab5e360ef4a86fe295ba0bffe5fc6eace2e23f2a0eb8f78b37b335bc54b4d1ba"
+  ],
+  "printings": [
+    {
+      "publication": "Nibble Mac",
+      "printed": "May–June 1986",
+      "page": "Archive leaf 17",
+      "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1984,
+    "label": "Program date"
+  },
+  "dateNote": "The program’s own string reads “Solitaire Version 1.0 (3 May 1984)”, and “By Ron Aldrich”.",
+  "engine": "mac68k",
+  "hint": "Click the deck to turn cards over and drag cards between the piles. Hold Space and use the arrow keys to drag from the keyboard."
+}

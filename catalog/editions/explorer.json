@@ -1,0 +1,31 @@
+{
+  "id": "explorer",
+  "title": "Explorer",
+  "platform": "Macintosh",
+  "category": "Utility",
+  "source": "Nibble Mac · May/June 1986",
+  "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n20/mode/1up",
+  "author": "Jim Goodnow II",
+  "credit": "Boston Computer Society Software Exchange Library",
+  "status": "archive",
+  "permission": "exchange-library",
+  "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+  "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+  "description": "A desk accessory that shows any part of the Mac’s memory, as hexadecimal bytes or as text, sixteen lines at a time.",
+  "trial": "Both printed strips read and pass their checks. The file matches the copy on the Boston Computer Society’s Desk Accessories 1 disk byte for byte, a disk found after the print was read. The original code opened its window, took addresses and scrolled in our tests.",
+  "programHashes": [
+    "2bcb6cfa429491f21748e5b1004fde5063a64301301c234736bc0f8467223cf8"
+  ],
+  "printings": [
+    {
+      "publication": "Nibble Mac",
+      "printed": "May–June 1986",
+      "page": "Archive leaf 20",
+      "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n20/mode/1up"
+    }
+  ],
+  "creditNote": "The accessory’s opening screen reads “Explorer”, “Jim Goodnow II”, “using Aztec C” and “Manx Software Systems Inc.”",
+  "diskMatch": true,
+  "engine": "mac68k",
+  "hint": "Type a start address in lowercase hex and press Return, or scroll. Explorer’s own menu switches between hexadecimal and text."
+}

@@ -127,6 +127,10 @@
     "Type a whole number up to 9 digits (no commas) and press [[Return]].",
     "Choose [[A]] add, [[S]] subtract, [[M]] multiply, [[D]] divide, [[C]] clear or [[Q]] quit ([[Return]]), then type the second number."
   ],
+  "explorer": [
+    "Type a start address in lowercase hex (0–9, a–f), then [[Return]]. Other keys beep, as on the original.",
+    "Scroll with the scroll bar (arrow keys move the pointer, [[Space]] clicks). [[M]] then [[→]] opens Explorer’s menu: Hexadecimal or Ascii."
+  ],
   "fastermind": [
     "Press any key, then guess the 4-digit code using digits 1–9 (repeats allowed) and [[Return]].",
     "BLACK = right digit and place; WHITE = right digit, wrong place. You get 8 guesses."
@@ -274,6 +278,10 @@
     "Wait ~10 s while the disk types the program in, then type RUN and press [[Return]].",
     "Enter loan (100000), rate (.12), years (30), payment (1028.61) and extra monthly amount (100), each with [[Return]]; [[1]] lists payments, [[2]] repeats, [[3]] quits."
   ],
+  "push": [
+    "Just watch: the little man pushes the whole screen off to the right.",
+    "Restart brings your screen back."
+  ],
   "pyramid": [
     "Wait a moment for READY, then press [[Return]] to spin. Use Pause and Speed under the screen."
   ],
@@ -309,6 +317,10 @@
   "softball-stats": [
     "Press [[4]] to create a team (enter team and player names with [[Return]], [[Y]] to confirm, blank name to finish).",
     "Enter game stats from the menu, and print averages to slot 1 (read them in Paper under the screen)."
+  ],
+  "solitaire": [
+    "Click the deck to turn cards, and drag cards between piles. From the keyboard, the arrow keys move the pointer and holding [[Space]] holds the mouse button.",
+    "[[M]] opens the menus (arrows, [[Return]], [[Esc]])."
   ],
   "sound-of-pascal": [
     "Click Play Music (7 s) or Crab Canon (48 s, reverses at 24 s) under the window, or use the File menu.",
@@ -392,5 +404,9 @@
   "word-search": [
     "Enter paper width (80, [[Return]]), [[Y]]/[[N]] for answer key (no Return), width, rows (12, 12), max words (3), title and words ([[Return]] each; [[.]] ends list).",
     "Enter copy count ([[Return]]), press a key for each printout, and open Paper under the screen."
+  ],
+  "world-clock": [
+    "Nothing to press: World Clock opens at the bottom of the screen and redraws itself every 30 seconds.",
+    "Its close box closes it; the Apple menu opens it again ([[M]], [[↓]], [[Return]])."
   ]
 }

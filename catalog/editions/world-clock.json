@@ -1,0 +1,35 @@
+{
+  "id": "world-clock",
+  "title": "World Clock",
+  "platform": "Macintosh",
+  "category": "Utility",
+  "source": "Nibble Mac · May/June 1986",
+  "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up",
+  "author": null,
+  "credit": "Boston Computer Society Software Exchange Library",
+  "status": "archive",
+  "permission": "exchange-library",
+  "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+  "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+  "description": "A desk accessory that shows the time in Tokyo, Cupertino, Boston, London and Paris in one thin window at the bottom of the screen.",
+  "trial": "The printed strip reads and passes its checks, and the file matches the copy on the Boston Computer Society’s Desk Accessories 2 disk byte for byte. Its original code opened its window and showed the five times in our tests.",
+  "programHashes": [
+    "a9033513037ec055b4397253d3771288b291d8b0c7ea966544e3726d8e8fae05"
+  ],
+  "printings": [
+    {
+      "publication": "Nibble Mac",
+      "printed": "May–June 1986",
+      "page": "Archive leaf 15",
+      "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Routine copyright"
+  },
+  "creditNote": "The accessory names no author. A line in its code reads “DoTimeString and Stufit Copyright (c) 1985 - Putnam Associates, Alderley Edge”, for two of its routines.",
+  "diskMatch": true,
+  "engine": "mac68k",
+  "hint": "World Clock opens by itself at the bottom of the screen. Its close box closes it; the Apple menu opens it again."
+}

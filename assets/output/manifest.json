@@ -1075,5 +1075,45 @@
     "width": 280,
     "height": 192,
     "pixels": "d152a0da7bda178c1c999698b5cd4b604e5f519d5e87bf36d09004d38816bee9"
+  },
+  "solitaire": {
+    "kind": "window",
+    "edition": "ab5e360ef4a86fe295ba0bffe5fc6eace2e23f2a0eb8f78b37b335bc54b4d1ba",
+    "image": "ef3e157a8f8ed909970637bc301cd0d54a365fa9f64b4f399bb3de0d552962a9",
+    "capture": "ef3e157a8f8ed909970637bc301cd0d54a365fa9f64b4f399bb3de0d552962a9",
+    "method": "The deal on opening, then two clicks on the deck",
+    "width": 512,
+    "height": 342,
+    "pixels": "ed2949763f51462e1e33e2b648f2889095ea4d3e6132933ab97bf7a253aa30bd"
+  },
+  "world-clock": {
+    "kind": "window",
+    "edition": "a9033513037ec055b4397253d3771288b291d8b0c7ea966544e3726d8e8fae05",
+    "image": "534487e64c1592e287cee99635646e0fc1e7806b5be8476468875b336973cb8a",
+    "capture": "534487e64c1592e287cee99635646e0fc1e7806b5be8476468875b336973cb8a",
+    "method": "The accessory as it opens, 2.5 seconds after the page",
+    "width": 512,
+    "height": 342,
+    "pixels": "56ff0573c18cea1c428ba9b1918f6285a0c2ccef292a5153a38cfb15dc95bbcf"
+  },
+  "push": {
+    "kind": "window",
+    "edition": "acff8497af52603f42aa5046bf87e96d99ff33a7e77ab2ea87268395a0b8b1c1",
+    "image": "cf17a05eaa5c576adccd12fe055216ed1ecc640cb020625007c941e29daab932",
+    "capture": "cf17a05eaa5c576adccd12fe055216ed1ecc640cb020625007c941e29daab932",
+    "method": "The accessory 4 seconds after it opens",
+    "width": 512,
+    "height": 342,
+    "pixels": "ccf1b24afb5b6ef0090ca08ffcd965e29aaf1f42e304bdeb54da6c5ff1ad6c20"
+  },
+  "explorer": {
+    "kind": "window",
+    "edition": "2bcb6cfa429491f21748e5b1004fde5063a64301301c234736bc0f8467223cf8",
+    "image": "9a6eeed45de6778ae9c55ff4cccf4789ec7d46e416c68c2460933824f7b79eee",
+    "capture": "9a6eeed45de6778ae9c55ff4cccf4789ec7d46e416c68c2460933824f7b79eee",
+    "method": "fa700 typed in the Start field, then Return",
+    "width": 512,
+    "height": 342,
+    "pixels": "0397c8fe4e427eab91ac67d3e642793dbde92db48381f623ce1c71c828d7567e"
   }
 }

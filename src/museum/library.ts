@@ -226,11 +226,13 @@ function sound(){
   <p class="note">The magazine supplied Pascal code to add to an earlier project. We run those listings in a reconstructed window and simulate the Macintosh sound hardware. The original menu played two pieces and let you quit.</p>
  </article>`
 }
+// Four programs from the Softstrip insert of Nibble Mac, May/June 1986.
+const nibbleMac=['solitaire','world-clock','push','explorer'];
 function archive(r:any){
  const sw=r.id==='switch';
  return `<section id="macGuest" aria-label="Original Macintosh program"></section>
-  <div class="archiveTrail"><p>${r.id==='mad-menus'?'The program runs from the bytes printed on the strip. The printed page is for comparison.':r.id==='stuntcopter'?'The program runs from the preserved copy of the printed edition. The printed pages are for comparison.':'The program runs from the preserved file. The magazine scan is for comparison.'}</p>
-  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter'].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}${r.id==='mad-menus'?link(repo+'/blob/main/archive/README.md#mad-menus--macintosh','Where each byte comes from'):''}</div></div>${r.id==='stuntcopter'?installments():''}`;
+  <div class="archiveTrail"><p>${nibbleMac.includes(r.id)?'The program runs from the bytes printed on the strips. The printed page is for comparison.':r.id==='mad-menus'?'The program runs from the bytes printed on the strip. The printed page is for comparison.':r.id==='stuntcopter'?'The program runs from the preserved copy of the printed edition. The printed pages are for comparison.':'The program runs from the preserved file. The magazine scan is for comparison.'}</p>
+  <div class="actions">${sw?link(repo+'/blob/main/archive/Switch.ras','Read the author’s source'):['mad-menus','stuntcopter',...nibbleMac].includes(r.id)?link(r.url,'See the printed page'):link(r.evidence,'Compare the disk source')}${r.id==='mad-menus'?link(repo+'/blob/main/archive/README.md#mad-menus--macintosh','Where each byte comes from'):''}</div>${nibbleMac.includes(r.id)?'<p class="note">Nibble Mac printed it from the Boston Computer Society’s Software Exchange Library. If you hold rights in this program, write to <a href="mailto:hello@beforethedownload.org">hello@beforethedownload.org</a>.</p>':''}</div>${r.id==='stuntcopter'?installments():''}`;
 }
 // StuntCopter reached readers in two issues. Show both printed pages.
 function installments(){

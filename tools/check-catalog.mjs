@@ -59,7 +59,10 @@ export function checkRecords(entries) {
     if (!['Game','Sound','Art','Utility','Learning','Other'].includes(r.category)) fail('Unknown category.');
     if (!['wait','trial','tested','music','archive'].includes(r.status)) fail('Unknown status.');
     if (r.status === 'archive') {
-      if (!['public-domain','redistributable'].includes(r.permission) || !text(r.notice) || !publicLink(r.evidence)) {
+      // exchange-library: distributed by a users' group library and printed in a
+      // magazine, with no notice in the file; shown with credits and an
+      // invitation to rights holders, on the curator's documented approval.
+      if (!['public-domain','redistributable','exchange-library'].includes(r.permission) || !text(r.notice) || !publicLink(r.evidence)) {
         fail('An archive file requires documented permission, a notice and a public evidence link.');
       }
     } else if (r.permission !== 'catalog') fail('Use catalog permission for metadata only.');
@@ -91,7 +94,7 @@ export function checkRecords(entries) {
     if ('engine' in r) {
       const apple=r.engine==='apple2'&&r.player&&r.medium!=='cassette';
       const mac=r.engine==='mac68k'&&r.status==='archive'&&r.platform==='Macintosh'&&
-        ['switch','masterguess','mad-menus','stuntcopter'].includes(r.id)&&text(r.hint)&&!r.player;
+        ['switch','masterguess','mad-menus','stuntcopter','solitaire','world-clock','push','explorer'].includes(r.id)&&text(r.hint)&&!r.player;
       if(!apple&&!mac&&!flexi)fail('Invalid emulator edition.');
     }
     if ('player' in r && (!['text','graphics','printer','music'].includes(r.player) ||

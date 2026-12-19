@@ -34,4 +34,17 @@ The 3,328-byte file is the print’s 128-byte MacBinary header followed by the 3
 
 The strips name StuntCopter 1.2 and a 28,800-byte file (this fork with its MacBinary header). Their readable bytes match this copy and not versions 1.0, 1.5, 1.6 or 2.0, the printed checksums of February’s strips 2 and 3 are the ones this copy predicts, and the March strips carry its HomeTown Software About box. Copies of “1.2” on 1990s CDs are a later UpTime Disk Monthly reissue with a different About box.
 
+## Solitaire, World Clock, Push and Explorer · Macintosh
+
+Four programs from the Softstrip insert of [Nibble Mac, May/June 1986](https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up), which introduced them as “seven entertaining programs from the Software Exchange Library of the Boston Computer Society.” Each record is the MacBinary file as printed, read from the strips; none of the files carries a notice. The museum shows and runs them with credits to their authors. If you hold rights in any of them, write to hello@beforethedownload.org.
+
+| File | Author, as the file credits it | Printed | Resource fork SHA-256 | Compared with |
+| --- | --- | --- | --- | --- |
+| [Solitaire](solitaire.json) | Ron Aldrich, version 1.0, 3 May 1984 | [Archive leaf 17](https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up), 4 strips | `ff0a81038386d5b18921fe06a0cf97ecb781f26de1e15ec6f74b74ce5ba2637a` | Boston Computer Society Games 3: the same except 42 bytes the system reserves (fork offsets 48–124) |
+| [World Clock](world-clock.json) | no author named; “DoTimeString and Stufit Copyright (c) 1985 - Putnam Associates, Alderley Edge” | [Archive leaf 15](https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up), 1 strip | `167926ecee31edf164883f65ba5b2639e079b33dfdbc253de4d2a2b79448e6bd` | Desk Accessories 2: byte for byte |
+| [Push](push.json) | Fons Rademakers, Nikhef, the Netherlands (C source dated 21 November 1985, printed on the same strips) | [Archive leaf 18](https://archive.org/details/nibble-mac-may-june-1986/page/n18/mode/1up), 5 strips | `e5fef51578a1e2934074b7ff53e22eeca412b2d71186b7487be0c1f4201c52e3` | Desk Accessories 2: byte for byte |
+| [Explorer](explorer.json) | Jim Goodnow II (its opening screen: “using Aztec C”, “Manx Software Systems Inc.”) | [Archive leaf 20](https://archive.org/details/nibble-mac-may-june-1986/page/n20/mode/1up), 2 strips | `ec04464e1930f6d50a16b9c3932ee7bd9738229126cc813038a7a81647a1ff10` | Desk Accessories 1: byte for byte |
+
+The Boston Computer Society disks are at [n-1.nl/mac/bcs](https://n-1.nl/mac/bcs/index.html). World Clock, Push and Explorer are desk accessories (DRVR resources); no Apple System file is included.
+
 [Report a correction or a rights concern](https://github.com/baphaelman/paper-programs/issues/new?template=rights.yml). Avoid sharing personal information in public reports.

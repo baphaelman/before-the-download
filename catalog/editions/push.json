@@ -1,0 +1,35 @@
+{
+  "id": "push",
+  "title": "Push",
+  "platform": "Macintosh",
+  "category": "Other",
+  "source": "Nibble Mac · May/June 1986",
+  "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n18/mode/1up",
+  "author": "Fons Rademakers",
+  "credit": "Boston Computer Society Software Exchange Library",
+  "status": "archive",
+  "permission": "exchange-library",
+  "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+  "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+  "description": "A desk accessory with no window and no menu: a little man walks in from the left and pushes the whole screen off to the right.",
+  "trial": "The five strips carry Push, its C source and a short make file. All three read, pass their checks and match the Boston Computer Society’s Desk Accessories 2 disk byte for byte. The original code pushed the screen in our tests.",
+  "programHashes": [
+    "acff8497af52603f42aa5046bf87e96d99ff33a7e77ab2ea87268395a0b8b1c1"
+  ],
+  "printings": [
+    {
+      "publication": "Nibble Mac",
+      "printed": "May–June 1986",
+      "page": "Archive leaf 18",
+      "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n18/mode/1up"
+    }
+  ],
+  "dated": {
+    "year": 1985,
+    "label": "Program date"
+  },
+  "dateNote": "The C source printed on the same strips gives “Fons Rademakers, Nikhef-h (Nat. Inst. for High Energy Physics), the Netherlands” and “Version: 21-nov-1985”.",
+  "diskMatch": true,
+  "engine": "mac68k",
+  "hint": "Nothing to do but watch. Restart brings the screen back, as the author advised."
+}

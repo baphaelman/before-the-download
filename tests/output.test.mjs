@@ -23,7 +23,7 @@ test('A published preview identifies a verified edition and its exact display by
    assert.equal(sha(data),item.pixels,id);
    assert(new Set(new Uint32Array(data.buffer,data.byteOffset,data.byteLength/4)).size>1,id);
    switch(item.kind){
-    case 'window':assert(['masterguess','red2blue','switch','sound-of-pascal','mad-menus','stuntcopter'].includes(id));break;
+    case 'window':assert(['masterguess','red2blue','switch','sound-of-pascal','mad-menus','stuntcopter','solitaire','world-clock','push','explorer'].includes(id));break;
     case 'notes':assert.equal(id,'home-on-range');break;
     case 'paper':assert(edition.player==='printer'||edition.medium==='flexi');break;
     case 'screen':assert(['music','text','graphics','printer'].includes(edition.player));break;

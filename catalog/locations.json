@@ -1922,6 +1922,24 @@
       "height": 6511,
       "jpeg": "https://archive.org/download/MacUser8703March1987/MacUser_8703_March_1987/page/n183.jpg",
       "length": 5128842
+    },
+    "nibble-16": {
+      "width": 1917,
+      "height": 2500,
+      "jpeg": "https://archive.org/download/nibble-mac-may-june-1986/1986-06_NibbleMac/page/n15_w1600.jpg",
+      "length": 741565
+    },
+    "nibble-19": {
+      "width": 1922,
+      "height": 2500,
+      "jpeg": "https://archive.org/download/nibble-mac-may-june-1986/1986-06_NibbleMac/page/n18_w1600.jpg",
+      "length": 897456
+    },
+    "nibble-21": {
+      "width": 1922,
+      "height": 2500,
+      "jpeg": "https://archive.org/download/nibble-mac-may-june-1986/1986-06_NibbleMac/page/n20_w1600.jpg",
+      "length": 596633
     }
   },
   "records": {
@@ -5063,6 +5081,146 @@
         ],
         "sequence": [
           6
+        ]
+      }
+    ],
+    "solitaire": [
+      {
+        "key": "nibble-18",
+        "boxes": [
+          [
+            0.406054,
+            0.0848,
+            0.100209,
+            0.8288
+          ],
+          [
+            0.299061,
+            0.0848,
+            0.100731,
+            0.8288
+          ],
+          [
+            0.191545,
+            0.0848,
+            0.100731,
+            0.8288
+          ],
+          [
+            0.085073,
+            0.0848,
+            0.098643,
+            0.8288
+          ]
+        ],
+        "rotations": [
+          180,
+          180,
+          180,
+          180
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "world-clock": [
+      {
+        "key": "nibble-16",
+        "boxes": [
+          [
+            0.084029,
+            0.1748,
+            0.092902,
+            0.5732
+          ]
+        ],
+        "rotations": [
+          180
+        ],
+        "sequence": [
+          1
+        ]
+      }
+    ],
+    "push": [
+      {
+        "key": "nibble-19",
+        "boxes": [
+          [
+            0.414888,
+            0.0776,
+            0.10203,
+            0.8336
+          ],
+          [
+            0.516918,
+            0.0776,
+            0.097866,
+            0.8336
+          ],
+          [
+            0.616346,
+            0.0776,
+            0.099948,
+            0.8336
+          ],
+          [
+            0.718376,
+            0.0776,
+            0.098907,
+            0.8336
+          ],
+          [
+            0.817283,
+            0.0776,
+            0.106715,
+            0.8336
+          ]
+        ],
+        "rotations": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "explorer": [
+      {
+        "key": "nibble-21",
+        "boxes": [
+          [
+            0.659032,
+            0.1296,
+            0.198334,
+            0.8384
+          ],
+          [
+            0.765226,
+            0.1296,
+            0.199375,
+            0.8384
+          ]
+        ],
+        "rotations": [
+          0,
+          0
+        ],
+        "sequence": [
+          1,
+          2
         ]
       }
     ]

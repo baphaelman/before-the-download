@@ -489,6 +489,21 @@
     "height": 631,
     "image": "c8889340509ea8e9613b7980f7eede09c4e5f6b997c6d4d02c270fc0db1b9d79"
   },
+  "nibble-16": {
+    "width": 480,
+    "height": 626,
+    "image": "ee215ba681e2eba5e93a9e0a5bd9233a52791754085a4d45fd757da05df91069"
+  },
+  "nibble-19": {
+    "width": 480,
+    "height": 624,
+    "image": "1ccc95df4916ffe3f3c7fa72069a8105f089fd4481afd952cb3a80d22d0f3ff8"
+  },
+  "nibble-21": {
+    "width": 480,
+    "height": 624,
+    "image": "65c03876279db9cef29aff17ff6cf68f88dc23f603cdd1fa751972d436fa7185"
+  },
   "cvg36-cover": {
     "width": 466,
     "height": 640,
