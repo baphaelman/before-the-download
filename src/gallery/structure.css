@@ -20,6 +20,10 @@
 .storyIndex small{font-size:15px;color:#5d584e}
 .storyIndex a:is(:hover,:focus-visible) b{color:var(--rust)}
 .storyEssay{grid-template-areas:"heading object" "copy object" "shelf shelf"}
+.storyEssay:has(>.findingSource){grid-template-areas:"heading object" "copy object" "shelf shelf" "source source"}
+/* Links inside a story's sentences stay in the line; only standalone links (lineLink) get their own row. */
+.storyWords :is(p,blockquote) a{display:inline;margin:0;min-height:0}
+.storyWords blockquote+p{margin-top:.82em}
 .storyObjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);align-self:start}
 .storyFigure{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
 .storyFigure img{width:100%;aspect-ratio:.78;object-fit:cover;object-position:50% 0;background:#ece3cc;box-shadow:1px 2px 4px #361e1333}
@@ -42,6 +46,7 @@
 @media(max-width:1060px){.storyRow .bylines{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.storyRow .bylines a:nth-child(3):before{display:none}}
 @media(max-width:770px){
  .storyEssay,.storyPart{display:flex;flex-direction:column}
+ .storyEssay>:is(.storyShelf,.storyPart){order:3}
  .storyObjects{max-width:555px;margin:22px 0 0;width:100%}
  .storyShelf .cardsRow{grid-template-columns:repeat(2,minmax(0,1fr))}
  .storyIndex a{grid-template-columns:2.4em minmax(0,1fr)}
