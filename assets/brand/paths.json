@@ -1102,5 +1102,13 @@
     "headline": "How much fits on one thing?",
     "description": "Two programs on one stereo track, two computers on one record, three games on two strips, and one game spread over two months.",
     "card": "share/shelf-stories-sharing-38eb70e03cd7.png"
+  },
+  {
+    "path": "/stories/soft/",
+    "route": "stories/soft",
+    "head": "metadata/shelf-stories-soft.html",
+    "headline": "When software was soft",
+    "description": "Hardware once meant pots and kettles. In 1958, software joined it in print. Then programs reached readers on records you could bend and strips of ink on paper.",
+    "card": "share/shelf-stories-soft-bc5ee07fb044.png"
   }
 ]
