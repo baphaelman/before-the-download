@@ -6,6 +6,7 @@ import {practiceDisk} from './drive.js';
 import {rebased} from '../magazine/index';
 import {font} from './display';
 import {bindKeys,pads} from './controls';
+import {touchPanel,wireTouch} from '../museum/touch-keys';
 import {guide} from './guide';
 import {Columns} from './columns';
 import {LocalLink,listening} from './link';
@@ -104,6 +105,8 @@ function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean
  let m:Apple,raf=0,last=0,nextKey=0,queued:number[]=[],tornDown=false,starting=true;
  let lastPaper='',lastText='',lastGuide='',handoff=false;
  const mainKeys=['Space','Return','Esc','⌫'];
+ // A touch screen gets this program's own keys instead of the two rows above.
+ const phone=touchPanel(id);
  root.innerHTML=`<section class="machine" aria-label="Apple II player">
  <div class="monitorText"><div class="appleDisplay">
   <canvas id="picture" width="${wide?560:280}" height="192" role="img" aria-label="${esc(r.title)} on the Apple II" aria-describedby="appleTextOut"></canvas>
@@ -118,9 +121,9 @@ function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean
  ${printer?`<div class="printerTools"><div class="tabs" role="group" aria-label="Display">
  <button id="monitor" aria-pressed="true">Screen</button><button id="paper" aria-pressed="false" disabled>Paper</button></div>
  <button id="paperZoom" class="quiet" disabled>Enlarge</button><button id="savePaper" class="quiet" disabled>Save printout ${icon('down')}</button></div>`:''}
- ${pads(id)}
+ ${phone||`${pads(id)}
  <div class="guestKeys"><label for="line" class="typeHere">Type on screen</label>
- ${mainKeys.map(k=>`<button type="button" class="secondary" data-key="${k}" aria-label="${k==='⌫'?'Backspace':k}">${k}</button>`).join('')}</div>
+ ${mainKeys.map(k=>`<button type="button" class="secondary" data-key="${k}" aria-label="${k==='⌫'?'Backspace':k}">${k}</button>`).join('')}</div>`}
  <div class="drawActions">
  <button class="secondary" id="freeze">Pause</button>
  <label>Speed<select id="pace" aria-label="Apple II speed">${[.5,1,2,4,8,16].map(n=>`<option value="${n}" ${n===1?'selected':''}>${n}×</option>`).join('')}</select></label>
@@ -141,6 +144,7 @@ function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean
  const sheet=get('paperOutput'),pace=get('pace') as HTMLSelectElement;
  const sound=button('toneSwitch'),freeze=button('freeze');
  const keys=bindKeys(root,id,()=>m,send,()=>{if(r.player==='music'&&!muted&&!speech.enabled)void toggle()});
+ wireTouch(root.querySelector('.machine')!,id,()=>input);
  async function toggle(){
   if(busy||tornDown)return;
   busy=true;

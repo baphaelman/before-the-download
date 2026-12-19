@@ -5,6 +5,7 @@ import {rebased} from '../magazine/index';
 import {Apple,hz,makeDisk,type Parts,type DiskFile} from './computer';
 import {font} from './display';
 import {partyLine} from './link';
+import {touchPanel,touchScreen,wireTouch} from '../museum/touch-keys';
 
 // Tele-Psych needs two Apples: the friend's runs the printed program, the
 // guest's only shows a terminal. Both run here, joined by the slot 2 stand-in
@@ -25,7 +26,10 @@ function hint(side:number,line:number,greeted:boolean){
  return 'You are the friend. At AGAIN?, Y starts a typed reply, .1 to .7 sends a stock reply, NAME sets the guest’s name. Ctrl+X clears the line.'
 }
 
+// Tele-Psych is all typing. On a touch screen a tap on either screen, or the
+// Keyboard button, opens the phone keyboard; the key buttons never do.
 export function mountParty(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean){
+ const phone=touchPanel(r.id),touch=touchScreen();
  root.innerHTML=`<section class="machine party" aria-label="Two Apple II computers">
  <div class="partyScreens">${sides.map((s,i)=>`<figure class="partySide" data-side="${i}">
   <figcaption><strong>${s.name}</strong><span>${s.role}</span></figcaption>
@@ -36,8 +40,8 @@ export function mountParty(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,f
   </div></div></figure>`).join('')}</div>
  <div class="machineStatus"><span class="driveStatus" role="status"></span><span class="partyTab">Tab switches screens</span></div>
  <p id="keyMode" class="controlsHelp" role="status"></p>
- <div class="guestKeys"><span class="typeHere">Type on either screen</span>
- ${[['Return','Return'],['⌫','Backspace'],['Ctrl+X','Clear line']].map(([k,l])=>`<button type="button" class="secondary" data-key="${k}" aria-label="${l}">${k}</button>`).join('')}</div>
+ ${phone||`<div class="guestKeys"><span class="typeHere">Type on either screen</span>
+ ${[['Return','Return'],['⌫','Backspace'],['Ctrl+X','Clear line']].map(([k,l])=>`<button type="button" class="secondary" data-key="${k}" aria-label="${l}">${k}</button>`).join('')}</div>`}
  <div class="drawActions"><button class="secondary" id="freeze">Pause</button>
  <button class="secondary" id="runAgain">${icon('reset')} Restart</button></div>
  <p class="note">The two computers talk through virtual modem cards in slot 2, at the original 300 baud. Both run here, without placing a call. Hayes’s own modem firmware isn’t ours to share, so a stand-in of ours does its job: it starts with the call already connected and the guest’s Apple in terminal mode, where the article’s setup leaves them.</p>
@@ -64,11 +68,13 @@ export function mountParty(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,f
   freeze.textContent='Pause';for(const c of curtains)c.hidden=false;
   if(focus&&matchMedia('(pointer:fine)').matches)select(active)
  }
- function select(i:number){
+ function select(i:number,type=true){
   active=i;
   figures.forEach((f,j)=>f.classList.toggle('active',j===i));
-  inputs[i].focus({preventScroll:true})
+  if(type)inputs[i].focus({preventScroll:true})
  }
+ // On a touch screen, move the typing to the other screen only if the phone keyboard is already open.
+ const keep=()=>!touch||inputs.includes(document.activeElement as HTMLInputElement)
  function send(i:number,text:string){
   if(starting||gone)return;
   if(paused)pause();
@@ -101,12 +107,17 @@ export function mountParty(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,f
   input.onpaste=e=>{e.preventDefault();send(i,e.clipboardData?.getData('text/plain')??'')}
  });
  for(const b of root.querySelectorAll<HTMLButtonElement>('button[data-key]'))
-  b.onclick=()=>{key(active,b.dataset.key!);inputs[active].focus({preventScroll:true})};
+  b.onclick=()=>{
+   const k=b.dataset.key!;
+   if(k==='Tab'){select(1-active,keep());return}
+   key(active,k);if(keep())inputs[active].focus({preventScroll:true})
+  };
+ wireTouch(root.querySelector('.machine')!,r.id,()=>inputs[active]);
  function pause(){
   paused=!paused;freeze.textContent=paused?'Resume':'Pause';last=0
  }
- freeze.onclick=()=>{pause();inputs[active].focus({preventScroll:true})};
- q<HTMLButtonElement>('#runAgain').onclick=()=>{start();select(active)};
+ freeze.onclick=()=>{pause();if(keep())inputs[active].focus({preventScroll:true})};
+ q<HTMLButtonElement>('#runAgain').onclick=()=>{start();select(active,keep())};
  q<HTMLButtonElement>('#listing').onclick=()=>download('tele-psych.txt',
   new TextEncoder().encode(files.filter(f=>f.type===2).map(f=>f.name+'\n'+detokenize(rebased(f.data))).join('\n\n')+'\n'),'text/plain');
  // A key goes on the latch once the previous one has been read.

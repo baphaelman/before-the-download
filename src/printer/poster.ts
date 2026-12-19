@@ -122,7 +122,7 @@ export function startPoster(r:any,input:Uint8Array,focus:boolean){
    message=field.value='';echoing=returnRequested=false;
    form.onsubmit=event=>{
     event.preventDefault();
-    if(!field.value.trim()){set('keyMode','Enter a message before pressing Return.');field.focus({preventScroll:true});return}
+    if(!field.value.trim()){set('keyMode','Enter a message before pressing Return.');if(fine)field.focus({preventScroll:true});return}
     returnRequested=true;relay()
    };
    if(fine)field.focus({preventScroll:true});

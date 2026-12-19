@@ -3,6 +3,7 @@ import {detokenize} from '../interpreter/index.js';
 import type {DiskFile} from './computer';
 import {download} from '../settings';
 import {icon} from '../icons';
+import {touchPanel,touchScreen,wireTouch} from '../museum/touch-keys';
 
 // The suite expects a ProDOS volume and an 80-column text card. Its
 // scratch records last only until this document reloads.
@@ -37,6 +38,8 @@ function guide(d:Directory){
 export function playDirectory(r:any,files:DiskFile[],focus:boolean){
  const root=document.getElementById('panel')!;
  let guest=new Directory(files,disk),paper=false,error='';
+ // A touch screen gets the Keyboard button and the suite's control keys instead.
+ const phone=touchPanel(r.id),touch=touchScreen();
  root.innerHTML=`<section class="machine directory" aria-label="Apple II telephone directory">
  <div class="monitorText"><div class="appleDisplay">
   <pre id="console" style="font-size:2.01cqw;letter-spacing:0;text-align:left;padding-left:1.2cqw" aria-label="80-column display"></pre>
@@ -48,9 +51,9 @@ export function playDirectory(r:any,files:DiskFile[],focus:boolean){
  <div class="printerTools"><div class="tabs" role="group" aria-label="Display">
  <button id="monitor" aria-pressed="true">Screen</button><button id="paper" aria-pressed="false" disabled>Paper</button></div>
  <button id="paperZoom" class="quiet" disabled>Enlarge</button><button id="savePaper" class="quiet" disabled>Save printout ${icon('down')}</button></div>
- <div class="guestPad" role="group" aria-label="Program keys">${buttons(['←','↑','↓','→','Ctrl I','Ctrl A','Ctrl P'])}</div>
- <div class="guestKeys"><label for="line" class="typeHere">Type on screen</label>
- ${buttons(['Return','Esc','⌫'])}<button class="secondary" id="runAgain">${icon('reset')} Restart</button></div>
+ ${phone||`<div class="guestPad" role="group" aria-label="Program keys">${buttons(['←','↑','↓','→','Ctrl I','Ctrl A','Ctrl P'])}</div>`}
+ <div class="guestKeys">${phone?'':`<label for="line" class="typeHere">Type on screen</label>
+ ${buttons(['Return','Esc','⌫'])}`}<button class="secondary" id="runAgain">${icon('reset')} Restart</button></div>
  <p class="note diskNote">Use fictional contacts. Restart keeps the directory. Reloading clears it. Open Apple shortcuts use plain letters here. No calls are placed.</p>
  <details class="transcript"><summary>Read screen as text</summary><pre id="appleTextOut"></pre></details>
  <div class="afterScreen"><button class="quiet" id="listing">Save readable listing ${icon('down')}</button></div>
@@ -58,7 +61,7 @@ export function playDirectory(r:any,files:DiskFile[],focus:boolean){
  const get=(id:string)=>root.querySelector<HTMLElement>('#'+id)!;
  const button=(id:string)=>get(id) as HTMLButtonElement;
  const input=get('line') as HTMLInputElement,screen=get('console'),sheet=get('paperOutput');
- const refocus=()=>input.focus({preventScroll:true});
+ const refocus=()=>{if(!touch||document.activeElement===input)input.focus({preventScroll:true})};
  function paint(){
   const {text,inverse}=guest.cpu.screen();
   const nodes:Node[]=[];
@@ -111,6 +114,7 @@ export function playDirectory(r:any,files:DiskFile[],focus:boolean){
  for(const b of root.querySelectorAll<HTMLButtonElement>('button[data-key]')){
   b.onclick=()=>{send(controls[b.dataset.key!]);refocus()}
  }
+ wireTouch(root.querySelector('.machine')!,r.id,()=>input,k=>send(controls[k.replace('+',' ')]??(k==='Space'?' ':k)));
  function key(e:KeyboardEvent){
   if(e.defaultPrevented||e.metaKey||e.altKey||e.isComposing||document.querySelector('dialog[open]')||input.readOnly)return;
   if(e.target!==input&&e.target!==document.body&&(e.target as HTMLElement)?.id!=='content')return;

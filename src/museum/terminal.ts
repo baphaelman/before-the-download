@@ -6,6 +6,7 @@ import {icon} from '../icons';
 import {promptGuide} from './prompts';
 import {inkCode,makePalette} from './ink';
 import {loveMessage} from '../printer/grid.js';
+import {touchPanel,touchScreen,wireTouch} from './touch-keys';
 
 type Picture={width:number,height:number,rgba:Uint8ClampedArray,mixed:boolean};
 const autoDraw=new Set(['albers','kaleidoscope','black-mask','slinky','rotating-fan','big-zeez','compuglory','moire']);
@@ -30,7 +31,10 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
  const reset=`<button id="runAgain" type="button" class="secondary" title="Restart program">${icon('reset')} Restart</button>`;
  const field=auto||pyramid?'':'<input class="screenKeys" id="line" form="keyboard" aria-label="Type on the Apple II screen" type="text" maxlength="200" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="characters" enterkeyhint="enter">';
  const inputAction=r.id==='love'?'<button type="button" class="secondary" id="pageText">Use page text</button>':'<label for="line" class="typeHere">Type on screen</label>';
- const keyForm=`<form id="keyboard">${inputAction}
+ // A touch screen gets this program's keys (src/gallery/phone-keys.json) in place
+ // of the typing row; the form keeps only Restart and Use page text there.
+ const phone=auto||pyramid?'':touchPanel(r.id),touch=touchScreen();
+ const keyForm=`<form id="keyboard"${phone?' class="touchHide"':''}>${inputAction}
  <button class="cta" id="submitLine" type="submit">Return</button><span id="directKey" hidden>One key</span><span id="choicesYN" hidden><button type="button" class="secondary">Y</button><button type="button" class="secondary">N</button></span>${reset}</form>`;
  player.innerHTML=`<div class="monitorText" role="group" aria-label="Program screen" tabindex="${field?-1:0}"><div class="appleDisplay">
  <canvas id="picture" aria-label="${esc(r.description)}" role="img" hidden></canvas>
@@ -39,6 +43,7 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
  ${printer?`<div class="printerTools"><div class="tabs" role="group" aria-label="Display"><button id="monitor" aria-pressed="true">Screen</button><button id="paper" aria-pressed="false" disabled>Paper</button></div>
  <button id="paperZoom" class="quiet" disabled>Enlarge</button><button id="savePaper" class="quiet" disabled>Save printout ${icon('down')}</button></div>`:''}
  <p id="keyMode" class="controlsHelp instantGuide" role="status"></p>
+ ${phone}
  ${brush||triangle?'<div id="inkNumbers" class="'+(brush?'lores':'hires')+'"></div>':''}
  ${auto||pyramid?'':keyForm}
  ${colors?'<div id="colorKeys" role="group" aria-label="Color sequence controls"></div>':''}
@@ -306,7 +311,7 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
   if(useExample)useExample.onclick=()=>{
    if(entry.readOnly||question!==60||entry.value)return;
    entry.value=loveMessage;echo();
-   entry.focus({preventScroll:true})
+   if(!touch)entry.focus({preventScroll:true})
   };
   entry.onclick=()=>entry.setSelectionRange(entry.value.length,entry.value.length);
   entry.oninput=ev=>{if(!(ev as InputEvent).isComposing)echo()};
@@ -324,7 +329,7 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
    if(!['line','key'].includes(state)||printed||paused)return;
    function retry(message:string){
     set('keyMode',message);entry.setAttribute('aria-invalid','true');
-    entry.focus({preventScroll:true});entry.select()
+    if(!touch||document.activeElement===entry){entry.focus({preventScroll:true});entry.select()}
    }
    if(state==='key'&&guide()?.keys)return;
    if(colorQuestion()){
@@ -342,7 +347,7 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
    const value=entry.value;entry.value='';screen.setAttribute('aria-live','polite');
    if(state==='key')send(returnKey?'\r':' ');
    else session.editLine(value,true);
-   entry.focus({preventScroll:true})
+   if(!touch)entry.focus({preventScroll:true})
   }
  }
  function keys(evt:KeyboardEvent){
@@ -381,7 +386,27 @@ export function startTerminal(r:any,main:Uint8Array,files?:Map<string,Uint8Array
    }
   }
  }
- group.onclick=()=>{if(!printed&&!sketch&&entry&&!entry.hidden)entry.focus({preventScroll:true})};
+ group.onclick=()=>{if(!printed&&!sketch&&entry&&!entry.hidden&&!quiet)entry.focus({preventScroll:true})};
+ // Phone keys behave like the same keys on a keyboard, without opening the phone keyboard.
+ function press(k:string){
+  if(printed||paused||!entry)return;
+  const ch=k==='Return'?'\r':k==='Esc'?'\x1b':k==='⌫'?'\b':k==='Space'?' ':/^Ctrl\+[A-Z]$/.test(k)?String.fromCharCode(k.charCodeAt(5)-64):k;
+  if(stopKey&&ch===stopKey){send(stopKey);return}
+  if(demo&&state==='running'&&ch==='\r'){send('\r');return}
+  const shift=({'←':[-1,0],'↑':[0,-1],'↓':[0,1],'→':[1,0]} as Record<string,number[]>)[k];
+  if(sketch){
+   if(shift){penX=Math.max(0,Math.min(39,penX+shift[0]));penY=Math.max(0,Math.min(39,penY+shift[1]));if(question===900)pressPaddle(0)}
+   else if(/^[CX]$/.test(ch))pressPaddle(ch==='X'?0:1);
+   return
+  }
+  if(shift)return;
+  if(state==='key'){if(!(guide()?.keys&&ch==='\r'))send(ch);return}
+  if(state!=='line'||entry.readOnly)return;
+  if(ch==='\r'){($('keyboard') as HTMLFormElement).requestSubmit();return}
+  entry.value=ch==='\b'?entry.value.slice(0,-1):(entry.value+ch).slice(0,200);
+  entry.dispatchEvent(new Event('input'))
+ }
+ const {quiet}=phone?wireTouch(player,r.id,()=>entry,press):{quiet:false};
  window.addEventListener('keydown',keys);
  $('runAgain').onclick=()=>{start();takeFocus()};
  start();

@@ -1,8 +1,9 @@
 import type {Apple} from './computer';
 import {escape} from '../settings';
+import {touchScreen} from '../museum/touch-keys';
 
 const arrows=['←','↑','↓','→'];
-const codes:Record<string,number>={Return:13,Esc:27,Space:32,'⌫':8,'Ctrl+Q':17,'Ctrl+R':18};
+const codes:Record<string,number>={Return:13,Esc:27,Space:32,'⌫':8,Tab:9,'Ctrl+Q':17,'Ctrl+R':18};
 const names:Record<string,string>={'←':'Left','↑':'Up','↓':'Down','→':'Right','⌫':'Backspace'};
 const extra:Record<string,string[]>={
   'bongo-bash':[...arrows,'Ctrl+Q'],'mouse-busters':[...arrows,'Ctrl+R'],
@@ -33,7 +34,10 @@ export function pads(id:string){
 // field keeps OS keyboards, paste and composition available on touchscreens.
 export function bindKeys(root:HTMLElement,id:string,machine:()=>Apple,send:(text:string)=>void,unlock:()=>void){
   const entry=root.querySelector<HTMLInputElement>('#line')!;
-  const focus=()=>entry.focus({preventScroll:true});
+  // On a touch screen focusing the field would open the phone keyboard: only
+  // the Keyboard button does that there (src/museum/touch-keys.ts).
+  const touch=touchScreen();
+  const focus=()=>{if(!touch)entry.focus({preventScroll:true})};
   const held=new Map<string,{port:number,before:number,expires:number,stop:number}>();
   const pad=paddle.has(id),match=id==='apple-badminton';
   function active(k:string,m:Apple){
@@ -82,7 +86,7 @@ export function bindKeys(root:HTMLElement,id:string,machine:()=>Apple,send:(text
     }
     if(repeat)return;
     const dir=arrows.indexOf(k);
-    const code=dir!==-1?directions(id)[dir]:codes[k]??(k==='−'?45:k.length===1?k.charCodeAt(0):-1);
+    const code=dir!==-1?directions(id)[dir]:codes[k]??(k==='−'?45:k.length===1?k.charCodeAt(0):/^Ctrl\+[A-Z]$/.test(k)?k.charCodeAt(5)-64:-1);
     if(code>0&&code<128)send(String.fromCharCode(code))
   }
   for(const b of root.querySelectorAll<HTMLButtonElement>('button[data-key]')){
