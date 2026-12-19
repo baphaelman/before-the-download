@@ -14,6 +14,7 @@ import {inkExample} from '../museum/scans';
 import {collections,tile} from './library';
 import storylines from './storylines.json';
 import {backLabel,find,connectSaves,historyShelf,nice} from './visitor';
+import {originals} from './originals';
 const photo=$('photo') as HTMLDialogElement,inspection=$('inspectPhoto');
 const inspector=inspection.querySelector('img')!;
 function otherStrip(){
@@ -45,7 +46,9 @@ async function see(name:string){
  const pages:Record<string,[string,string,string]>={
   byte:['BYTE · July 1986 · p. 183','byte7-187',find('red2blue').url],
   mac10:['MacUser · October 1986 · p. 163','mac10-171','https://archive.org/details/MacUser8610October1986/page/n170/mode/1up'],
-  madstrip:['Mad Menus · First strip on the left','mac10-171','https://archive.org/details/MacUser8610October1986/page/n170/mode/1up']
+  madstrip:['Mad Menus · First strip on the left','mac10-171','https://archive.org/details/MacUser8610October1986/page/n170/mode/1up'],
+  'cvg36-cover':['Computer & Video Games · October 1984 · Cover','cvg36-cover','https://archive.org/details/Computer_Video_Games_Issue_036_1984-10_EMAP_Publishing_GB/page/n0/mode/1up'],
+  'cvg36-11':['Computer & Video Games · October 1984 · p. 11','cvg36-11','https://archive.org/details/Computer_Video_Games_Issue_036_1984-10_EMAP_Publishing_GB/page/n10/mode/1up']
  };
  const leaf=Number(name.slice(7));
  if(/^incider2[3-8]$/.test(name))pages[name]=['inCider · May 1986 · Scan '+leaf,'magazine-'+leaf,find('bongo-bash').url.split('#')[0]+'#page='+leaf];
@@ -91,7 +94,8 @@ const leadSubjects:Record<string,[string,string,string]>={
  stereo:['Hobbyscoop · NOS radio','A radio recording','What did the presenter say? Do you remember the date or what the program did?'],
  flower:['Brother · Punch card 19D','A knitting pattern','Did you keep the card, a swatch or a garment? Which machine did you use?'],
  disk:['Disk 303B · a Softstrip reader’s floppy','A memory','Did you own a Cauzin reader or a disk like this one? What was on it?'],
- memory:['','A memory','What do you remember about getting a program into your computer?']
+ memory:['','A memory','What do you remember about getting a program into your computer?'],
+ 'thompson-twins':['The Thompson Twins Adventure · C&VG flexi disc, October 1984','A flexi disc','Do you have the disc, a recording of it or the Commodore 64 disc that came by post?']
 };
 function prepare(id=''){
  if(activeLead===id)return;
@@ -163,7 +167,7 @@ let ink:ReturnType<typeof inkExample>|undefined,three:ReturnType<typeof frontPag
 const library=collections();
 // Each story's shelf holds the real programs it talks about.
 for(const shelf of document.querySelectorAll<HTMLElement>('[data-shelf]'))shelf.innerHTML=shelf.dataset.shelf!.split(' ').map(id=>tile(find(id),'output')).join('');
-tapes();const discoveries=stories();
+tapes();const discoveries=stories();originals();
 const sides=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-face-id]'));
 for(const btn of sides){
  btn.onclick=()=>{
@@ -185,7 +189,7 @@ for(const btn of sides){
 }
 connectSaves(library.savedChanged);
 const headings:Record<string,string>={
- stories:'Stories',air:'Over the Air',cards:'Punch Cards',incider:'Bongo’s Bash · inCider, May 1986', home:'',exhibits:'Exhibits',library:'Library',paper:'Paper Programs',tapes:'Cassette Tapes',flexi:'Flexi Discs',contribute:'Contribute',about:'About',how:'From ink to instructions',sources:'Sources & credits'
+ stories:'Stories',air:'Over the Air',cards:'Punch Cards',originals:'Looking for originals',incider:'Bongo’s Bash · inCider, May 1986', home:'',exhibits:'Exhibits',library:'Library',paper:'Paper Programs',tapes:'Cassette Tapes',flexi:'Flexi Discs',contribute:'Contribute',about:'About',how:'From ink to instructions',sources:'Sources & credits'
 };
 let previous='',returnTo='library',y=0,lastViewed='',serial=0;
 let trigger:HTMLElement|null=null;
@@ -233,7 +237,7 @@ function route(explicit=false){
  for(const a of document.querySelectorAll<HTMLAnchorElement>('.exNav a,.tools a')){
   const active=pane==='library'&&['saved','search'].includes(slug)?'library/'+slug:
    ['exhibits','paper','incider','tapes','flexi','how','air','cards'].includes(root)?'exhibits':
-   pane==='record'?(returnTo.startsWith('library')?'library':'exhibits'):pane==='sources'?'about':pane;
+   pane==='record'?(returnTo.startsWith('library')?'library':'exhibits'):pane==='sources'?'about':pane==='originals'?'contribute':pane;
   if(a.dataset.dest===active||a.hash==='#'+active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
  }
  if(leaveHome)$('content').focus({preventScroll:true});
@@ -277,7 +281,7 @@ function route(explicit=false){
   window.scrollTo(0,y);
   const from=trigger?.isConnected&&trigger.getClientRects().length?trigger:document.querySelector<HTMLElement>('[data-room]:not([hidden]) a[href="#item/'+lastViewed+'"]');
   (from||$('content')).focus({preventScroll:true});trigger=null
- }else if(['air','cards','stories'].includes(root)&&slug&&part(root,slug)){
+ }else if(['air','cards','stories','originals'].includes(root)&&slug&&part(root,slug)){
   const story=part(root,slug)!;story.focus({preventScroll:true});story.scrollIntoView({block:'start'})
  }else if(root==='contribute'&&slug){
   lead.scrollIntoView({block:'start'});field(field('leadTitle').value?'leadSource':'leadTitle').focus({preventScroll:true})
@@ -298,7 +302,7 @@ document.addEventListener('click',e=>{
  if(raw==='library/search'&&!$('library').hidden){$('search').focus({preventScroll:true});$('search').scrollIntoView({block:'nearest'});return}
  if(raw===previous){
   if(raw==='exhibits')$('exhibits').scrollIntoView();
-  else if(/^(air|cards|stories)\//.test(raw))part(raw.split('/')[0],raw.split('/')[1])?.scrollIntoView();
+  else if(/^(air|cards|stories|originals)\//.test(raw))part(raw.split('/')[0],raw.split('/')[1])?.scrollIntoView();
   else if(raw.startsWith('contribute/'))lead.scrollIntoView();
   else if(raw==='library/saved'){library.open('saved',false);window.scrollTo(0,0)}
   else if(!raw.startsWith('item/'))window.scrollTo(0,0);
