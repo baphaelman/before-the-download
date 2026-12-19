@@ -1498,6 +1498,37 @@
     "trial": "We started at 12, added 3, subtracted 1, doubled the result and divided by 4. The abacus showed 7. Clear and quit also worked."
   },
   {
+    "id": "explorer",
+    "title": "Explorer",
+    "platform": "Macintosh",
+    "category": "Utility",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n20/mode/1up",
+    "author": "Jim Goodnow II",
+    "credit": "Boston Computer Society Software Exchange Library",
+    "status": "archive",
+    "permission": "exchange-library",
+    "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+    "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "description": "A desk accessory that shows any part of the Mac’s memory, as hexadecimal bytes or as text, sixteen lines at a time.",
+    "trial": "Both printed strips read and pass their checks. The file matches the copy on the Boston Computer Society’s Desk Accessories 1 disk byte for byte, a disk found after the print was read. The original code opened its window, took addresses and scrolled in our tests.",
+    "programHashes": [
+      "2bcb6cfa429491f21748e5b1004fde5063a64301301c234736bc0f8467223cf8"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 20",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n20/mode/1up"
+      }
+    ],
+    "creditNote": "The accessory’s opening screen reads “Explorer”, “Jim Goodnow II”, “using Aztec C” and “Manx Software Systems Inc.”",
+    "diskMatch": true,
+    "engine": "mac68k",
+    "hint": "Type a start address in lowercase hex and press Return, or scroll. Explorer’s own menu switches between hexadecimal and text."
+  },
+  {
     "id": "fastermind",
     "title": "Fastermind",
     "platform": "Apple II",
@@ -3169,6 +3200,41 @@
     "trial": "Four strips, all passing their printed checksums, hold six files from the column. This one is a listing saved as text, for the EXEC command to type in. After EXEC and RUN, a $100,000 loan at 12% over 30 years, paying $1,028.61 a month plus $100 extra, listed $1,000.00 of interest and a balance of $99,871.39 after the first payment."
   },
   {
+    "id": "push",
+    "title": "Push",
+    "platform": "Macintosh",
+    "category": "Other",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n18/mode/1up",
+    "author": "Fons Rademakers",
+    "credit": "Boston Computer Society Software Exchange Library",
+    "status": "archive",
+    "permission": "exchange-library",
+    "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+    "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "description": "A desk accessory with no window and no menu: a little man walks in from the left and pushes the whole screen off to the right.",
+    "trial": "The five strips carry Push, its C source and a short make file. All three read, pass their checks and match the Boston Computer Society’s Desk Accessories 2 disk byte for byte. The original code pushed the screen in our tests.",
+    "programHashes": [
+      "acff8497af52603f42aa5046bf87e96d99ff33a7e77ab2ea87268395a0b8b1c1"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 18",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n18/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Program date"
+    },
+    "dateNote": "The C source printed on the same strips gives “Fons Rademakers, Nikhef-h (Nat. Inst. for High Energy Physics), the Netherlands” and “Version: 21-nov-1985”.",
+    "diskMatch": true,
+    "engine": "mac68k",
+    "hint": "Nothing to do but watch. Restart brings the screen back, as the author advised."
+  },
+  {
     "id": "pyramid",
     "title": "Pyramid",
     "platform": "Apple II",
@@ -3616,6 +3682,40 @@
     "engine": "apple2",
     "hint": "Tap 4 to create a team. Type a team name and player names with Return. Confirm with Y. A blank name ends the roster. Use printer slot 1.",
     "trial": "Created a team, restarted, added a game and printed batting and fielding statistics."
+  },
+  {
+    "id": "solitaire",
+    "title": "Solitaire",
+    "platform": "Macintosh",
+    "category": "Game",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up",
+    "author": "Ron Aldrich",
+    "credit": "Boston Computer Society Software Exchange Library",
+    "status": "archive",
+    "permission": "exchange-library",
+    "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+    "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "description": "Klondike solitaire with a deck to click through and cards to drag between seven piles. Ron Aldrich dated version 1.0 on 3 May 1984, about three months after the Macintosh went on sale.",
+    "trial": "All four printed strips read and pass their checks. The file matches the copy on the Boston Computer Society’s Games 3 disk except for 42 bytes the system reserves for itself. Its original 68000 code dealt, turned and moved cards in our tests.",
+    "programHashes": [
+      "ab5e360ef4a86fe295ba0bffe5fc6eace2e23f2a0eb8f78b37b335bc54b4d1ba"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 17",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n17/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1984,
+      "label": "Program date"
+    },
+    "dateNote": "The program’s own string reads “Solitaire Version 1.0 (3 May 1984)”, and “By Ron Aldrich”.",
+    "engine": "mac68k",
+    "hint": "Click the deck to turn cards over and drag cards between the piles. Hold Space and use the arrow keys to drag from the keyboard."
   },
   {
     "id": "sound-of-pascal",
@@ -4653,5 +4753,40 @@
     "hint": "Try an 80-column printer, then enter width and length separately. A period ends the word list. Press a key per printout.",
     "player": "printer",
     "trial": "The program printed a puzzle, a word list and a separate answer key. We also tried a puzzle without an answer key."
+  },
+  {
+    "id": "world-clock",
+    "title": "World Clock",
+    "platform": "Macintosh",
+    "category": "Utility",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up",
+    "author": null,
+    "credit": "Boston Computer Society Software Exchange Library",
+    "status": "archive",
+    "permission": "exchange-library",
+    "notice": "The data strips on these six pages feature seven entertaining programs from the Software Exchange Library of the Boston Computer Society.",
+    "evidence": "https://archive.org/details/nibble-mac-may-june-1986/page/n16/mode/1up",
+    "description": "A desk accessory that shows the time in Tokyo, Cupertino, Boston, London and Paris in one thin window at the bottom of the screen.",
+    "trial": "The printed strip reads and passes its checks, and the file matches the copy on the Boston Computer Society’s Desk Accessories 2 disk byte for byte. Its original code opened its window and showed the five times in our tests.",
+    "programHashes": [
+      "a9033513037ec055b4397253d3771288b291d8b0c7ea966544e3726d8e8fae05"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 15",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up"
+      }
+    ],
+    "dated": {
+      "year": 1985,
+      "label": "Routine copyright"
+    },
+    "creditNote": "The accessory names no author. A line in its code reads “DoTimeString and Stufit Copyright (c) 1985 - Putnam Associates, Alderley Edge”, for two of its routines.",
+    "diskMatch": true,
+    "engine": "mac68k",
+    "hint": "World Clock opens by itself at the bottom of the screen. Its close box closes it; the Apple menu opens it again."
   }
 ]

@@ -1598,6 +1598,30 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
  .machine.party .partyScreens{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:640px),(pointer:coarse){.machine.party .partyTab{display:none}}
+/* Phone keys (src/museum/touch-keys.ts), only on touch screens: the keys this
+   program reads, a Keyboard button for typed answers, or a wall of keys laid
+   out as on the Apple II keyboard. The panel never changes size while a program runs. */
+.touchKeys{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;margin:8px 0 10px}
+.touchKeys button{min-width:0;min-height:46px;padding:4px 6px;font-size:15px;letter-spacing:0;line-height:1.1;justify-content:center;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.touchKeys button.secondary:hover{border-color:#aaa99f;color:var(--ink)}
+.touchKeys button.secondary:active{background:var(--blue);border-color:var(--blue);color:white}
+.touchKeys .arrowPad{flex:none;display:grid;grid-template-columns:repeat(3,52px);grid-auto-rows:48px;gap:6px}
+.touchKeys .arrowPad button{font:600 21px/1 system-ui}
+.touchKeys .arrowPad [data-key="↑"]{grid-area:1/2}
+.touchKeys .arrowPad [data-key="←"]{grid-area:2/1}
+.touchKeys .arrowPad [data-key="↓"]{grid-area:2/2}
+.touchKeys .arrowPad [data-key="→"]{grid-area:2/3}
+.touchKeys .keyGrid{flex:1 1 150px;display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));grid-auto-rows:46px;gap:6px}
+.touchKeys .keyGrid:empty{display:none}
+.touchKeys .typeKey{grid-column:span 2;padding:4px;white-space:nowrap;font-size:14px}
+.touchKeys .keyWall{flex:1 1 100%;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-rows:50px;row-gap:6px}
+.touchKeys .keyWall button{margin:0 1.5px;padding:0;font:500 17px/1 var(--mono)}
+.touchKeys [data-key^="Ctrl"]{font-size:13px}
+.touchQuiet .screenKeys{pointer-events:none}
+.touchKeys .digitRow{flex:1 1 100%;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-auto-rows:46px;gap:6px}
+.touchKeys .digitRow button{font:500 17px/1 var(--mono)}
+#keyboard.touchHide>:not(#runAgain):not(#pageText){display:none!important}
+.touchKeys[data-kind=instrument] [data-key="Space"]{grid-column:span 3}
 
 .switchDesk{font-family:Arial,sans-serif;isolation:isolate;background:repeating-conic-gradient(#222 0 25%,white 0 50%) 0 0/4px 4px}
 .switchBar{position:absolute;inset:0 0 auto;height:6cqw;display:flex;align-items:stretch;background:white;border-bottom:2px solid black;padding-left:3.5cqw;line-height:6cqw}
@@ -1711,6 +1735,9 @@ dialog.hexPage{width:min(960px,96vw);max-height:93vh;max-width:none;overflow:hid
 .installmentPages img{display:block;width:100%;height:auto}
 .installmentPages figcaption{display:grid;gap:2px;margin-top:8px;font-size:14px}
 .installmentPages figcaption b{font-weight:600}
+.oldMac{margin-top:28px;border-top:1px solid var(--line);padding-top:6px}
+.oldMac .actions{display:flex;flex-wrap:wrap;gap:8px 20px;margin:4px 0 14px}
+.oldMac ol{max-width:65ch;margin:0 0 12px;padding-left:1.4em;display:grid;gap:6px}
 
 .drs{--drs-rule:var(--line,#aaa08b);--drs-ink:var(--ink,#27231e);--drs-primary:var(--rust,#922d1f);--drs-label:var(--mono,monospace);min-width:0;color:var(--drs-ink);container-type:inline-size}
 .drs button,.drs select{font:600 14px/1.1 var(--sans,system-ui);cursor:pointer;background:transparent;border:1px solid var(--drs-rule);border-radius:3px;padding:9px 12px;min-height:37px;display:inline-flex;align-items:center;justify-content:center;color:inherit}
@@ -3493,6 +3520,10 @@ footer svg{width:34px;height:auto}
 .storyIndex small{font-size:15px;color:#5d584e}
 .storyIndex a:is(:hover,:focus-visible) b{color:var(--rust)}
 .storyEssay{grid-template-areas:"heading object" "copy object" "shelf shelf"}
+.storyEssay:has(>.findingSource){grid-template-areas:"heading object" "copy object" "shelf shelf" "source source"}
+/* Links inside a story's sentences stay in the line; only standalone links (lineLink) get their own row. */
+.storyWords :is(p,blockquote) a{display:inline;margin:0;min-height:0}
+.storyWords blockquote+p{margin-top:.82em}
 .storyObjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);align-self:start}
 .storyFigure{display:flex;flex-direction:column;gap:8px;text-decoration:none;min-width:0}
 .storyFigure img{width:100%;aspect-ratio:.78;object-fit:cover;object-position:50% 0;background:#ece3cc;box-shadow:1px 2px 4px #361e1333}
@@ -3515,6 +3546,7 @@ footer svg{width:34px;height:auto}
 @media(max-width:1060px){.storyRow .bylines{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.storyRow .bylines a:nth-child(3):before{display:none}}
 @media(max-width:770px){
  .storyEssay,.storyPart{display:flex;flex-direction:column}
+ .storyEssay>:is(.storyShelf,.storyPart){order:3}
  .storyObjects{max-width:555px;margin:22px 0 0;width:100%}
  .storyShelf .cardsRow{grid-template-columns:repeat(2,minmax(0,1fr))}
  .storyIndex a{grid-template-columns:2.4em minmax(0,1fr)}
@@ -3536,3 +3568,49 @@ footer svg{width:34px;height:auto}
 .howTo li+li{padding-top:4px;border-top:1px solid #211c1412}
 .howTo kbd{font:500 .82em/1 var(--mono);display:inline-block;padding:2px 5px;margin:0 1px;border:1px solid #a9a292;border-bottom-width:2px;border-radius:4px;background:#fffdf7;color:var(--ink);white-space:nowrap;vertical-align:.04em}
 @media(max-width:700px){.howTo{margin-bottom:12px;padding:9px 12px 10px}.howTo li{font-size:14px}}
+
+/* Looking for originals: programs we can show but haven't read from the object. */
+#originals .findStory{grid-template-areas:"heading object" "copy object" "source source";align-content:start}
+.originalObject{align-self:start}
+.magazineLeaves{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,26px);padding:clamp(14px,2.4vw,30px) clamp(10px,2vw,26px) clamp(20px,2.6vw,34px);background:radial-gradient(#a3381c30 .65px,transparent .9px) 0 0/3px 3px,#e6ae48;border:1px solid var(--ink);border-bottom:0}
+.magazineLeaves .leaf{display:block;padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:500 11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#4c291b}
+.magazineLeaves .leaf:first-child{transform:rotate(-2.2deg)}
+.magazineLeaves .leaf+.leaf{transform:rotate(1.6deg)}
+.magazineLeaves img{display:block;width:100%;height:auto;aspect-ratio:466/640;background:#d8cdb4;box-shadow:2px 3px 7px #51291066}
+.magazineLeaves span{display:block;margin-top:9px}
+.magazineLeaves .leaf:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:.22em}
+.discSound{border:1px solid var(--ink);background:#f1e8d3;padding:clamp(14px,1.8vw,22px) clamp(14px,2vw,26px)}
+.soundTop{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#twinsPlay{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;min-width:11.5em;padding:8px 14px;background:#f9f2df;border:1px solid #473931;border-radius:3px;box-shadow:0 2px #19150e;font:600 clamp(15px,1.1vw,17px)/1.2 var(--sans);color:var(--ink);cursor:pointer}
+#twinsPlay .sign{width:15px;height:15px;flex:none}
+#twinsPlay[aria-pressed=true]{background:var(--ink);color:var(--stock)}
+#twinsPlay:hover span{text-decoration:underline;text-underline-offset:.22em}
+.soundLength{font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#6b5a46}
+#originals .groovePlot{margin:14px 0 8px}
+#twinsGraph{display:block;width:100%;height:46px}
+#twinsNeedle{position:absolute;width:2px;inset:0 auto 0 0;background:#a72812;box-shadow:0 0 0 1px #fff7ce}
+#twinsCaption{min-height:2.9em;font:450 clamp(15px,1.1vw,17px)/1.4 var(--sans);color:#493c2d}
+.soundSource{border-top:1px solid #a79d85;margin-top:8px;padding-top:10px;font:480 14px/1.36 var(--sans);color:#5d584e}
+#originals .storyWords h3{font:590 clamp(19px,1.6vw,24px)/1.15 var(--sans);letter-spacing:-.035em;margin:clamp(26px,2.4vw,36px) 0 10px}
+#originals .storyWords p a{display:inline;margin:0;min-height:0;text-decoration:underline;text-underline-offset:.15em}
+.helpList{margin:0;padding:0;list-style:none;max-width:53ch}
+.helpList li{position:relative;padding:10px 0 10px 22px;border-top:1px solid var(--line);font:445 clamp(15px,1.2vw,18px)/1.48 var(--sans);color:#423d34;text-wrap:pretty}
+.helpList li:last-child{border-bottom:1px solid var(--line)}
+.helpList li::before{content:"";position:absolute;left:2px;top:.98em;width:9px;height:9px;border-radius:50%;background:var(--rust)}
+#originals .helpNote{font-size:clamp(14px,1.05vw,16px);margin-top:12px;color:#5d584e}
+#originals .storyWords .entryBtns{margin-top:18px;gap:26px}
+#originals .storyWords .entryBtns a{margin-top:0}
+#originals .storyWords .solid{color:var(--stock)}
+#originals .storyWords .solid:is(:hover,:focus-visible){color:#fff}
+.ask .askMore{margin-top:6px;min-height:40px}
+@media(max-width:770px){
+ #originals .findStory{display:flex;flex-direction:column;padding-block:30px}
+ #originals .findStory .findObject{order:1;margin:0 auto 22px;max-width:555px}
+ #originals .findStory .storyWords{order:2}
+ #originals .findStory .findingSource{order:3}
+}
+@media(max-width:420px){
+ .magazineLeaves{gap:10px;padding-inline:10px}
+ #twinsPlay{min-width:10.5em;padding-inline:10px}
+ #twinsCaption{min-height:4.2em}
+}
