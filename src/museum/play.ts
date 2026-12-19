@@ -9,6 +9,7 @@ import {startMusic} from '../speaker/player';
 import {playMasterGuess} from '../mac/player.js';
 import {playMadMenus} from '../mac/madmenus.js';
 import {playStuntCopter} from '../mac/stuntcopter.js';
+import {playNibbleMac,NIBBLE_MAC} from '../mac/nibble.js';
 import {runSwitch} from '../mac/accessory';
 import {playDirectory} from '../machine/directory-player';
 import {playMachine} from '../machine/player';
@@ -47,6 +48,12 @@ export function playMac(host:HTMLElement,r:any){
  if(r.id==='mad-menus'||r.id==='stuntcopter'){
   const file=data.files[r.id],play=r.id==='mad-menus'?playMadMenus:playStuntCopter;
   const program=play(host,file?bytes(file.data):null);
+  eject=()=>program.dispose();
+  return
+ }
+ // Four programs from the Nibble Mac May/June 1986 insert, printed editions.
+ if(NIBBLE_MAC.includes(r.id)){
+  const program=playNibbleMac(r.id,host,bytes(data.files[r.id].data));
   eject=()=>program.dispose();
   return
  }

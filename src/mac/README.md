@@ -27,3 +27,17 @@ These two players run the programs' original 68000 code in a fuller environment 
 Text uses a browser font reduced to black and white, so letter shapes and widths approximate Chicago. Window frames, push buttons, the pointer, the desk pattern and the screen corners approximate the 1986 System. Timing follows the Mac's 60 ticks a second; a 1986 Mac may have drawn some moments more slowly.
 
 Both files are in [archive/](../../archive/README.md): Mad Menus as the printed edition's MacBinary file with a record of where each byte was read, StuntCopter as the preserved 1.2 resource fork. Each player checks the fork's SHA-256 before running it. The tests in [programs.test.mjs](programs.test.mjs) run both.
+
+# Solitaire, World Clock, Push and Explorer
+
+Four programs from the Softstrip insert of Nibble Mac, May/June 1986, run from their printed editions in [archive/](../../archive/README.md) through [nibble.js](nibble.js), on the same 68000, QuickDraw and managers as StuntCopter. Each player checks the resource fork's SHA-256 first.
+
+[Solitaire](nibble.js) (Ron Aldrich, version 1.0, May 1984) is an application: it deals, turns cards from the deck, takes cards dragged between piles and shows its About box. Its deal is shuffled from the simulated Mac's clock, set to the visitor's time.
+
+World Clock, Push and Explorer are desk accessories: drivers that opened from the Apple menu of whatever application was running. [desk.js](desk.js) is a Desk Manager for them: OpenDeskAcc and CloseDeskAcc, SystemTask (accRun on each accessory's own delay), SystemClick (content clicks, the close box and dragging the window), SystemEvent inside GetNextEvent (keys, update and activate events), SystemMenu inside MenuSelect (an accessory's own menu) and SystemEdit. Driver routines run on the guest CPU with A0 and A1 as the Device Manager set them, and return by RTS or JIODone. The application around them is a stand-in written in JavaScript: a generator that makes its Toolbox calls through a two-word trampoline, with one Apple menu built by AddResMenu. It is not Apple's Finder. Push runs “as often as possible”; the stand-in paces it by an estimate of 1986 cost (68000 instructions and pixels moved by CopyBits and ScrollRect).
+
+Explorer adds [TextEdit](textedit.js) (one editable line) and [scroll bars](scrollbar.js) with TrackControl calling the program's action procedures while the button is held. World Clock adds the International Utilities' time and date strings (Pack 6) in US format, with the Mac's clock set to the current time in Boston. The memory Explorer shows is this simulated 1 MB Mac's own, with the screen at $FA700 as on a Mac Plus.
+
+These players draw text one character at a time at whole-pixel advances (`browserFont({cells:true})` in [screen.js](screen.js)), so equal characters give equal pixels in Explorer's hex dump and World Clock's columns. The tests in [nibble.test.mjs](nibble.test.mjs) run all four from archive/.
+
+Font Tester 0.5, the fifth program from the insert, is not run here: it lists and draws the fonts installed in the System file, which this site does not include.

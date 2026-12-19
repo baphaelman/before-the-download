@@ -15,7 +15,11 @@ export const toMac=s=>Array.from(s.replace(/\r?\n/g,'\r'),c=>{
 
 const families={0:'700 {s}px Chicago, Charcoal, "Helvetica Neue", Arial, sans-serif',1:'{w} {s}px Geneva, Verdana, Arial, sans-serif',
  2:'{w} {s}px "New York", Georgia, serif',3:'{w} {s}px Geneva, Verdana, Arial, sans-serif',4:'{w} {s}px Monaco, Menlo, monospace'};
-export function browserFont(){
+// cells: draw each character at a whole-pixel advance, as a bitmap font
+// does, so the same characters always give the same pixels (hex dumps,
+// columns of times). Used by the newer players; older ones keep the
+// whole-string rendering they were checked with.
+export function browserFont({cells=false,threshold=96}={}){
  const c=document.createElement('canvas');c.width=1200;c.height=64;
  const ctx=c.getContext('2d',{willReadFrequently:true});
  const cache=new Map();
@@ -30,12 +34,18 @@ export function browserFont(){
   const key=font+'/'+size+'/'+face+'/'+text;
   const hit=cache.get(key);if(hit)return hit;
   ctx.font=css(font,size,face);
-  const advance=Math.round(ctx.measureText(fromMac(text)).width)+(face&1&&font!==0?1:0);
+  // Chicago's command-key, check and diamond characters, for the newer players.
+  const shown=cells?fromMac(text).replace(/[\x11-\x13]/g,c=>'⌘✓◆'[c.charCodeAt(0)-17]):fromMac(text),bold=face&1&&font!==0?1:0;
+  let advance,xs=null;
+  if(cells){
+   xs=[];advance=0;
+   for(const ch of shown){xs.push(advance);advance+=Math.max(1,Math.round(ctx.measureText(ch).width))+bold}
+  }else advance=Math.round(ctx.measureText(shown).width)+bold;
   const m=metrics(font,size),h=m.ascent+m.descent,w=Math.min(c.width,Math.max(1,advance+2));
   ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle='#000';ctx.textBaseline='alphabetic';
-  ctx.fillText(fromMac(text),0,m.ascent);
+  if(xs)[...shown].forEach((ch,i)=>ctx.fillText(ch,xs[i],m.ascent));else ctx.fillText(shown,0,m.ascent);
   const px=ctx.getImageData(0,0,w,h).data,mask=new Uint8Array(w*h);
-  for(let i=0;i<w*h;i++)mask[i]=px[i*4+3]>96?1:0;
+  for(let i=0;i<w*h;i++)mask[i]=px[i*4+3]>threshold?1:0;
   if(face&4)for(let x=0;x<advance;x++)mask[(m.ascent+1)*w+x]=1;
   const out={w,h,ascent:m.ascent,left:0,advance,mask};
   if(cache.size>600)cache.clear();

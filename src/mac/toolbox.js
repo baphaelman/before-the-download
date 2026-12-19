@@ -33,16 +33,21 @@ export function readFork(fork){
 }
 export class Stop extends Error {}
 export class Macintosh {
- constructor({fork,font,seed=1,sound=null,keyboard=null}){
+ constructor({fork,font,seed=1,sound=null,keyboard=null,system=[],host=false}){
   this.ram=new Uint8Array(RAM);
   this.view=new DataView(this.ram.buffer);
   this.cpu=new M68000(this.ram,op=>this.trap(op));
   this.font=font;this.sound=sound;
-  this.resources=readFork(fork);
+  this.resources=fork?readFork(fork):[];
+  // Desk accessories installed in the simulated System (desk.js).
+  this.system=system.flatMap(f=>readFork(f).filter(r=>r.type==='DRVR'));
+  this.host=host;
   this.loaded=new Map();
   this.qd=new QuickDraw(this);
   this.screenBase=SCREEN.base;
   this.ticks=0;this.lastTick=-1;this.yielded=false;this.finished=false;
+  // Pixels moved by CopyBits and ScrollRect, for hosts that estimate 1986 timing.
+  this.blitted=0;
   this.events=[];this.mouse=[0,0];this.button=false;this.keys=new Set();
   this.seed=seed>>>0||1;
   this.calls=new Map();
@@ -56,7 +61,7 @@ export class Macintosh {
   this.dialog=null;
   this.windowProc=new Map();this.savedVis=new Map();this.activations=[];
   this.soundTick=0;this.audio=null;this.cursorLevel=0;
-  this.boot()
+  if(host)this.bootHost();else this.boot()
  }
  // ---- Memory -------------------------------------------------------
  w32(a,v){this.view.setUint32(a,v>>>0)}
@@ -125,8 +130,16 @@ export class Macintosh {
   this.ram.set(code0.subarray(16,16+jtSize),this.a5+jtOffset);
   this.jumpTable=[this.a5+jtOffset,jtSize];
   const stack=this.a5-below-0x100;
+  this.lowMemory(stack);
+  // Returning from the main program ends in ExitToShell, as on the Mac.
+  this.w16(0x5ff0,0xa9f4);
+  this.cpu.a[7]=stack-4;this.w32(stack-4,0x5ff0);this.cpu.a[5]=this.a5;
+  this.cpu.pc=this.a5+jtOffset+2;
+  for(let i=0;i<SCREEN.row*SCREEN.height;i++)this.ram[SCREEN.base+i]=0
+ }
+ // Low memory the original programs read directly.
+ lowMemory(stack){
   this.limit=stack-0x8000;
-  // Low memory the original reads directly.
   this.w32(0x108,RAM);this.w32(0x10c,SCREEN.base);this.w32(0x130,this.limit);
   this.w32(0x824,SCREEN.base);this.w32(0x904,this.a5);this.w32(0x908,stack);
   this.w16(0x102,72);this.w16(0x104,72);
@@ -135,12 +148,7 @@ export class Macintosh {
   this.ram.set(GRAY,0xa3c);
   this.w32(0x156,this.seed);
   this.w32(0x20c,(Date.UTC(1986,9,1)-Date.UTC(1904,0,1))/1000);
-  this.setString(0x910,'Application');
-  // Returning from the main program ends in ExitToShell, as on the Mac.
-  this.w16(0x5ff0,0xa9f4);
-  this.cpu.a[7]=stack-4;this.w32(stack-4,0x5ff0);this.cpu.a[5]=this.a5;
-  this.cpu.pc=this.a5+jtOffset+2;
-  for(let i=0;i<SCREEN.row*SCREEN.height;i++)this.ram[SCREEN.base+i]=0
+  this.setString(0x910,'Application')
  }
  resource(type,id){return this.resources.find(r=>r.type===type&&r.id===id)?.data}
  // A resource becomes a handle the first time it is requested.
@@ -165,6 +173,8 @@ export class Macintosh {
   if(this.finished)return;
   this.yielded=false;
   this.w32(0x16a,this.ticks);
+  // A running clock when the host sets one (seconds since 1904).
+  if(this.clock!=null)this.w32(0x20c,this.clock+Math.floor(this.ticks/60));
   if(this.soundTicks){
    const n=Math.min(30,this.ticks-this.soundTick);this.soundTick=this.ticks;
    const samples=this.soundTicks(n);if(samples&&this.audio)this.audio(samples)
@@ -379,12 +389,14 @@ define({
  0xa8ec(){// CopyBits
   const mask=this.pop32()&0xffffff,mode=this.pop16(),dst=rectArg(this),src=rectArg(this);
   const dstBm=this.qd.bitmap(this.pop32()&0xffffff),srcBm=this.qd.bitmap(this.pop32()&0xffffff);
-  this.qd.copyBits(srcBm,dstBm,src,dst,mode,mask?this.qd.region(mask):null)
+  this.qd.copyBits(srcBm,dstBm,src,dst,mode,mask?this.qd.region(mask):null);
+  this.blitted+=Math.max(0,dst[2]-dst[0])*Math.max(0,dst[3]-dst[1])
  },
  0xa8ef(){// ScrollRect
   const upd=this.pop32()&0xffffff,dv=this.popS(),dh=this.popS(),r=rectArg(this);
   const port=this.thePort,bm=this.qd.bitmap(port+P.portBits);
   const [t,l,b,rr]=r;
+  this.blitted+=Math.max(0,b-t)*Math.max(0,rr-l);
   this.qd.copyBits(bm,bm,[t,l,b,rr],[t+dv,l+dh,b+dv,rr+dh],0,Rgn.rect(...r));
   const moved=Rgn.rect(t+dv,l+dh,b+dv,rr+dh),gap=Rgn.combine(Rgn.rect(...r),moved,'diff');
   this.qd.paint(gap,this.qd.pattern(port+P.bkPat),8);

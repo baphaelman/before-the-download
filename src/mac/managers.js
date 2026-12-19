@@ -64,6 +64,8 @@ Object.assign(Macintosh.prototype,{
    paint(Rgn.rect(ct-1,l,ct,r-1),BLACK);
    const front=this.windows.find(x=>this.ram[x+W.visible])===w;
    if(front)for(let y=t+4;y<ct-3;y+=2)paint(Rgn.rect(y,l+2,y+1,r-3),BLACK);
+   // The close box of an active window with one (players that ask for it).
+   if(front&&this.closeBoxes&&this.ram[w+W.goAway]){paint(Rgn.rect(t+3,l+7,t+16,l+20),WHITE);paint(Rgn.combine(Rgn.rect(t+4,l+8,t+15,l+19),Rgn.rect(t+5,l+9,t+14,l+18),'diff'),BLACK)}
    const title=this.windowTitle(w);
    if(title){
     const width=this.font.render(title,0,12,0).advance,cx=Math.round((l+r-width)/2);
