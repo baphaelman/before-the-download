@@ -72,7 +72,7 @@ export function originals(){
   if(node){node.onended=null;try{node.stop()}catch{}node.disconnect();node=undefined}
   needle.hidden=true;label(false)
  };
- const words=['A stretch of “Doctor! Doctor!” from the Thompson Twins.','Alannah, Joe and Tom introduce themselves, the game and its prizes.','The program begins: the steady tone a Spectrum listens for. The public recording stops here.'];
+ const words=['A stretch of “Doctor! Doctor!” from the Thompson Twins.','Alannah, Joe and Tom introduce themselves, the game and its prizes.','The program begins: the steady tone a Spectrum listens for. This clip stops here.'];
  play.onclick=async()=>{
   if(play.getAttribute('aria-pressed')==='true'){stop();caption.textContent=resting;return}
   stop();const now=token;label(true);

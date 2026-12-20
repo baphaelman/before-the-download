@@ -95,7 +95,7 @@ const leadSubjects:Record<string,[string,string,string]>={
  flower:['Brother · Punch card 19D','A knitting pattern','Did you keep the card, a swatch or a garment? Which machine did you use?'],
  disk:['Disk 303B · a Softstrip reader’s floppy','A memory','Did you own a Cauzin reader or a disk like this one? What was on it?'],
  memory:['','A memory','What do you remember about getting a program into your computer?'],
- 'thompson-twins':['The Thompson Twins Adventure · C&VG flexi disc, October 1984','A flexi disc','Do you have the disc, a recording of it or the Commodore 64 disc that came by post?']
+ 'thompson-twins':['The Thompson Twins Adventure · C&VG flexi disc, October 1984','A flexi disc','Do you have the Commodore 64 disc that came by post, or a clean recording of the Spectrum disc?']
 };
 function prepare(id=''){
  if(activeLead===id)return;
