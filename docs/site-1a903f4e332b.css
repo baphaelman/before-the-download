@@ -3543,6 +3543,20 @@ footer svg{width:34px;height:auto}
 #story-readers{grid-template-areas:"heading object" "copy object" "shelf shelf"}
 .partOf{margin-top:14px}
 .partOf a{text-decoration:underline;text-underline-offset:.15em}
+/* The Tomorrow's World program: the resting picture sits exactly where the running screen will,
+   and the space for its controls is kept, so starting it moves nothing. */
+.creditsObject{align-self:start;width:100%;max-width:760px;container-type:inline-size}
+.storyPart:has(>.creditsObject){grid-template-rows:auto 1fr}
+#creditsPlayer{min-height:calc(75cqw + 360px)}
+#creditsPlayer .appleDisplay{background:#000}
+#creditsPlayer .appleDisplay img{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+#creditsPlayer .booting .monitorText{padding:clamp(12px,2vw,24px)}
+#creditsPlayer .booting .monitorText:before{aspect-ratio:4/3}
+#creditsPlayer .cta{color:#fff}
+#creditsPlayer :is(.cta,.secondary):is(:hover,:focus-visible){text-decoration:none}
+#creditsPlayer>.cta{margin-top:14px}
+#creditsPlayer>.note{margin-top:10px}
+#creditsPlayer #toneSwitch{display:none}
 @media(max-width:1060px){.storyRow .bylines{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}.storyRow .bylines a:nth-child(3):before{display:none}}
 @media(max-width:770px){
  .storyEssay,.storyPart{display:flex;flex-direction:column}
@@ -3559,6 +3573,7 @@ footer svg{width:34px;height:auto}
  .storyRow .bylines{grid-template-columns:1fr}
  .storyRow .bylines a:before{display:none}
 }
+@media(max-width:770px){.storyPart:has(>.creditsObject)>.storyWords{order:0}.storyPart:has(>.creditsObject)>.creditsObject{order:1;margin-top:22px}}
 /* How to use: compact basic instructions directly above the player screen, visible while interacting. */
 #howTo:empty{display:none}
 .howTo{margin:0 0 14px;padding:10px 14px 11px;border:1px solid var(--line);border-left:3px solid var(--rust);border-radius:4px;background:#faf6ec}
