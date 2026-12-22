@@ -22,8 +22,7 @@ const disks=new Map<string,Uint8Array[]>();
 let system:Parts|undefined;
 let listing:Awaited<ReturnType<typeof readPacker>>|undefined;
 
-export function playMachine(r:any,files:DiskFile[],focus:boolean){
- const root=document.getElementById('panel')!;
+export function playMachine(r:any,files:DiskFile[],focus:boolean,root=document.getElementById('panel')!){
  let session:{dispose:()=>void}|undefined,dead=false;
  let closeListing:(()=>void)|undefined;
  const task=new AbortController();
@@ -57,7 +56,7 @@ export function playMachine(r:any,files:DiskFile[],focus:boolean){
    if(!root.querySelector('.bootMessage')){
     root.innerHTML='<div class="booting"><div class="monitorText"><div class="bootMessage"></div></div></div>'
    }
-   root.querySelector('.bootMessage')!.innerHTML=`<p>The page was read, but the Apple II couldn’t start.</p>
+   root.querySelector('.bootMessage')!.innerHTML=`<p>${r.broadcast?'The Apple II’s system files couldn’t be read from the Apple II mirror.':'The page was read, but the Apple II couldn’t start.'}</p>
     <button class="cta" type="button">${local?'Retry':r.id==='demo'?'Retry archives':'Retry Apple II mirror'}</button>`;
    root.querySelector('button')!.onclick=()=>void begin()
   }finally{
@@ -84,7 +83,7 @@ const opening:Record<string,number>={
  concentration:320,'dino-math':5100,'disk-doctor':580,'flash-math':220,'happy-birthday':140,
  heading:1000,lunatic:170,'mailing-list':100,'marble-mania':160,menumaker:15,'mouse-busters':1840,
  'one-liners':100,'organ-apple':850,orrery:240,scramble:535,'softball-stats':130,
- 'spinner-demo1':820,'stack-attack':240,starwatch:40,'tiny-typer':20,tornado:250,'tower-puzzle':1105,typeright:10290
+ 'spinner-demo1':820,'stack-attack':240,starwatch:40,'tiny-typer':20,tornado:250,'tower-puzzle':1105,typeright:10290,'tomorrows-world':20
 };
 const startName:Record<string,string>={'disk-doctor':'DISK DOCTOR','catalog-plus':'CATALOG.PLUS','prepayment-plan':'PREPAYMENT PLAN.T'};
 function mount(root:HTMLElement,r:any,files:DiskFile[],parts:Parts,focus:boolean){

@@ -49,4 +49,10 @@ Four programs from the Softstrip insert of [Nibble Mac, May/June 1986](https://a
 
 The Boston Computer Society disks are at [n-1.nl/mac/bcs](https://n-1.nl/mac/bcs/index.html). World Clock, Push and Explorer are desk accessories (DRVR resources); no Apple System file is included.
 
+## Tomorrow’s World · Apple II
+
+[The Apple II program](../src/gallery/tomorrows-world.json) that BBC1 broadcast as sound during *Tomorrow’s World* on 3 December 1981. The 505 bytes of Applesoft BASIC were read from the sound of [Larry Dors’s upload of the item](https://www.youtube.com/watch?v=jeKWMXuSGCc&t=180s) and are unchanged. SHA-256 `b4fe40bbd43f7a812529f1cb2e91ed16a02b2d2bed9a63ae7e52705fa5b6f1a4`. [Your Computer, February 1982, p. 12](https://archive.org/details/your-computer-magazine-1982-02/page/n11/mode/1up) describes the broadcast.
+
+The program names no author, and we know of no statement permitting its reuse. The museum shows and runs it with credit to the BBC programme. If you made it or hold rights in it, write to hello@beforethedownload.org. The recording is not included.
+
 [Report a correction or a rights concern](https://github.com/baphaelman/paper-programs/issues/new?template=rights.yml). Avoid sharing personal information in public reports.

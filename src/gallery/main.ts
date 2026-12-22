@@ -16,6 +16,7 @@ import storylines from './storylines.json';
 import {backLabel,find,connectSaves,historyShelf,nice} from './visitor';
 import {originals} from './originals';
 import {countPage} from './count';
+import {broadcast} from './broadcast';
 const photo=$('photo') as HTMLDialogElement,inspection=$('inspectPhoto');
 const inspector=inspection.querySelector('img')!;
 function otherStrip(){
@@ -168,7 +169,7 @@ let ink:ReturnType<typeof inkExample>|undefined,three:ReturnType<typeof frontPag
 const library=collections();
 // Each story's shelf holds the real programs it talks about.
 for(const shelf of document.querySelectorAll<HTMLElement>('[data-shelf]'))shelf.innerHTML=shelf.dataset.shelf!.split(' ').map(id=>tile(find(id),'output')).join('');
-tapes();const discoveries=stories();originals();
+tapes();const discoveries=stories();originals();broadcast();
 const sides=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-face-id]'));
 for(const btn of sides){
  btn.onclick=()=>{

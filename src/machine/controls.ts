@@ -37,6 +37,9 @@ export function bindKeys(root:HTMLElement,id:string,machine:()=>Apple,send:(text
   // On a touch screen focusing the field would open the phone keyboard: only
   // the Keyboard button does that there (src/museum/touch-keys.ts).
   const touch=touchScreen();
+  // The Tomorrow's World program asks for a name. An Apple II Plus has no accents:
+  // é becomes E instead of disappearing.
+  const plain=(s:string)=>id==='tomorrows-world'?s.normalize('NFD').replace(/[\u0300-\u036f]/g,''):s;
   const focus=()=>{if(!touch)entry.focus({preventScroll:true})};
   const held=new Map<string,{port:number,before:number,expires:number,stop:number}>();
   const pad=paddle.has(id),match=id==='apple-badminton';
@@ -109,20 +112,20 @@ export function bindKeys(root:HTMLElement,id:string,machine:()=>Apple,send:(text
   function handle(e:KeyboardEvent){
     if(e.defaultPrevented||e.metaKey||e.altKey||e.isComposing||document.querySelector('dialog[open]'))return;
     if(e.target!==entry&&e.target!==document.body&&(e.target as HTMLElement)?.id!=='content')return;
-    const k=alias[e.key]??e.key.toUpperCase();
+    const k=alias[e.key]??plain(e.key).toUpperCase();
     if(e.ctrlKey&&!['Q','R'].includes(k))return;
     if(!alias[e.key]&&k.length!==1)return;
     e.preventDefault();key(e.ctrlKey?'Ctrl+'+k:k,e.repeat)
   }
   function up(e:KeyboardEvent){release(alias[e.key]??e.key.toUpperCase())}
-  const input=()=>{if(entry.value){unlock();send(entry.value);entry.value=''}};
+  const input=()=>{if(entry.value){unlock();send(plain(entry.value));entry.value=''}};
   entry.oncompositionend=input;
   entry.oninput=e=>{if(!(e as InputEvent).isComposing)input()};
   entry.onbeforeinput=e=>{
     const type=(e as InputEvent).inputType;
     if(type==='deleteContentBackward'||type==='insertLineBreak'){e.preventDefault();key(type==='insertLineBreak'?'Return':'⌫')}
   };
-  entry.onpaste=e=>{e.preventDefault();unlock();send(e.clipboardData?.getData('text/plain')??'')};
+  entry.onpaste=e=>{e.preventDefault();unlock();send(plain(e.clipboardData?.getData('text/plain')??''))};
   entry.onblur=clear;
   window.addEventListener('keydown',handle);window.addEventListener('keyup',up);window.addEventListener('blur',clear);
   return {focus,clear,dispose(){

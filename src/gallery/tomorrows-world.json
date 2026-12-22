@@ -1,0 +1,13 @@
+{
+  "filename": "TOMORROW",
+  "source": "https://www.youtube.com/watch?v=jeKWMXuSGCc&t=180s",
+  "sha256": "b4fe40bbd43f7a812529f1cb2e91ed16a02b2d2bed9a63ae7e52705fa5b6f1a4",
+  "notice": "THIS PROGRAM WAS BROADCAST DURING TOMORROW'S WORLD, BBC1, DECEMBER 3RD.",
+  "evidence": "https://archive.org/details/your-computer-magazine-1982-02/page/n11/mode/1up",
+  "provenance": {
+    "file": "Applesoft BASIC as sent out on BBC1, 3 December 1981: 505 bytes, loaded at $0801, unmodified.",
+    "recording": "Read from the sound of Larry Dors's upload of the item. The bytes carry no author's name.",
+    "rights": "No permission statement is known. Shown with credit; rights holders can write to hello@beforethedownload.org."
+  },
+  "data": "DggKAIk6qTI1NTqXADEIFACEIkhFTExPLCBXSEFUJ1MgWU9VUiBOQU1FPyI7QSQARggeAJc6uiJXRUxDT01FICI7QSQAcggoALo6uiJUTyBUT01PUlJPVydTIFdPUkxEIFRFU1QgQlJPQURDQVNUIgCdCDIAujq6IldPVUxEIFlPVSBMSUtFIFRPIENPTlRJTlVFPyAoWS9OKSIApQg8AL5CJAC1CEYArUIk0c8iWSLEMTAA4AhQAJc6uiJUSElTIFBST0dSQU0gV0FTIEJST0FEQ0FTVCBEVVJJTkciAA8JWgC6OroiVE9NT1JST1cnUyBXT1JMRCwgQkJDMSwgREVDRU1CRVIgM1JELiIAIwlkALkzNCwxMDqpMTI1OqIxNwAzCW4AgUnQMcE0MDAwOoIATwl4AJYyMDq6Oro6uiJNSUNIQUVMIFJPREQiAGQJggC6OroiSlVESVRIIEhBTk4iAIAJjAC6OroiS0lFUkFOIFBSRU5ESVZJTExFIgCSCZYAujq6IlNVIElOR0xFIgCwCaAAujq6IlNQRUNJQUwgVEhBTktTIFRPLi4uIgC6CaoAujq6QSQAxgm0AIFJ0DHBMTMA2Am+AIFU0DHBNTAwOoJUOroA3wnIAIJJAOoJ0gCpMjU1Op0A+AncALkzNCwwOpc6gAAAAA=="
+}

@@ -34,6 +34,12 @@ const guides:Record<string,Record<number,string>>={
 };
 export function guide(r:any,line:number,display:string,graphics:boolean){
  const id=r.id;
+ if(id==='tomorrows-world'){
+  if(line===20)return 'Type your name and press Return.';
+  if(line===60)return 'Press Y for the credits. N asks for your name again.';
+  if(display.trimEnd().endsWith(']'))return 'The program has ended. Choose Restart to run it again.';
+  return 'The credits are rolling. Your name comes last.'
+ }
  if(id==='tower-puzzle'&&(line===1105||line===1110)){
   if(display.includes('PLAY AGAIN'))return 'Tap Y to play again, or N to finish.';
   if(display.includes('HIT'))return 'Press Return for the next page of instructions.';
