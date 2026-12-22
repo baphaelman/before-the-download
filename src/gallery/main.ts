@@ -15,6 +15,7 @@ import {collections,tile} from './library';
 import storylines from './storylines.json';
 import {backLabel,find,connectSaves,historyShelf,nice} from './visitor';
 import {originals} from './originals';
+import {countPage} from './count';
 const photo=$('photo') as HTMLDialogElement,inspection=$('inspectPhoto');
 const inspector=inspection.querySelector('img')!;
 function otherStrip(){
@@ -234,6 +235,7 @@ function route(explicit=false){
  discoveries.route(pane==='air');
  const title=links.get(path)?.headline||(r?nice(r):headings[root]);
  document.title=(title?title+' · ':'')+'Before the Download';
+ countPage(path);
  for(const a of document.querySelectorAll<HTMLAnchorElement>('.exNav a,.tools a')){
   const active=pane==='library'&&['saved','search'].includes(slug)?'library/'+slug:
    ['exhibits','paper','incider','tapes','flexi','how','air','cards'].includes(root)?'exhibits':
@@ -281,7 +283,7 @@ function route(explicit=false){
   window.scrollTo(0,y);
   const from=trigger?.isConnected&&trigger.getClientRects().length?trigger:document.querySelector<HTMLElement>('[data-room]:not([hidden]) a[href="#item/'+lastViewed+'"]');
   (from||$('content')).focus({preventScroll:true});trigger=null
- }else if(['air','cards','stories','originals'].includes(root)&&slug&&part(root,slug)){
+ }else if(['air','cards','stories','originals','sources'].includes(root)&&slug&&part(root,slug)){
   const story=part(root,slug)!;story.focus({preventScroll:true});story.scrollIntoView({block:'start'})
  }else if(root==='contribute'&&slug){
   lead.scrollIntoView({block:'start'});field(field('leadTitle').value?'leadSource':'leadTitle').focus({preventScroll:true})
@@ -302,7 +304,7 @@ document.addEventListener('click',e=>{
  if(raw==='library/search'&&!$('library').hidden){$('search').focus({preventScroll:true});$('search').scrollIntoView({block:'nearest'});return}
  if(raw===previous){
   if(raw==='exhibits')$('exhibits').scrollIntoView();
-  else if(/^(air|cards|stories|originals)\//.test(raw))part(raw.split('/')[0],raw.split('/')[1])?.scrollIntoView();
+  else if(/^(air|cards|stories|originals|sources)\//.test(raw))part(raw.split('/')[0],raw.split('/')[1])?.scrollIntoView();
   else if(raw.startsWith('contribute/'))lead.scrollIntoView();
   else if(raw==='library/saved'){library.open('saved',false);window.scrollTo(0,0)}
   else if(!raw.startsWith('item/'))window.scrollTo(0,0);
