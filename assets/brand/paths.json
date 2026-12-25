@@ -84,7 +84,7 @@
     "route": "library/picks",
     "head": "metadata/shelf-picks.html",
     "headline": "Curator’s picks",
-    "description": "Try seven early programs, from a keyboard organ printed in Nibble to a letter writer that came on a magazine record.",
+    "description": "Try nine early programs, from a keyboard organ printed in Nibble to a letter writer that came on a magazine record.",
     "card": "share/shelf-picks-b3bab4b2f0d6.png"
   },
   {
@@ -1076,7 +1076,7 @@
     "route": "stories/adverts",
     "head": "metadata/shelf-stories-adverts.html",
     "headline": "Who paid for the page?",
-    "description": "Most printed programs in this museum came inside adverts for the reader that scanned them. The pages say so themselves.",
+    "description": "Most printed programs in this museum came in adverts or booklets from the company that sold the scanner. The pages say so themselves.",
     "card": "share/shelf-stories-adverts-ade3ae8a9b39.png"
   },
   {
@@ -1092,7 +1092,7 @@
     "route": "stories/memory",
     "head": "metadata/shelf-stories-memory.html",
     "headline": "What ran out first?",
-    "description": "Was it the computer’s memory that shaped these programs? We measured all 111. By the 1980s the tighter limit was the page, the airtime and the picture.",
+    "description": "Was it the computer’s memory that shaped these programs? We measured all 115. By the 1980s the tighter limit was the page, the airtime and the picture.",
     "card": "share/shelf-stories-memory-5205c5169ede.png"
   },
   {
