@@ -7,7 +7,7 @@ import {readFileSync,readdirSync} from 'node:fs';
 const root=new URL('../',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
 const entries=readdirSync(new URL('catalog/editions/',root)).map(n=>JSON.parse(read('catalog/editions/'+n)));
 const stories=read('src/gallery/stories.html'),paths=read('assets/brand/paths.json');
-const paper=entries.filter(r=>!r.medium&&r.engine!=='paperbyte'),broadcast=3;
+const paper=entries.filter(r=>!r.medium&&r.engine!=='paperbyte'),other=JSON.parse(read('src/gallery/room-programs.json'));
 const quoted=(text,pattern)=>{const m=text.match(pattern);assert(m,'Missing text: '+pattern);return m.slice(1).map(n=>+n.replace(',',''))};
 
 // Cauzin's own booklets, sold or packed with its reader
@@ -36,8 +36,8 @@ test('Who paid for the page? counts the printings in the catalog',()=>{
 });
 
 test('What ran out first? was measured on the whole collection',()=>{
- const programs=entries.length+broadcast;
- assert.deepEqual(quoted(stories,/We measured all (\d+) programs in this museum/),[programs],'Measure the new programs, then correct the story');
+ const programs=entries.length+other.length;
+ assert.deepEqual(quoted(stories,/We measured all (\d+) programs in the library/),[programs],'Measure the new programs, then correct the story');
  const [smaller,all]=quoted(stories,/more than (\d+) of our (\d+) programs/);
  assert.equal(all,programs);assert(smaller<all);
  assert.deepEqual(quoted(paths,/We measured all (\d+)\./),[programs]);
@@ -58,5 +58,5 @@ test('The picks preview counts the picks',()=>{
 
 test('The library preview includes the same programs as the library',()=>{
  const route=JSON.parse(paths).find(p=>p.route==='library');
- assert.equal(quoted(route.description,/Browse (\d+) programs/)[0],entries.length+broadcast)
+ assert.equal(quoted(route.description,/Browse (\d+) programs/)[0],entries.length+other.length)
 });

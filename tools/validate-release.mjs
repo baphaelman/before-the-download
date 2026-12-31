@@ -104,7 +104,8 @@ assert(!source.includes('No compiled')&&source.includes('https://bbc.xania.org/r
 assert(!readdirSync('docs',{recursive:true}).some(n=>/\.rom$/i.test(n)));
 const connect=main.match(/connect-src ([^;]*);/)[1].split(' ').filter(u=>u.includes('xania'));
 assert.deepEqual(connect,['https://bbc.xania.org/roms/os.rom','https://bbc.xania.org/roms/BASIC.ROM']);
-for(const n of ['05L_Hoofdrekenen.bc2','05R_Bingo75.bc2'])assert(main.includes('https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/'+n));
+const basicode=main.match(/connect-src ([^;]*);/)[1].split(' ').filter(u=>u.includes('raw.githubusercontent.com'));
+assert.deepEqual(basicode,['Best_of_Basicode_5/05L_Hoofdrekenen.bc2','Best_of_Basicode_5/05R_Bingo75.bc2','Chip_Shop_Basicode_2/16_Car_Race.bc2','Various/LetsGetDigital.bc2'].map(n=>'https://raw.githubusercontent.com/robhagemans/basicode/master/'+n));
 assert(!main.includes('Hear the museum’s sample'));
 assert(!source.includes('data:image/svg+xml,')&&!main.includes('/art/maze.svg'));
 assert.deepEqual(readdirSync('docs/share').sort(),routes.map(r=>r.card.slice(6)).sort());

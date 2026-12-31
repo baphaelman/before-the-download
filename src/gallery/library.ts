@@ -1,3 +1,4 @@
+import roomPrograms from './room-programs.json';
 import {preview} from './plates';
 import {address} from './navigation';
 import {sourceLabel} from './images';
@@ -25,17 +26,11 @@ const isIn=(r:any,filter:string)=>{
   default:return true
  }
 };
-// Broadcast programs run in the Over the Air room, not in the program player.
-// They count in the library and open their room.
-const aired=[
- {id:'bubbles',title:'Bubbles',platform:'BBC Micro',category:'Art',author:'Ian Trill and Peter Vince',year:1985,source:'BBC1 Ceefax, page 710',href:'#air/bubbles',image:'ceefax-0.png',caption:'Ceefax page',screen:'bubbles-screen.png',description:'A Christmas toast that fills, drains and refills a glass, broadcast on teletext for the BBC Micro.'},
- {id:'hoofdrekenen',title:'Hoofdrekenen',platform:'BASICODE',category:'Learning',author:'Leo Janssen',year:1988,source:'Hobbyscoop · The Best of Basicode 5, left channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Mental arithmetic in Dutch, from the left channel of a radio CD track.'},
- {id:'bingo-75',title:'Bingo 75',platform:'BASICODE',category:'Game',author:'Frans Verberkt',year:1988,source:'Hobbyscoop · The Best of Basicode 5, right channel',href:'#air/stereo',image:'cover.gif',caption:'CD cover',description:'Bingo cards and a number draw in Dutch, from the right channel of the same track.'}
-];
-const airIn=(filter:string)=>filter==='all'||filter==='air';
-function airTile(a:typeof aired[number]&{screen?:string}){
- // A program that ran shows its own screen; Originals shows what carried it.
- const shown=view!=='object'&&a.screen,image=shown||a.image,caption=shown?'Program screen':a.caption;
+// Programs encountered in other rooms share the library's search and counts.
+const roomMatch=(r:typeof roomPrograms[number],id:string)=>id==='all'||id===(r.medium==='record'?'discs':'air');
+function roomTile(a:typeof roomPrograms[number]){
+ // Broadcasts without a surviving physical object use their own output.
+ const shown=a.caption==='Program screen'?a.image:view!=='object'&&a.screen,image=shown||a.image,caption=shown?'Program screen':a.caption;
  return `<article class="programTile airTile">
   <a class="cardLink" href="${a.href}">
    <div class="cardFace ${shown?'showOut':'showLeaf'}"><img loading="lazy" src="${excerpt(image as any)}" alt="${caption} for ${e(a.title)}"><small>${caption}</small></div>
@@ -104,17 +99,25 @@ export function collections(){
   });
   const ids=filter==='saved'?historyShelf.favorites:filter==='seen'?historyShelf.seen:filter==='picks'?data.picks:null;
   results.sort((a,b)=>ids?ids.indexOf(a.id)-ids.indexOf(b.id):order(a)-order(b)||nice(a).localeCompare(nice(b)));
-  const air=airIn(filter)?aired.filter(a=>(!category.value||category.value===a.category)&&(!system.value||system.value===a.platform)&&terms.every(t=>!t||letters([a.title,a.author,a.platform,a.source,a.description,a.category,'radio television tv broadcast air',a.year].join(' ')).includes(t))):[];
-  $('catalog').innerHTML=results.map(r=>tile(r)).join('')+air.map(airTile).join('');
-  const total=results.length+air.length;
+  const other=roomPrograms.filter(a=>{
+   if(!roomMatch(a,filter))return false;
+   const medium=a.medium==='record'?'vinyl record disc':a.platform==='BBC Micro'?'television tv broadcast air':'radio broadcast air';
+   return (!category.value||category.value===a.category)&&(!system.value||system.value===a.platform)&&terms.every(t=>!t||letters([a.title,a.author,a.platform,a.source,a.description,a.category,medium,a.year].join(' ')).includes(t))
+  });
+  $('catalog').innerHTML=results.map(r=>tile(r)).join('')+other.map(roomTile).join('');
+  const total=results.length+other.length;
   $('resultCount').textContent=total+' '+(total===1?'program':'programs');
   const elsewhere=$('foundElsewhere');
   const matches=terms[0]&&filter==='all'&&!category.value&&!system.value?[
    ['incider','Before Doom · John and Ralph Romero in the May 1986 issue of inCider',[...may.searchTerms,...may.aliases].join(' ')],
-   ['flower','A knitted flower · Brother 19D','knitting machine knit punch card yarn stitches wool pattern']
+   ['stories/after-the-song','After the song · What Fun! and Mainframe','single vinyl b-side talk to me the message mainframe radio will bring me home apple ii music visualiser'],
+   ['cards/flower','A knitted flower · Brother 19D','knitting machine knit punch card yarn stitches wool pattern']
   ].filter(list=>terms.every(t=>letters(list.join(' ')).includes(t))):[];
   elsewhere.hidden=!matches.length;
-  elsewhere.innerHTML=matches.map(([id,title])=>id==='incider'?'<a href="#incider"><span class="objectLabel">On paper</span>'+title+symbol('right')+'</a>':'<a href="#cards/'+id+'"><span class="objectLabel">Punch cards</span>'+title+symbol('right')+'</a>').join('');
+  elsewhere.innerHTML=matches.map(([id,title])=>{
+   const section=id==='incider'?'On paper':id.startsWith('stories/')?'Stories':'Punch cards';
+   return '<a href="#'+id+'"><span class="objectLabel">'+section+'</span>'+title+symbol('right')+'</a>'
+  }).join('');
   $('nothing').hidden=!!total||!!matches.length;
   if(matches.length&&!total)$('resultCount').textContent=matches.length+(matches.length===1?' story':' stories');
   $('nothing').textContent=filter==='saved'&&!historyShelf.favorites.length?'Choose the heart on a program to save it here.':filter==='notes'&&!entries.some(r=>historyShelf.note(r.id))?'Open a program and choose Note to save a thought.':'No programs in this view. Try another search or clear the filters.';
@@ -122,7 +125,7 @@ export function collections(){
   for(const b of filters.querySelectorAll<HTMLButtonElement>('button')){
    const id=b.dataset.filter!;
    b.setAttribute('aria-pressed',String(id===filter));
-   b.querySelector('span')!.textContent=String(entries.filter(r=>isIn(r,id)).length+(airIn(id)?aired.length:0))
+   b.querySelector('span')!.textContent=String(entries.filter(r=>isIn(r,id)).length+roomPrograms.filter(r=>roomMatch(r,id)).length)
   }
  }
  filters.innerHTML=options.filter(([k])=>k!=='new'||entries.some(r=>isIn(r,k))).map(([k,title])=>`<button data-filter="${k}" type="button">${title}<span></span></button>`).join('');
@@ -140,7 +143,7 @@ export function collections(){
   b.onclick=()=>{
    if(view===b.dataset.view)return;
    view=b.dataset.view!;
-   $('imageGuide').textContent=view==='object'?'These are the pages, tapes and records that carried the programs. Open a title to explore it.':'See what each program produced, or choose Originals to see the page, cassette or record it came on.';
+   $('imageGuide').textContent=view==='object'?'See the original page, tape or record where available. Broadcasts also have screen captures.':'See program screens and printouts. Choose Originals for the pages, tapes and records.';
    for(const opt of document.querySelectorAll('[data-view]'))opt.setAttribute('aria-pressed',String(opt===b));
    cards()
   }

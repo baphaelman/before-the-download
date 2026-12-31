@@ -1,28 +1,22 @@
 import {computer} from '../../vendor/basicode/reader.js';
 import stitches from './stitches.json';
-import {listening,television,select,verify} from './finds-player';
+import {listening,television,select} from './finds-player';
+import {archive,verifiedText} from './basicode.mjs';
+import sources from './basicode-sources.json';
+import {singles} from './singles';
 const el=<T extends HTMLElement=HTMLElement>(s:string)=>document.getElementById(s) as T;
 const group=(sel:string)=>Array.from(document.querySelectorAll<HTMLButtonElement>(sel));
 
-// The archive uses CRLF. The CD's programs use CR. Only normalize the
-// line endings, then compare every byte against the decoded recording.
-const sourceURL='https://raw.githubusercontent.com/robhagemans/basicode/master/Best_of_Basicode_5/';
-const programs=[
- ['05L_Hoofdrekenen.bc2','cd571624070f912b41d39c4bb9e0c073687bf2f0fb323c6f121916b590bc5343'],
- ['05R_Bingo75.bc2','0aed4030aeda4a3b1931f18d537e58727077fea237a570da0fabf1d9a722a2e8']
-];
-const checked=new Map<number,string>();
-async function fromDisc(channel:number){
- const cached=checked.get(channel);
+const checked=new Map<keyof typeof sources,string>();
+async function fromSound(key:keyof typeof sources,signal?:AbortSignal){
+ const cached=checked.get(key);
  if(cached)return cached;
- const [name,hash]=programs[channel];
- const result=await fetch(sourceURL+name,{referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(20000)});
+ const entry=sources[key],timeout=AbortSignal.timeout(20000);
+ const result=await fetch(archive+entry.file,{referrerPolicy:'no-referrer',credentials:'omit',redirect:'error',
+  signal:signal?AbortSignal.any([signal,timeout]):timeout});
  if(!result.ok)throw Error('Unavailable');
- const bytes=new Uint8Array(await result.arrayBuffer());
- if(bytes.length>17000)throw Error('File changed');
- const text=String.fromCharCode(...bytes).replaceAll('\r\n','\r');
- await verify(Uint8Array.from(text,c=>c.charCodeAt(0)),hash);
- const source=text.replaceAll('\r','\n');checked.set(channel,source);return source
+ const text=await verifiedText(new Uint8Array(await result.arrayBuffer()),entry);
+ checked.set(key,text);return text
 }
 
 function knit(){
@@ -107,7 +101,7 @@ function desk(before:()=>void){
   panel.hidden=true;loading.hidden=false;loading.textContent='Reading the program from Rob Hagemans’s archive on GitHub…';
   dialog.showModal();
   try{
-   const source=await fromDisc(channel);
+   const source=await fromSound(channel?'bingo':'maths');
    if(!dialog.open||opening!==token)return;
    program=source;
    app??=computer(canvas);
@@ -153,7 +147,9 @@ function desk(before:()=>void){
 
 export function stories(){
  const tv=television(),stop=listening();
- knit();desk(()=>{stop();tv.pause()});
+ const stopSingles=singles(fromSound,()=>{stop();tv.pause()});
+ knit();desk(()=>{stopSingles();stop();tv.pause()});
+ for(const b of group('#tvRun,#rowRun,[data-head]'))b.addEventListener('click',stopSingles);
  el('tvRun').addEventListener('click',stop);
  for(const b of group('[data-head]'))b.addEventListener('click',tv.pause);
  function leave(){stop();tv.close()}

@@ -1670,6 +1670,33 @@
     "trial": "All 669 bytes read from Table III match the program recovered from the second track on side two. The third track agrees after relocating its addresses and allowing for three empty working bytes. We tuned the reader to this scan using the known program as a check."
   },
   {
+    "id": "font-tester",
+    "title": "Font Tester 0.5",
+    "platform": "Macintosh",
+    "category": "Utility",
+    "source": "Nibble Mac · May/June 1986",
+    "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up",
+    "author": "Bob Lafleur",
+    "credit": "Boston Computer Society Software Exchange Library",
+    "status": "tested",
+    "permission": "catalog",
+    "description": "A Macintosh utility that prints the alphabet on screen in the fonts installed on that particular Mac.",
+    "trial": "All four strips passed their checks. Together they give a 9,088-byte file. The Boston Computer Society disk we found holds version 1.4, so it cannot confirm this earlier copy.",
+    "programHashes": [
+      "7bef5281abe2bbfd5b305c88cba6343178372099a381f33fab83d4aeaa46709a"
+    ],
+    "printings": [
+      {
+        "publication": "Nibble Mac",
+        "printed": "May–June 1986",
+        "page": "Archive leaf 15",
+        "url": "https://archive.org/details/nibble-mac-may-june-1986/page/n15/mode/1up"
+      }
+    ],
+    "creditNote": "Bob Lafleur calls this a pre-release version and dates it 5 August 1985. The magazine printed it the following spring. Please write to us about credits or rights.",
+    "cannotRun": "Font Tester looks in the Mac’s System file for fonts, then draws the alphabet in each one. We have the complete program. Without those original fonts, we can’t show you what a reader would have seen."
+  },
+  {
     "id": "golden-days",
     "title": "Golden Days",
     "platform": "Apple II",

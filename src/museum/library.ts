@@ -285,6 +285,11 @@ function startPanel(r:any,direct:boolean){
  ${ownFile(r)}</div>`
 }
 function notHere(r:any){
+ if(r.id==='font-tester')return `<section class="review fontPage">
+ <h2>The fonts came from the Mac</h2><p>${e(r.cannotRun)}</p>
+ <p class="note">Try the desk accessory from the fifth strip on the same page.</p>
+ <a class="lineLink" href="#item/world-clock">Open World Clock ${icon('right')}</a>
+ </section>`;
  return `<section class="review notHere"><div class="over">Page only · Not runnable here</div><h2>Why it doesn’t run here</h2>
  <p>${e(r.cannotRun)}</p>
  <p class="note">The strips beside you are the whole program, read and checked. Do you remember using it, or have a Micromodem II story?</p>

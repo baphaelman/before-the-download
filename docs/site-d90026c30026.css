@@ -3668,3 +3668,49 @@ footer svg{width:34px;height:auto}
  body[data-program=super-wumpus] .exhibition>.instrument{order:-1;width:100%}
  .pbBook .pbPage img{width:min(78vw,320px)}
 }
+
+/* The resting sample and the live screen occupy the same space. */
+.playableRecord{grid-template-rows:auto 1fr}
+.airPlayer{align-self:start;container-type:inline-size}
+.airPlayer .howTo{margin:0 0 12px}
+.airPlayer .howTo h2{margin:0 0 6px;max-width:none;font:600 12px/1.2 var(--mono);letter-spacing:.04em}
+.bcActions{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.bcActions .cta{color:var(--stock);width:158px;flex:none;white-space:nowrap;padding-inline:9px}
+.bcActions span{font:440 14px/1.35 var(--sans);color:#534e44;min-height:2.7em;display:flex;align-items:center}
+.bcGlass,.archivalScreens{background:#000;padding:clamp(8px,1.1vw,16px);border-radius:7px}
+:is(.bcGlass,.archivalScreens) :is(canvas,img){display:block;width:100%;height:auto;aspect-ratio:574/400;object-fit:contain}
+.bcGlass canvas:focus-visible{outline:2px solid var(--stock);outline-offset:3px}
+.archivalScreens img{aspect-ratio:280/192}
+#find-thames .archivalScreens img{aspect-ratio:640/512}
+.viewKeys,.raceKeys{margin-top:9px;display:grid;gap:6px;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column}
+.viewKeys button,.raceKeys button{padding:5px;border-radius:5px;font:600 15px/1.1 var(--sans);border:1px solid var(--line);min-height:44px;touch-action:manipulation}
+.viewKeys button[aria-pressed=true],.raceKeys button:active{background:var(--ink);color:var(--stock)}
+.viewKeys button:is(:hover,:focus-visible),.raceKeys button:enabled:is(:hover,:focus-visible){border-color:var(--ink)}
+.raceKeys button:is([data-send=I],[data-send=J],[data-send=K],[data-send=M]){font-size:22px}
+.raceKeys button:disabled{opacity:.54}
+.airPlayer .note,#find-thames .note{margin-top:10px}
+.singleShelf{grid-area:shelf;min-width:0;margin-top:clamp(26px,3vw,44px)}
+.singleShelf .findStory{border-top:1px solid var(--line);padding-block:clamp(28px,3vw,42px);grid-template-areas:"heading object" "copy object";grid-template-rows:auto 1fr}
+.singleShelf .findStory:last-child{padding-bottom:0}
+.singleShelf h3{font:400 clamp(32px,3vw,50px)/1 var(--serif);letter-spacing:-.045em;margin:12px 0 20px}
+.afterLink{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:6%;border-top:1px solid var(--line);padding-top:24px;margin-top:30px}
+.afterLink h2{font:400 clamp(30px,3.2vw,50px)/1.04 var(--serif);letter-spacing:-.035em;max-width:18ch}
+.afterLink p{margin:0 0 12px;max-width:56ch}
+@media(max-width:770px){.afterLink{display:block}.afterLink p{margin-top:14px}}
+.fontPage{max-width:54ch}
+.fontPage .lineLink{margin-top:15px}
+#air .roomJumps{row-gap:2px}
+@container(max-width:470px){
+ .bcActions{gap:9px}
+ .bcActions .cta{width:131px;font-size:15px}
+ .bcActions span{font-size:13px;min-height:4.05em}
+ .raceKeys{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@container(max-width:318px){.bcActions span{min-height:5.4em}.bcActions .cta{width:118px}}
+@media(max-width:770px){
+ #story-after-the-song>.singleShelf{order:3;width:100%}
+ #story-after-the-song>.findingSource{order:4}
+ #air .airPlayer,#stories .airPlayer{align-self:center}
+ #stories .singleShelf .findStory:last-child{padding-bottom:0}
+ .viewKeys button{font-size:14px}
+}

@@ -1,10 +1,60 @@
 <section id="air" class="room" data-room hidden>
  <a href="#exhibits" class="goBack">{{left}} All exhibits</a>
  <div class="exhibitName">
-  <div><div class="objectLabel">Exhibit 04 &nbsp; / &nbsp; 1985–1988</div><h1>Over the Air</h1>
+  <div><div class="objectLabel">Exhibit 04 &nbsp; / &nbsp; 1984–1988</div><h1>Over the Air</h1>
    <p>Some programs came through the television or the radio, free to anyone tuned in. A teletext adapter or a cassette recorder was enough to catch them.</p></div>
-  <nav class="roomJumps" aria-label="Jump to a broadcast"><a href="#air/bubbles">BBC television</a><a href="#air/stereo">Dutch radio</a></nav>
+  <nav class="roomJumps" aria-label="Jump to a broadcast"><a href="#air/car-race">Radio 4</a><a href="#air/thames">Thames TV</a><a href="#air/bubbles">BBC television</a><a href="#air/stereo">Dutch radio</a></nav>
  </div>
+ <article id="find-car-race" data-slug="car-race" class="findStory playableRecord" tabindex="-1">
+  <header><span class="objectLabel">BBC Radio 4 &nbsp; / &nbsp; 22 January 1984</span>
+   <h2>A car race <em>on the radio</em></h2>
+  </header>
+  <div class="storyWords">
+   <p>Barry Norman gives you three seconds’ warning. That’s how long you have to press Record on the cassette deck. The next sound on Radio 4 is a car race.</p>
+   <p>Dirk Bolte made a track out of the letter O. Your car is an ampersand, down on the right. The computer drives a percent sign. Each O you pass disappears into your score.</p>
+   <p>We read the game back from a recording of <em>The Chip Shop Takeaway Service</em>. The game also came on a cassette. Its copy matches all 7,411 bytes of the one we heard.</p>
+   <a class="lineLink" target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=S-z5nUEfbj4&amp;t=92s">Hear the countdown on YouTube {{right}}</a>
+  </div>
+  <div class="findObject airPlayer" data-basicode="race">
+   <section class="howTo" aria-labelledby="raceHow"><h2 id="raceHow">How to use</h2><ul>
+    <li>Press <kbd>Y</kbd> for instructions or <kbd>N</kbd> to skip. Press <kbd>Space</kbd> when prompted.</li>
+    <li>Choose an arrow to change tracks at the next gap. Collect O’s and avoid %.</li>
+    <li>After a crash, <kbd>Y</kbd> races again. Press <kbd>S</kbd> when offered a bonus race.</li>
+   </ul></section>
+   <div class="bcActions"><button type="button" class="cta">Play Car Race</button><span role="status">From Rob Hagemans’s archive on GitHub · 7.4 KB</span></div>
+   <div class="bcGlass"><img data-excerpt="car-race.png" alt="The starting grid of Dirk Bolte’s Car Race">
+    <canvas hidden tabindex="0" aria-label="Car Race. Use the arrows or I, J, K and M to steer." aria-describedby="raceHow raceOutput"></canvas></div>
+   <pre class="visuallyHidden" id="raceOutput"></pre>
+   <div class="raceKeys" role="group" aria-label="Car Race keys">
+    <button data-send="Y">Y</button><button data-send="N">N</button><button data-send="S">S</button><button data-send=" ">Space</button>
+    <button data-send="J" aria-label="Left, J">←</button><button data-send="I" aria-label="Up, I">↑</button><button data-send="M" aria-label="Down, M">↓</button><button data-send="K" aria-label="Right, K">→</button>
+   </div>
+   <p class="note">The arrows send the game’s original capital letters, I, J, K and M. We slow the display to about six moves a second.</p>
+  </div>
+  <p class="findingSource">Dirk Bolte wrote <em>Car Race</em> in June 1983. Andy Walmsley preserved the <a href="https://andywalmsley.blogspot.com/2012/04/chip-shop.html" target="_blank" rel="noreferrer">Radio 4 recording</a>. The player runs <a href="https://github.com/robhagemans/basicode/blob/master/Chip_Shop_Basicode_2/16_Car_Race.bc2" target="_blank" rel="noreferrer">program 16 from the cassette</a> in Rob Hagemans’s BASICODE interpreter. We check the text against the broadcast after matching the line endings. We know of no separate web licence. <a href="mailto:hello@beforethedownload.org">Write to us about rights or corrections.</a></p>
+ </article>
+ <article id="find-thames" data-slug="thames" class="findStory" tabindex="-1">
+  <header><span class="objectLabel">Thames Television &nbsp; / &nbsp; 7 June 1984</span>
+   <h2>Answers on <em>a postcard</em></h2>
+  </header>
+  <div class="storyWords">
+   <p>You needed a television, a cassette recorder and a BBC Micro to get this crossword. To enter, you needed a stamp.</p>
+   <p>Thames sent the puzzle twice as sound over the closing credits of <em>Database</em>. We read both copies. All 923 bytes agree, right down to the request for a postcard.</p>
+   <p>Open the second screen. Look at clue four. What underwater computer language did viewers know in 1984?</p>
+   <a class="lineLink" target="_blank" rel="noreferrer" href="https://www.youtube.com/watch?v=szdbKz5CyhA&amp;t=340s">Hear the closing credits on YouTube {{right}}</a>
+  </div>
+  <div class="findObject">
+   <div class="screenPair" data-views="thames">
+    <div class="archivalScreens">
+     <img data-excerpt="thames-postcard.png" alt="Database Competition. Send solutions on a postcard only to Thames TV in London. Press Space to continue.">
+     <img hidden data-excerpt="thames-crossword.png" alt="Four crossing words. 1. Arresting pop group. 2. Blank to me only. 3. Four star transport. 4. Underwater computer language?">
+    </div>
+    <div class="viewKeys" role="group" aria-label="Database screens"><button aria-pressed="true">Postcard</button><button aria-pressed="false">Crossword</button></div>
+   </div>
+   <p class="note">The two screens from our run. Choose either one or press Space to switch. The competition is long over.</p>
+  </div>
+  <p class="findingSource">The recording is Thames TV’s own upload, VT31003. Our reading also matches the blocks in <a href="http://oms.wmhost.com/TAP/Database.uef" target="_blank" rel="noreferrer">Kasettilamerit’s tape image</a>. We captured the original program’s output using <a href="https://github.com/mattgodbolt/jsbeeb" target="_blank" rel="noreferrer">jsbeeb</a>. We haven’t identified the programmer. <a href="mailto:hello@beforethedownload.org">Can you help credit them?</a></p>
+ </article>
  <article id="find-bubbles" data-slug="bubbles" class="findStory" tabindex="-1">
   <header><span class="objectLabel">BBC1 &nbsp; / &nbsp; 28 December 1985</span>
    <h2>What else did you tape <em>off the telly?</em></h2>

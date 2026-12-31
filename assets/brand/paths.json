@@ -12,7 +12,7 @@
     "route": "library",
     "head": "metadata/shelf-library.html",
     "headline": "The library",
-    "description": "Browse 116 programs by title, computer and medium, from a letter writer on a record to a game printed in a magazine.",
+    "description": "Browse 120 programs by title, computer and medium, from a letter writer on a record to a game printed in a magazine.",
     "card": "share/shelf-library-8cb1d3c170cb.png"
   },
   {
@@ -46,6 +46,14 @@
     "headline": "About the museum",
     "description": "How a misprinted page led to the recovery of two pieces of Macintosh music.",
     "card": "share/shelf-about-7d2cf4ad1ed0.png"
+  },
+  {
+    "path": "/stories/after-the-song/",
+    "route": "stories/after-the-song",
+    "head": "metadata/shelf-stories-after-the-song.html",
+    "headline": "After the song",
+    "description": "A Dutch pop single sent a light show through the right speaker. Play it, then see why Mainframe’s B-side asked you to turn the record over.",
+    "card": "share/shelf-stories-after-the-song-5ef5127cab88.png"
   },
   {
     "path": "/sources/",
@@ -390,6 +398,14 @@
     "headline": "Golden Days",
     "description": "Enter a birthday to chart a month of supposed physical, emotional and mental cycles.",
     "card": "share/golden-days-da8e2d6780af.png"
+  },
+  {
+    "path": "/programs/font-tester/",
+    "route": "item/font-tester",
+    "head": "metadata/font-tester.html",
+    "headline": "Font Tester 0.5",
+    "description": "Five strips share a page in Nibble Mac. Find the four that hold Bob Lafleur’s Font Tester and see why the alphabet would look different on every Mac.",
+    "card": "share/font-tester-faa560781fce.png"
   },
   {
     "path": "/programs/grand-prix/",
@@ -1028,8 +1044,24 @@
     "route": "air",
     "head": "metadata/shelf-air.html",
     "headline": "Over the Air",
-    "description": "Programs that came through the television and the radio: a Christmas greeting hidden in BBC Ceefax and two programs sharing one track of a Dutch radio CD.",
+    "description": "Play a car race sent over BBC Radio 4, open a TV crossword and watch a Ceefax greeting. Hear two Dutch programs share one CD track.",
     "card": "share/shelf-air-7f7ca19499ef.png"
+  },
+  {
+    "path": "/air/car-race/",
+    "route": "air/car-race",
+    "head": "metadata/shelf-air-car-race.html",
+    "headline": "Car Race",
+    "description": "Barry Norman gave listeners three seconds to press Record. Play Dirk Bolte’s Car Race, recovered from BBC Radio 4 and checked against the cassette.",
+    "card": "share/shelf-air-car-race-299064b0ce6d.png"
+  },
+  {
+    "path": "/air/thames/",
+    "route": "air/thames",
+    "head": "metadata/shelf-air-thames.html",
+    "headline": "Answers on a postcard",
+    "description": "Thames Television sent a crossword through the TV speaker. See the four clues recovered from both broadcasts of the Database competition.",
+    "card": "share/shelf-air-thames-f72e14cb944e.png"
   },
   {
     "path": "/air/bubbles/",
@@ -1100,7 +1132,7 @@
     "route": "stories/memory",
     "head": "metadata/shelf-stories-memory.html",
     "headline": "What ran out first?",
-    "description": "Was it the computer’s memory that shaped these programs? We measured all 116. By the 1980s the tighter limit was the page, the airtime and the picture.",
+    "description": "Was it the computer’s memory that shaped these programs? We measured all 120. By the 1980s the tighter limit was the page, the airtime and the picture.",
     "card": "share/shelf-stories-memory-5205c5169ede.png"
   },
   {

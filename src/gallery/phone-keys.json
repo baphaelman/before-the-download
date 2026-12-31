@@ -1,4 +1,5 @@
 {
+ "font-tester": {"kind":"none","keys":[]},
  "super-wumpus": {"kind":"keys","keys":["Y","N","M","S",",","⌫","Return","1","2","3","4","5","6","7","8","9","0"]},
  "add-in-out": {"kind":"type","keys":["Return"]},
  "addition": {"kind":"type","keys":["Return","Y","N","*"]},

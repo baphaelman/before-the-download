@@ -4,7 +4,7 @@ import {icon} from '../icons';
 import {symbol} from './marks.mjs';
 
 const key='before-the-download.v1';
-export const historyShelf=openShelf(key,entries.map(r=>({id:r.id,runs:true})),browserStore('localStorage'),browserStore('sessionStorage'));
+export const historyShelf=openShelf(key,entries.map(r=>({id:r.id,runs:!r.cannotRun})),browserStore('localStorage'),browserStore('sessionStorage'));
 export const find=(id:string)=>entries.find(r=>r.id===id);
 export const inPlayer=(r:any)=>false;
 export const saved=(id:string)=>historyShelf.favorites.includes(id);

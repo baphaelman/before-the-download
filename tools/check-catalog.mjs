@@ -104,7 +104,7 @@ export function checkRecords(entries) {
       fail('A browser player needs a checked Apple II edition, screen type and controls.');
     }
     if (r.status === 'trial' && !text(r.hint)) fail('Give the player a hint.');
-    if ('cannotRun' in r && (!text(r.cannotRun) || r.player || r.engine || r.status !== 'tested' || r.platform !== 'Apple II')) {
+    if ('cannotRun' in r && (!text(r.cannotRun) || r.player || r.engine || r.status !== 'tested' || !['Apple II','Macintosh'].includes(r.platform))) {
       fail('A program shown but not run explains why, without a player.');
     }
 

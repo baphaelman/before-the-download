@@ -413,5 +413,8 @@
   "world-clock": [
     "Nothing to press: World Clock opens at the bottom of the screen and redraws itself every 30 seconds.",
     "Its close box closes it; the Apple menu opens it again ([[M]], [[↓]], [[Return]])."
+  ],
+  "font-tester": [
+    "Choose Show page, then use the strip arrows to inspect each barcode."
   ]
 }
