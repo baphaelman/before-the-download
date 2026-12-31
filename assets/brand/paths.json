@@ -12,7 +12,7 @@
     "route": "library",
     "head": "metadata/shelf-library.html",
     "headline": "The library",
-    "description": "Browse 101 programs by title, computer and medium, from a letter writer on a record to a game printed in a magazine.",
+    "description": "Browse 116 programs by title, computer and medium, from a letter writer on a record to a game printed in a magazine.",
     "card": "share/shelf-library-8cb1d3c170cb.png"
   },
   {
@@ -792,6 +792,14 @@
     "card": "share/surface-plane-d939d342dd37.png"
   },
   {
+    "path": "/programs/super-wumpus/",
+    "route": "item/super-wumpus",
+    "head": "metadata/super-wumpus.html",
+    "headline": "Super-Wumpus",
+    "description": "A six-dollar book hid a cave with twenty rooms. Read 160 columns of barcodes and play Jack Emmerichs’s 1978 game on a simulated Motorola 6800.",
+    "card": "share/super-wumpus-e08e6a8f578c.png"
+  },
+  {
     "path": "/programs/switch/",
     "route": "item/switch",
     "head": "metadata/switch.html",
@@ -1092,7 +1100,7 @@
     "route": "stories/memory",
     "head": "metadata/shelf-stories-memory.html",
     "headline": "What ran out first?",
-    "description": "Was it the computer’s memory that shaped these programs? We measured all 115. By the 1980s the tighter limit was the page, the airtime and the picture.",
+    "description": "Was it the computer’s memory that shaped these programs? We measured all 116. By the 1980s the tighter limit was the page, the airtime and the picture.",
     "card": "share/shelf-stories-memory-5205c5169ede.png"
   },
   {

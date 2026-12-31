@@ -518,5 +518,30 @@
     "width": 453,
     "height": 640,
     "image": "1a2a4a3141e34001b8a583b2059b90f336a015635d6e2b05a12faed264b37ec7"
+  },
+  "wumpus-cover": {
+    "width": 460,
+    "height": 640,
+    "image": "f7bb50f832206483c89e60449e69704f9e782aa7036940c25e1f9e157038c26b"
+  },
+  "wumpus-p65": {
+    "width": 444,
+    "height": 640,
+    "image": "79338aa9d54247f57561f95ec541c65eb50bbf00cbef39ec7b18bf0e68399039"
+  },
+  "wumpus-p66": {
+    "width": 444,
+    "height": 640,
+    "image": "da31cc801cad1361f47a4d4fe878cb4eb5abc9dc139b7c54bc92d98f09304e29"
+  },
+  "wumpus-p67": {
+    "width": 444,
+    "height": 640,
+    "image": "b4525561e31238c8bea6433857f706a844a670d3c81c434b510fecb9f8fb3be1"
+  },
+  "wumpus-p68": {
+    "width": 444,
+    "height": 640,
+    "image": "d012ba7b79e9fceabcd739cffe32c976f1bfcf81a65529ab14008c2ca859e685"
   }
 }

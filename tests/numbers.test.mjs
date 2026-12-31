@@ -7,7 +7,7 @@ import {readFileSync,readdirSync} from 'node:fs';
 const root=new URL('../',import.meta.url),read=p=>readFileSync(new URL(p,root),'utf8');
 const entries=readdirSync(new URL('catalog/editions/',root)).map(n=>JSON.parse(read('catalog/editions/'+n)));
 const stories=read('src/gallery/stories.html'),paths=read('assets/brand/paths.json');
-const paper=entries.filter(r=>!r.medium),broadcast=3;
+const paper=entries.filter(r=>!r.medium&&r.engine!=='paperbyte'),broadcast=3;
 const quoted=(text,pattern)=>{const m=text.match(pattern);assert(m,'Missing text: '+pattern);return m.slice(1).map(n=>+n.replace(',',''))};
 
 // Cauzin's own booklets, sold or packed with its reader
@@ -29,7 +29,7 @@ test('Who paid for the page? counts the printings in the catalog',()=>{
  assert.deepEqual(quoted(stories,/It lists (\d+) for (\d+) programs, because some were printed more than once: (\d+) in adverts, (\d+) in Cauzin’s own booklets and only (\d+) on/),
   [total,paper.length,kinds.advert,kinds.booklet,kinds.editorial]);
  // "Most of the printed programs in this museum were in Cauzin's adverts or its own booklets"
- assert(byCauzin.size>paper.length/2);
+ assert(byCauzin.size>entries.filter(r=>!r.medium).length/2);
  // "most of our magazine printings were adverts", which is not the same as most of all printings
  assert(kinds.advert>kinds.editorial);
  assert(kinds.advert<total/2);
@@ -54,4 +54,9 @@ test('Link previews say what their page list says',()=>{
 test('The picks preview counts the picks',()=>{
  const words=['','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
  assert.equal(paths.match(/Try (\w+) early programs, from/)?.[1],words[JSON.parse(read('catalog/picks.json')).length]);
+});
+
+test('The library preview includes the same programs as the library',()=>{
+ const route=JSON.parse(paths).find(p=>p.route==='library');
+ assert.equal(quoted(route.description,/Browse (\d+) programs/)[0],entries.length+broadcast)
 });

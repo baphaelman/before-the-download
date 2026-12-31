@@ -14,6 +14,8 @@ The scan viewer uses a [modified subset of Mozilla PDF.js 4.10.38](vendor/jbig2/
 
 ## Display material
 
+[Super-Wumpus](https://archive.org/details/Super-Wumpus-Jack-Emmerichs-1978) © 1978 Jack Emmerichs, published by BYTE Publications. The cover and barcode thumbnails are from Adam Trionfo’s scan. The terminal image shows the program’s output. These materials are outside the MIT license. The reader fetches pages 65–68 from the Internet Archive on request. The game and monitor ROM are not bundled.
+
 The museum's MIT license covers its own code. Historical images, sound excerpts and program output are separately credited display material. The museum makes no claim of ownership or blanket permission to redistribute them.
 
 - The small page images in [objects](assets/objects) come from the editions credited in the [catalog](catalog/editions), the Apple II mirror, Internet Archive and [Brutal Deluxe](https://www.brutaldeluxe.fr/projects/cassettes/apple/). The program screens and printouts come from sample runs. Shared links use the same images.

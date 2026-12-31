@@ -8,6 +8,7 @@ import locations from '../../catalog/locations.json';
 export const picture=(key:string)=>(photos as Record<string,string>)[key];
 export const pageFor=(key:string)=>picture(key)||(locations.pages as any)[key]?.jpeg||'';
 export const sourceLabel=(r:any)=>{
+ if(r.engine==='paperbyte')return 'Internet Archive · pp. 65–68';
  if(r.medium==='cassette')return 'Apple II mirror · Photo by Brutal Deluxe';
  if(r.engine==='letters')return 'Internet Archive · Page 94';
  if(r.engine==='dress')return 'Internet Archive + Apple II mirror';

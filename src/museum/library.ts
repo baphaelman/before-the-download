@@ -1,3 +1,4 @@
+import {openBook} from '../paperbyte/player';
 import {fetchVerified} from '../sampler/archive';
 import {$,show,set,data,local,entries,escape as e,repo,download,bytes} from '../settings';
 import {playRecord,playMac,playPascal,pcDemo,runTitle,readBasic,savedTitle,playTape} from './play';
@@ -326,6 +327,7 @@ export function record(r:any,direct=false,firstStrip=0,back='library',printing=0
  panel.replaceChildren();
  const source=$('printView');
  source.className='plate';source.setAttribute('aria-label','Printed source and barcode');
+ if(r.engine==='paperbyte'){openBook(source,panel,r);return}
  if(r.medium==='flexi'){playRecord(r,direct);return}
  if(hasTape(r)){playTape(r,direct);return}
  if(ready)start(direct);

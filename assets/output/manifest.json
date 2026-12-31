@@ -1115,5 +1115,15 @@
     "width": 512,
     "height": 342,
     "pixels": "0397c8fe4e427eab91ac67d3e642793dbde92db48381f623ce1c71c828d7567e"
+  },
+  "super-wumpus": {
+    "kind": "screen",
+    "edition": "51aed9e426be8866cae4bb793d2f29807143ae52774be85b8d6cda66a89e8303",
+    "image": "190c53f84d022a3d76b910320dc92ad18f3b304f868e951a7c6e897b3d95ea69",
+    "capture": "c111b25c949ad81b2bedbafb5cef036e15aa4c8f2f44faf57eda511f0d067df8",
+    "method": "Motorola 6800 console output, zeroed workspace, instructions declined, moved to 18.",
+    "width": 640,
+    "height": 480,
+    "pixels": "2b159029fbf7b77240a151073713aaa2e5d6462822cada9742449dba29efeea8"
   }
 }

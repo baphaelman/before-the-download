@@ -2,7 +2,7 @@ import {data} from '../settings';
 import {refs} from '../print/sources';
 
 export const plates:Record<string,string>=data.objects;
-export const objectKey=(r:any)=>r.medium==='cassette'?r.id:r.medium==='flexi'?(r.engine==='dress'?'sep85':'sep86'):refs(r)[0]?.key;
+export const objectKey=(r:any)=>r.engine==='paperbyte'?'wumpus-cover':r.medium==='cassette'?r.id:r.medium==='flexi'?(r.engine==='dress'?'sep85':'sep86'):refs(r)[0]?.key;
 
 export function preview(r:any,original=false){
  const output=data.outputs[r.id];

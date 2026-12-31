@@ -54,7 +54,9 @@ export function checkRecords(entries) {
       r.printings?.[0]?.printed==='September 1978' && (
        (r.id==='floppy-letters' && r.platform==='IMSAI' && r.engine==='letters') ||
        (r.id==='floppy-dress' && r.platform==='Apple II' && r.engine==='dress'));
-    if (!flexi && !['Apple II', 'IBM PC', 'Macintosh'].includes(r.platform)) fail('Unknown platform.');
+    const paperbyte=r.id==='super-wumpus'&&r.platform==='Motorola 6800'&&r.engine==='paperbyte'&&
+      r.status==='tested'&&!r.player&&!r.medium&&text(r.hint)&&r.printings?.[0]?.publication==='Paperbyte';
+    if (!flexi && !paperbyte && !['Apple II', 'IBM PC', 'Macintosh'].includes(r.platform)) fail('Unknown platform.');
     if (!flexi && 'medium' in r && (r.medium!=='cassette'||r.platform!=='Apple II'||!r.diskMatch||!r.dated))fail('Expected a verified cassette or flexi disc edition.');
     if (!['Game','Sound','Art','Utility','Learning','Other'].includes(r.category)) fail('Unknown category.');
     if (!['wait','trial','tested','music','archive'].includes(r.status)) fail('Unknown status.');
@@ -95,7 +97,7 @@ export function checkRecords(entries) {
       const apple=r.engine==='apple2'&&r.player&&r.medium!=='cassette';
       const mac=r.engine==='mac68k'&&r.status==='archive'&&r.platform==='Macintosh'&&
         ['switch','masterguess','mad-menus','stuntcopter','solitaire','world-clock','push','explorer'].includes(r.id)&&text(r.hint)&&!r.player;
-      if(!apple&&!mac&&!flexi)fail('Invalid emulator edition.');
+      if(!apple&&!mac&&!flexi&&!paperbyte)fail('Invalid emulator edition.');
     }
     if ('player' in r && (!['text','graphics','printer','music'].includes(r.player) ||
         r.platform !== 'Apple II' || !['trial','tested'].includes(r.status) || !text(r.hint))) {

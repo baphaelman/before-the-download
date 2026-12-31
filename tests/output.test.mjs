@@ -26,7 +26,7 @@ test('A published preview identifies a verified edition and its exact display by
     case 'window':assert(['masterguess','red2blue','switch','sound-of-pascal','mad-menus','stuntcopter','solitaire','world-clock','push','explorer'].includes(id));break;
     case 'notes':assert.equal(id,'home-on-range');break;
     case 'paper':assert(edition.player==='printer'||edition.medium==='flexi');break;
-    case 'screen':assert(['music','text','graphics','printer'].includes(edition.player));break;
+    case 'screen':assert(edition.engine==='paperbyte'||['music','text','graphics','printer'].includes(edition.player));break;
     default:assert.fail('Unknown capture type '+id)
    }
    continue

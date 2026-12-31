@@ -1,0 +1,26 @@
+{
+  "id": "super-wumpus",
+  "title": "Super-Wumpus",
+  "author": "Jack Emmerichs",
+  "platform": "Motorola 6800",
+  "category": "Game",
+  "source": "Super-Wumpus · A Paperbyte book · 1978",
+  "url": "https://archive.org/details/Super-Wumpus-Jack-Emmerichs-1978",
+  "printings": [
+    {
+      "publication": "Paperbyte",
+      "printed": "1978",
+      "page": "pp. 65–68",
+      "url": "https://archive.org/details/Super-Wumpus-Jack-Emmerichs-1978/page/n66/mode/1up"
+    }
+  ],
+  "description": "A cave with twenty rooms, five arrows and a sleeping Wumpus. The whole game fits on four pages of barcodes.",
+  "engine": "paperbyte",
+  "status": "tested",
+  "permission": "catalog",
+  "programHashes": ["51aed9e426be8866cae4bb793d2f29807143ae52774be85b8d6cda66a89e8303"],
+  "credit": "Published by BYTE Publications. Walter Banks produced the barcodes at the University of Waterloo. Scanned by Adam Trionfo (ballyalley).",
+  "trial": "All 160 columns passed their checks. The 3,896 bytes they carry match the numbers printed on pages 60–64. When you start, your browser reads the four scanned pages and checks the result before it runs.",
+  "hint": "Answer Y or N, then press Return. M moves and S shoots. Enter a tunnel destination when asked where.",
+  "creditNote": "The program is © 1978 Jack Emmerichs. The book credits an exclusive book publishing license. We know of no separate grant for online distribution. The game is read from the Internet Archive on demand. Please write to us about rights or corrections."
+}

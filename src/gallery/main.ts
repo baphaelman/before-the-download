@@ -200,7 +200,7 @@ let trigger:HTMLElement|null=null;
 let opened:{r:any,alt:boolean}|null=null;
 window.addEventListener('medium-read',()=>{
  const film=$('objectFilm') as HTMLDialogElement|null;
- if(!opened||$('record').hidden||document.body.dataset.program!==opened.r.id||film?.open)return;
+ if(!opened||opened.r.engine==='paperbyte'||$('record').hidden||document.body.dataset.program!==opened.r.id||film?.open)return;
  handleObject(opened.r,opened.alt).finish()
 });
 history.scrollRestoration='manual';
@@ -251,7 +251,7 @@ function route(explicit=false){
  if(r){
   lastViewed=r.id;
   const alt=strip==='reprint'&&['sound-of-pascal','red2blue'].includes(r.id);
-  const film=explicit?handleObject(r,alt):undefined;opened={r,alt};
+  const film=explicit&&r.engine!=='paperbyte'?handleObject(r,alt):undefined;opened={r,alt};
   record(r,explicit,r.id==='grand-prix'&&strip==='2'?1:0,returnTo,alt?1:0);
   if(r.id==='sound-of-pascal')otherStrip();
   const author=document.createElement('p');author.className='makerLink';
@@ -277,7 +277,8 @@ function route(explicit=false){
   $('programHeader').querySelector('h1')!.textContent=nice(r);
   const link=$('programHeader').querySelector('a')!;
   link.lastChild!.textContent=' '+backLabel(returnTo);link.dataset.return='1';
-  replayButton(r,alt);film?.finish()
+  if(r.engine!=='paperbyte')replayButton(r,alt);
+  film?.finish()
  }
  markLinks();watchImages();
  if(back){

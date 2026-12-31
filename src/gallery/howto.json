@@ -1,4 +1,9 @@
 {
+  "super-wumpus": [
+    "Answer [[Y]] or [[N]] for instructions. Press [[Return]] after each answer.",
+    "[[M]] moves, [[S]] shoots. At WHERE? enter a room number from the tunnel list.",
+    "For a longer shot, enter up to three connected room numbers separated by commas."
+  ],
   "add-in-out": [
     "Press Compare word wrap under the screen to see plain PRINT vs &PRINT.",
     "At the ] prompt, try typing &PRINT \"…\" with any sentence and press [[Return]]."
