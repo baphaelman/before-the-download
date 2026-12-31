@@ -6,6 +6,7 @@ import './textedit.js';
 import {deskHost,bostonClock} from './desk.js';
 import {browserFont} from './screen.js';
 import {verifiedFork} from './files.js';
+import {touchPanel,wireTouch} from '../museum/touch-keys.ts';
 // Four programs from the Softstrip insert of Nibble Mac, May/June 1986,
 // run from their printed editions: Solitaire (an application) and three
 // desk accessories, World Clock, Push and Explorer. The programs' own
@@ -60,6 +61,7 @@ function mount(host,id,fork){
  const root=el('section','macRun macGame');
  root.setAttribute('aria-label',P.title+', original Macintosh program');
  root.innerHTML=`<div class="macFrame"><div class="macView"><canvas class="macScreen" tabindex="0"></canvas><span class="macPointer" hidden></span></div></div>
+ ${touchPanel(id)}
  <p class="macStatus" role="status" aria-live="polite"></p>
  <div class="macButtons">
   ${id==='explorer'?'<button type="button" class="secondary macSound" aria-pressed="true">Speaker on</button>':''}
@@ -144,6 +146,19 @@ function mount(host,id,fork){
   mac.mouse=[Math.max(0,Math.min(511,h)),Math.max(0,Math.min(341,v))]
  }
  const keyCodes={Backspace:[8,0x33],Enter:[13,0x24],Tab:[9,0x30],Escape:[27,0x35]};
+ function postKey(name,repeat=false,shift=false){
+  const special=keyCodes[name],ch=special?special[0]:name.length===1?name.charCodeAt(0):0;
+  if(!ch||ch>127)return false;
+  startSound();
+  mac.post({what:repeat?5:3,message:((special?special[1]:0)<<8)|ch,modifiers:shift?0x200:0});
+  return true
+ }
+ // The address stays in Explorer's own TextEdit field. A tap sends the same
+ // Mac key as a physical keyboard, including lowercase a–f on this accessory.
+ if(id==='explorer')wireTouch(root,id,()=>null,k=>{
+  if(mac.track){if(k==='Return')mac.menuKey('choose');return}
+  postKey(k==='Return'?'Enter':k==='⌫'?'Backspace':k.toLowerCase())
+ });
  function key(e){
   if(e.metaKey||e.ctrlKey||e.altKey||e.isComposing||document.querySelector('dialog[open]'))return;
   if(e.target!==canvas&&e.target!==document.body&&e.target?.id!=='content')return;
@@ -152,10 +167,7 @@ function mount(host,id,fork){
   if(e.key.startsWith('Arrow')||e.key==='Shift'){held.add(e.key);if(e.key!=='Shift')e.preventDefault();return}
   // Space is the mouse button: held down, it drags.
   if(e.key===' '){e.preventDefault();startSound();if(!e.repeat&&!space){space=true;down()}return}
-  const special=keyCodes[e.key],ch=special?special[0]:e.key.length===1?e.key.charCodeAt(0):0;
-  if(!ch||ch>127)return;
-  e.preventDefault();startSound();
-  mac.post({what:e.repeat?5:3,message:((special?special[1]:0)<<8)|ch,modifiers:e.shiftKey?0x200:0})
+  if(postKey(e.key,e.repeat,e.shiftKey))e.preventDefault()
  }
  function keyUp(e){held.delete(e.key);if(e.key===' '&&space){space=false;up()}}
  function startSound(){

@@ -157,8 +157,8 @@ const old=readdirSync(docs,{withFileTypes:true}).filter(f=>f.isFile()
 const oldBBC=readdirSync(docs+'bbc').filter(n=>/^bbc-[a-f0-9]{12}\.js$/.test(n)&&'/bbc/'+n!==bbcJS).map(n=>({name:'bbc/'+n}));
 old.push(...oldBBC);
 if(old.length){
- folder('local');
- const backup=mkdtempSync('local/previous-build-');
+ folder('local/previous-builds');
+ const backup=mkdtempSync('local/previous-builds/build-');
  for(const {name} of old)renameSync(docs+name,backup+'/'+name.replace('/','-'));
  console.log('Preserved',old.length,'previous assets in',backup)
 }

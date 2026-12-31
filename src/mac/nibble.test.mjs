@@ -109,7 +109,7 @@ test('Explorer takes a hex address, beeps at other keys, switches to text and sc
  mac.step(150);
  assert(shown.includes('Jim Goodnow II')&&shown.includes('using Aztec C'),'its opening credit');
  assert(shown.some(s=>s.startsWith('000000: ')));
- mac.type('fa700\r');mac.step(20);
+ mac.type('fa71\b00\r');mac.step(20);
  const dump=shown.filter(s=>s.startsWith('0fa700: '));
  assert(dump.length,'starts at the screen');
  assert.equal(dump.at(-1),'0fa700: '+[...mac.ram.subarray(SCREEN.base,SCREEN.base+8)].map(b=>b.toString(16).padStart(2,'0')).join(' '));

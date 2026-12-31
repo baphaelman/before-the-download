@@ -1,6 +1,6 @@
 # Before the Download
 
-[Visit the museum](https://beforethedownload.org/) · [Browse the library](https://beforethedownload.org/library/) · [Explore new finds](https://beforethedownload.org/finds/)
+[Visit the museum](https://beforethedownload.org/) · [Browse the library](https://beforethedownload.org/library/) · [Read the stories](https://beforethedownload.org/stories/)
 
 You could once buy a magazine, scan a column of ink and play a game. One car race even crosses from one barcode into the next halfway through the word OVER. [Look for the E and the R in Grand Prix](https://beforethedownload.org/programs/grand-prix/).
 

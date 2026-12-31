@@ -22,7 +22,7 @@ const inspector=inspection.querySelector('img')!;
 function otherStrip(){
  const note=document.createElement('section');
  note.className='madMenus';
- note.innerHTML='<button type="button" class="madPage" data-photo="madstrip" aria-label="Enlarge the October page and locate Mad Menus"><img data-photo-src="mac10-171" alt="MacUser, October 1986, with the leftmost strip outlined"><span></span></button><div><h2>What’s on the fifth strip?</h2><p>The short strip on the left holds <em>Mad Menus</em>. Howard Katz made it so people could send a personal message that appeared in the Mac’s menus.</p><p>We could read the author’s credit and much of the message. Neither printing passed the complete file check. A <a href="https://archive.org/details/BMUGPDROMVolume1Macintosh" target="_blank" rel="noreferrer">copy on a user group CD</a> carries different words. <a href="#contribute/menus">Do you have either issue?</a></p><button class="link" type="button" data-photo="madstrip">See the strip on page 163 '+symbol('expand')+'</button></div>';
+ note.innerHTML='<button type="button" class="madPage" data-photo="madstrip" aria-label="Enlarge the October page and locate Mad Menus"><img data-photo-src="mac10-171" alt="MacUser, October 1986, with the leftmost strip outlined"><span></span></button><div><h2>What’s on the fifth strip?</h2><p>The short strip on the left holds <em>Mad Menus</em>. Howard Katz made it so people could send a personal message that appeared in the Mac’s menus.</p><p>Parts of the strip are hard to read in both issues. Three CD-ROMs preserved the same message. A <a href="https://archive.org/details/BMUGPDROMVolume1Macintosh" target="_blank" rel="noreferrer">user group’s copy</a> has different words. <a href="#item/mad-menus">Run Mad Menus</a> to watch the words appear, or write your own.</p><button class="link" type="button" data-photo="madstrip">See the strip on page 163 '+symbol('expand')+'</button></div>';
  $('facts').prepend(note)
 }
 function fit(big:boolean){
@@ -89,9 +89,9 @@ const leadFields=['leadTitle','leadSource','leadKind','leadText'];
 const drafts=new Map<string,string[]>();
 let activeLead:string|undefined;
 const leadSubjects:Record<string,[string,string,string]>={
- flexi:['Floppy ROM · Interface Age, May 1977','A flexi disc','Where might a recording already exist?'],
+ flexi:['Floppy ROM No. 1 · Interface Age, May 1977','A flexi disc','What’s on your label? Have you played or recorded your copy?'],
  reader:['Cauzin Softstrip reader · inCider, May 1986','A memory','What did you try to scan? What happened when you lined up the reader?'],
- menus:['Mad Menus · MacUser, 1986','A program in print','Which issue did you find? Can you still see the small dots on the short strip?'],
+ menus:['Mad Menus · MacUser, 1986','A program in print','Which issue do you have? Can you make a close scan of the short strip?'],
  bubbles:['BBC1 · Ceefax and home recordings','A television recording','What did you tape, on which date and channel? A handwritten label is a start.'],
  stereo:['Hobbyscoop · NOS radio','A radio recording','What did the presenter say? Do you remember the date or what the program did?'],
  flower:['Brother · Punch card 19D','A knitting pattern','Did you keep the card, a swatch or a garment? Which machine did you use?'],

@@ -48,3 +48,9 @@ test('Bongo’s Bash, the page most phones land on, plays by tapping',()=>{
  assert.equal(e.kind,'keys');
  for(const k of ['←','↑','↓','→','Space','Return','N','Q'])assert.ok(e.keys.includes(k),k);
 });
+test('Explorer has the full lowercase hex keypad without opening a phone keyboard',()=>{
+ const e=table.explorer;
+ assert.equal(e.kind,'keys');
+ assert(!e.own&&!e.typing);
+ assert.deepEqual(e.keys.map(k=>e.labels?.[k]??k),[...'0123456789abcdef','⌫','Return']);
+});

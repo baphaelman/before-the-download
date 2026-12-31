@@ -13,13 +13,19 @@ function read(bytes, keys = '') {
       delayScale: 0,
       onScreen(text,mode){
         if(mode === 'running') return;
+        // A time slice can end in the middle of typing. Feed one character
+        // per prompt or echo so a partial line cannot end the test early.
+        if(keys && (mode === 'line' || mode === 'key')){
+          task.send(keys[0]);
+          keys=keys.slice(1);
+          return;
+        }
         clearTimeout(wait);
         task.stop();
         resolve({text, mode});
       },
       onError(message){clearTimeout(wait);reject(new Error(message));}
     });
-    if(keys) task.send(keys);
   });
 }
 
